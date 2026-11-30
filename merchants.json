@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-23",
-  "count": 259,
+  "updated": "2026-11-30",
+  "count": 257,
   "sources": {
     "ryc": "https://www.hsbc.com.hk{prefix}/credit-cards/rewards/your-choice/",
     "red": "https://www.hsbc.com.hk/credit-cards/products/red/",
@@ -425,20 +425,6 @@
       ],
       "category": "shopping",
       "subcategory": "Beauty",
-      "source": "ryc"
-    },
-    {
-      "name": "Bento Express by AEON",
-      "names": {
-        "en": "Bento Express by AEON",
-        "zh-HK": "Bento Express by AEON",
-        "zh-CN": "Bento Express by AEON"
-      },
-      "tags": [
-        "ryc:shopping"
-      ],
-      "category": "shopping",
-      "subcategory": "Department Store",
       "source": "ryc"
     },
     {
@@ -1328,20 +1314,6 @@
       ],
       "category": "shopping",
       "subcategory": "Beauty",
-      "source": "ryc"
-    },
-    {
-      "name": "Guu San",
-      "names": {
-        "en": "Guu San",
-        "zh-HK": "谷辰",
-        "zh-CN": "谷辰"
-      },
-      "tags": [
-        "ryc:shopping"
-      ],
-      "category": "shopping",
-      "subcategory": "Department Store",
       "source": "ryc"
     },
     {

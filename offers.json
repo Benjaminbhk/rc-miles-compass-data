@@ -1,8 +1,14 @@
 {
-  "updated": "2026-11-30",
-  "count": 42,
+  "updated": "2026-12-01",
+  "count": 44,
   "source": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/",
-  "newIds": [],
+  "newIds": [
+    "red-hot-winter-broadway-offers",
+    "red-hot-winter-mannings",
+    "red-hot-winter-winter-delight-local-and-overseas",
+    "red-hot-winter-winter-delight-tax-payment",
+    "red-hot-winter-winter-delight-winter-spend"
+  ],
   "offers": [
     {
       "id": "everydaybankingrewardsyou",
@@ -30,7 +36,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-09-01",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "everymile-spending-offer",
@@ -57,7 +63,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-health-care-special-gba-offer",
@@ -82,7 +88,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-health-care-special-hospital-offer",
@@ -107,7 +113,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-health-care-special-insurance-offers",
@@ -134,7 +140,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-health-care-special-medical-center-offer",
@@ -153,7 +159,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-health-care-special-other-offer",
@@ -179,7 +185,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-quality-healthcare-age-based-check-ups",
@@ -206,7 +212,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-quality-healthcare-chinese-medicine-services",
@@ -232,7 +238,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-quality-healthcare-selected-single-screening",
@@ -259,7 +265,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-quality-healthcare-vaccinations",
@@ -282,7 +288,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "health-care-special-quality-healthcare-wellness-products",
@@ -308,7 +314,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "premier-card-exclusive-offer-dining",
@@ -338,7 +344,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "premier-card-exclusive-offer-insurance",
@@ -366,7 +372,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "premier-card-exclusive-offer-landmark",
@@ -396,7 +402,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-09-27",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "premier-card-exclusive-offer-shopping",
@@ -423,7 +429,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "premier-card-exclusive-offer-travel",
@@ -455,7 +461,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-dining-special-festive-dining-dining-offer",
@@ -490,7 +496,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-dining-special-festive-dining-hotel-offer",
@@ -525,7 +531,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-dining-special-festive-dining-shopping-offer",
@@ -562,7 +568,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-dining-special-maxim-dinner-menu",
@@ -590,7 +596,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-dining-special-q4-offers-chinese-cuisine",
@@ -623,7 +629,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-dining-special-q4-offers-galaxy-macau",
@@ -651,7 +657,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-dining-special-q4-offers-hotel-dining",
@@ -686,7 +692,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-dining-special-q4-offers-japanese-and-other-cuisine",
@@ -718,7 +724,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-online-special-ecommerce-offer",
@@ -749,7 +755,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-overseas-spending-rewards",
@@ -777,7 +783,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-shopping-special-3hksupreme",
@@ -807,7 +813,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-shopping-special-apple-store",
@@ -838,7 +844,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-09-10",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-shopping-special-k11",
@@ -866,7 +872,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-shopping-special-sogo",
@@ -896,7 +902,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-shopping-special-wilson-offers",
@@ -925,7 +931,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-09-10",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-shopping-special-xiaomi",
@@ -950,7 +956,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "red-hot-summer-shkp",
@@ -978,7 +984,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "highlight": null,
@@ -992,6 +998,147 @@
       "allCards": true,
       "firstSeen": "2026-07-30",
       "lastSeen": "2026-07-30"
+    },
+    {
+      "id": "red-hot-winter-broadway-offers",
+      "title": "Red Hot Winter Rewards - Broadway - Offers",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/broadway/offers/",
+      "summary": "Red Hot Winter Rewards are back! Use your HSBC credit card to maximum rewards, maximum thrills! Whether it's everyday's spending, tax payments or spending instalments, we've got you covered! From 1 December 2026 until 28 February 2027, enjoy Red Hot Winter Rewards - Broadway with…",
+      "titles": {
+        "zh-HK": "最紅冬日賞 - 百老滙 - 優惠",
+        "zh-CN": "最紅冬日賞 - 百老汇 - 优惠"
+      },
+      "summaries": {
+        "zh-HK": "最紅冬日賞又到啦！憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」！ 由2026年12月1日至2027年2月28日，憑滙豐信用卡可享 最紅冬日賞 — 百老滙 ，賺取高達額外 $900「獎賞錢」 。 累積合資格簽賬 之 簽賬淨額 額外「獎賞錢」回贈 「獎賞錢」金額上限 以 合資格 EveryMile 信用卡 簽賬 以其他 合資格信用卡 簽賬 滿港幣 3,500 元 至港幣 5,999 元 3% $100 (= 2,000 里*) $120 (= 1,200 里*) 滿港幣 6,000 元 至港幣 9,999 元 4% $28…",
+        "zh-CN": "最红冬日赏又到啦！凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」！ 由2026年12月1日至2027年2月28日，凭汇丰信用卡可享 最红冬日赏 — 百老汇 ，赚取高达额外 $900「奖赏钱」 。 累积合资格签账 之 签账净额 额外「奖赏钱」回赠 「奖赏钱」金额上限 以 合资格 EveryMile 信用卡 签账 以其他 合资格信用卡 签账 满港币 3,500 元 至港币 5,999 元 3% $100 (= 2,000 里*) $120 (= 1,200 里*) 满港币 6,000 元 至港币 9,999 元 4% $28…"
+      },
+      "bodyHash": "094fed613435",
+      "highlight": "up to 50% discount",
+      "dates": [
+        "1 December 2026",
+        "28 February 2027"
+      ],
+      "validUntil": "2027-02-28",
+      "merchants": [
+        "BROADWAY",
+        "Samsung"
+      ],
+      "cards": [
+        "hsbc-everymile"
+      ],
+      "allCards": false,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    {
+      "id": "red-hot-winter-mannings",
+      "title": "Red Hot Winter Rewards - Mannings",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/mannings/",
+      "summary": "Red Hot Winter Rewards are back! Use your HSBC credit card to maximum rewards, maximum thrills! Whether it's everyday's spending, tax payments or spending instalments, we've got you covered! From 1 December 2026 to 28 February 2027, you can earn up to an extra $450 RewardCash or…",
+      "titles": {
+        "zh-HK": "最紅冬日賞 - 萬寧",
+        "zh-CN": "最紅冬日賞 - 万宁"
+      },
+      "summaries": {
+        "zh-HK": "最紅冬日賞又到啦！憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」！ 由2026年12月1日至2027年2月28日，憑滙豐信用卡於香港萬寧門市／官方網店累積合資格簽賬淨額滿港幣1,000元，可賺取高達額外 $450「獎賞錢」或7,000飛行里數* ： 星期一至日：額外5%「獎賞錢」回贈，以合資格EveryMile信用卡簽賬最高可獲額外$200「獎賞錢」（= 4,000飛行里數*），而以其他合資格信用卡簽賬最高可獲額外$300「獎賞錢」（= 3,000飛行里數*） 星期五至日：再享額外5%，最高可獲$150「獎賞錢」，即合共…",
+        "zh-CN": "最红冬日赏又到啦！凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」！ 由2026年12月1日至2027年2月28日，凭汇丰信用卡于香港万宁门市／官方网店累积合资格签账净额满港币1,000元，可赚取高达额外 $450「奖赏钱」或7,000飞行里数* ： 星期一至日：额外5%「奖赏钱」回赠，以合资格EveryMile信用卡签账最高可获额外$200「奖赏钱」（= 4,000飞行里数*），而以其他合资格信用卡签账最高可获额外$300「奖赏钱」（= 3,000飞行里数*） 星期五至日：再享额外5%，最高可获$150「奖赏钱」，即合共…"
+      },
+      "bodyHash": "b0857d6f01a2",
+      "highlight": "5% RewardCash",
+      "dates": [
+        "1 December 2026",
+        "28 February 2027"
+      ],
+      "validUntil": "2027-02-28",
+      "merchants": [],
+      "cards": [
+        "hsbc-everymile"
+      ],
+      "allCards": false,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    {
+      "id": "red-hot-winter-winter-delight-local-and-overseas",
+      "title": "Red Hot Winter Rewards - Local and Overseas Spending Rewards - Local and Overseas Spending Rewards",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/winter-delight/local-and-overseas/",
+      "summary": "Red Hot Winter Rewards are back! From 20 November 2026 to 28 February 2027, use your HSBC credit card to maximum rewards, maximum thrills! Whether it’s everyday’s spending, tax payments or spending instalments, we’ve got you covered! You can earn up to $2,300 RewardCash in total!…",
+      "titles": {
+        "zh-CN": "最紅冬日賞 - 本地及海外签帐优惠 - 最红冬日赏 - 本地及海外签账优惠"
+      },
+      "summaries": {
+        "zh-CN": "最红冬日赏又到啦！由2026年11月20日至2027年2月28日，凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」，合共可享 高达$2,300 ！立即登记，奖赏加乘赚到Max ！ 未有汇丰信用卡？立即网上申请，享迎新奖赏高达$1,450「奖赏钱」！ 立即申请 请选择优惠 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 最红冬日赏 - 本地及海外签账优惠 Page tab selected 最红网上交税奖赏 冬日签账及网上交税分期奖赏 「最红冬日赏—本地及海外签账优惠」详情 由2026年11…"
+      },
+      "bodyHash": "a7cea85ad977",
+      "highlight": "up to $2,300 RewardCash",
+      "dates": [
+        "20 November 2026",
+        "28 February 2027"
+      ],
+      "validUntil": "2027-02-28",
+      "merchants": [],
+      "cards": [
+        "hsbc-everymile"
+      ],
+      "allCards": false,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    {
+      "id": "red-hot-winter-winter-delight-tax-payment",
+      "title": "Red Hot Winter Rewards - Local and Overseas Spending Rewards - Red Hot Online Tax Payment Rewards",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/winter-delight/tax-payment/",
+      "summary": "Red Hot Winter Rewards are back! From 20 November 2026 to 28 February 2027, use your HSBC credit card to maximum rewards, maximum thrills! Whether it’s everyday’s spending, tax payments or spending instalments, we’ve got you covered! You can earn up to $2,300 RewardCash in total!…",
+      "titles": {
+        "zh-HK": "最紅冬日賞 - 本地及海外簽賬優惠 - 最紅網上交稅獎賞",
+        "zh-CN": "最紅冬日賞 - 本地及海外签帐优惠 - 最红网上交税奖赏"
+      },
+      "summaries": {
+        "zh-HK": "最紅冬日賞又到啦！由2026年11月20日至2027年2月28日，憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」，合共可享 高達$2,300 ！立即登記，獎賞加乘賺到Max ！ 未有滙豐信用卡？立即網上申請，享迎新獎賞高達$1,450「獎賞錢」！ 立即申請 請選擇優惠 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 Page tab selected 冬日簽賬及網上交稅分期獎賞 「最紅網上交稅獎賞」詳情 由2026年11月20日至2027年2…",
+        "zh-CN": "最红冬日赏又到啦！由2026年11月20日至2027年2月28日，凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」，合共可享 高达$2,300 ！立即登记，奖赏加乘赚到Max ！ 未有汇丰信用卡？立即网上申请，享迎新奖赏高达$1,450「奖赏钱」！ 立即申请 请选择优惠 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 Page tab selected 冬日签账及网上交税分期奖赏 「最红网上交税奖赏」详情 由2026年11月20日至20…"
+      },
+      "bodyHash": "d90451b78777",
+      "highlight": "up to $2,300 RewardCash",
+      "dates": [
+        "20 November 2026",
+        "28 February 2027"
+      ],
+      "validUntil": "2027-02-28",
+      "merchants": [],
+      "cards": [
+        "hsbc-everymile"
+      ],
+      "allCards": false,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
+    },
+    {
+      "id": "red-hot-winter-winter-delight-winter-spend",
+      "title": "Red Hot Winter Rewards - Local and Overseas Spending Rewards - Winter Spend & Online Tax Payment Instalment Rewards",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/winter-delight/winter-spend/",
+      "summary": "Red Hot Winter Rewards are back! From 20 November 2026 to 28 February 2027, use your HSBC credit card to maximum rewards, maximum thrills! Whether it’s everyday’s spending, tax payments or spending instalments, we’ve got you covered! You can earn up to $2,300 RewardCash in total!…",
+      "titles": {
+        "zh-HK": "最紅冬日賞 - 本地及海外簽賬優惠 - 冬日簽賬及網上交稅分期獎賞",
+        "zh-CN": "最紅冬日賞 - 本地及海外签帐优惠 - 冬日签账及网上交税分期奖赏"
+      },
+      "summaries": {
+        "zh-HK": "最紅冬日賞又到啦！由2026年11月20日至2027年2月28日，憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」，合共可享 高達$2,300 ！立即登記，獎賞加乘賺到Max ！ 未有滙豐信用卡？立即網上申請，享迎新獎賞高達$1,450「獎賞錢」！ 立即申請 請選擇優惠 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 Page tab selected 「冬日簽賬及網上交稅分期獎賞」詳情 由2026年11月20日至2…",
+        "zh-CN": "最红冬日赏又到啦！由2026年11月20日至2027年2月28日，凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」，合共可享 高达$2,300 ！立即登记，奖赏加乘赚到Max ！ 未有汇丰信用卡？立即网上申请，享迎新奖赏高达$1,450「奖赏钱」！ 立即申请 请选择优惠 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 Page tab selected 「冬日签账及网上交税分期奖赏」详情 由2026年11月2…"
+      },
+      "bodyHash": "65c114d5678c",
+      "highlight": "up to $2,300 RewardCash",
+      "dates": [
+        "20 November 2026",
+        "28 February 2027"
+      ],
+      "validUntil": "2027-02-28",
+      "merchants": [],
+      "cards": [
+        "hsbc-everymile"
+      ],
+      "allCards": false,
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "travel-guru",
@@ -1022,7 +1169,7 @@
       "cards": [],
       "allCards": true,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "visa-platinum-asw-promotion-moneyback",
@@ -1055,7 +1202,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "visa-signature-emperor-cinemas",
@@ -1085,7 +1232,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     },
     {
       "id": "visa-signature-lai-sun-dining",
@@ -1112,91 +1259,7 @@
       ],
       "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-11-30"
-    },
-    {
-      "id": "winter-delight-local-and-overseas",
-      "title": "Red Hot Winter Rewards - Local and Overseas Spending Rewards",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/winter-delight/local-and-overseas/",
-      "summary": "Red Hot Winter Rewards are back! From 20 November 2026 to 28 February 2027, use your HSBC credit card to maximum rewards, maximum thrills! Whether it’s everyday’s spending, tax payments or spending instalments, we’ve got you covered! You can earn up to $2,300 RewardCash in total!…",
-      "titles": {
-        "zh-HK": "最紅冬日賞 - 最紅冬日賞—本地及海外簽賬優惠",
-        "zh-CN": "最红冬日赏 - 最红冬日赏 - 本地及海外签账优惠"
-      },
-      "summaries": {
-        "zh-HK": "最紅冬日賞又到啦！由2026年11月20日至2027年2月28日，憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」，合共可享 高達$2,300 ！立即登記，獎賞加乘賺到Max ！ 未有滙豐信用卡？立即網上申請，享迎新獎賞高達$1,450「獎賞錢」！ 立即申請 請選擇優惠 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 最紅冬日賞—本地及海外簽賬優惠 Page tab selected 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 「最紅冬日賞—本地及海外簽賬優惠」詳情 由2026年11月20日…",
-        "zh-CN": "最红冬日赏又到啦！由2026年11月20日至2027年2月28日，凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」，合共可享 高达$2,300 ！立即登记，奖赏加乘赚到Max ！ 未有汇丰信用卡？立即网上申请，享迎新奖赏高达$1,450「奖赏钱」！ 立即申请 请选择优惠 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 最红冬日赏 - 本地及海外签账优惠 Page tab selected 最红网上交税奖赏 冬日签账及网上交税分期奖赏 「最红冬日赏—本地及海外签账优惠」详情 由2026年11…"
-      },
-      "bodyHash": "a7cea85ad977",
-      "highlight": "up to $2,300 RewardCash",
-      "dates": [
-        "20 November 2026",
-        "28 February 2027"
-      ],
-      "validUntil": "2027-02-28",
-      "merchants": [],
-      "cards": [
-        "hsbc-everymile"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-30"
-    },
-    {
-      "id": "winter-delight-tax-payment",
-      "title": "Red Hot Winter Rewards - Red Hot Online Tax Payment Rewards",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/winter-delight/tax-payment/",
-      "summary": "Red Hot Winter Rewards are back! From 20 November 2026 to 28 February 2027, use your HSBC credit card to maximum rewards, maximum thrills! Whether it’s everyday’s spending, tax payments or spending instalments, we’ve got you covered! You can earn up to $2,300 RewardCash in total!…",
-      "titles": {
-        "zh-HK": "最紅冬日賞 - 最紅網上交稅獎賞",
-        "zh-CN": "最红冬日赏 - 最红网上交税奖赏"
-      },
-      "summaries": {
-        "zh-HK": "最紅冬日賞又到啦！由2026年11月20日至2027年2月28日，憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」，合共可享 高達$2,300 ！立即登記，獎賞加乘賺到Max ！ 未有滙豐信用卡？立即網上申請，享迎新獎賞高達$1,450「獎賞錢」！ 立即申請 請選擇優惠 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 Page tab selected 冬日簽賬及網上交稅分期獎賞 「最紅網上交稅獎賞」詳情 由2026年11月20日至2027年2…",
-        "zh-CN": "最红冬日赏又到啦！由2026年11月20日至2027年2月28日，凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」，合共可享 高达$2,300 ！立即登记，奖赏加乘赚到Max ！ 未有汇丰信用卡？立即网上申请，享迎新奖赏高达$1,450「奖赏钱」！ 立即申请 请选择优惠 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 Page tab selected 冬日签账及网上交税分期奖赏 「最红网上交税奖赏」详情 由2026年11月20日至20…"
-      },
-      "bodyHash": "d90451b78777",
-      "highlight": "up to $2,300 RewardCash",
-      "dates": [
-        "20 November 2026",
-        "28 February 2027"
-      ],
-      "validUntil": "2027-02-28",
-      "merchants": [],
-      "cards": [
-        "hsbc-everymile"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-30"
-    },
-    {
-      "id": "winter-delight-winter-spend",
-      "title": "Red Hot Winter Rewards - Winter Spend & Online Tax Payment Instalment Rewards",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/winter-delight/winter-spend/",
-      "summary": "Red Hot Winter Rewards are back! From 20 November 2026 to 28 February 2027, use your HSBC credit card to maximum rewards, maximum thrills! Whether it’s everyday’s spending, tax payments or spending instalments, we’ve got you covered! You can earn up to $2,300 RewardCash in total!…",
-      "titles": {
-        "zh-HK": "最紅冬日賞 - 冬日簽賬及網上交稅分期獎賞",
-        "zh-CN": "最红冬日赏 - 冬日签账及网上交税分期奖赏"
-      },
-      "summaries": {
-        "zh-HK": "最紅冬日賞又到啦！由2026年11月20日至2027年2月28日，憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」，合共可享 高達$2,300 ！立即登記，獎賞加乘賺到Max ！ 未有滙豐信用卡？立即網上申請，享迎新獎賞高達$1,450「獎賞錢」！ 立即申請 請選擇優惠 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 Page tab selected 「冬日簽賬及網上交稅分期獎賞」詳情 由2026年11月20日至2…",
-        "zh-CN": "最红冬日赏又到啦！由2026年11月20日至2027年2月28日，凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」，合共可享 高达$2,300 ！立即登记，奖赏加乘赚到Max ！ 未有汇丰信用卡？立即网上申请，享迎新奖赏高达$1,450「奖赏钱」！ 立即申请 请选择优惠 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 Page tab selected 「冬日签账及网上交税分期奖赏」详情 由2026年11月2…"
-      },
-      "bodyHash": "65c114d5678c",
-      "highlight": "up to $2,300 RewardCash",
-      "dates": [
-        "20 November 2026",
-        "28 February 2027"
-      ],
-      "validUntil": "2027-02-28",
-      "merchants": [],
-      "cards": [
-        "hsbc-everymile"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-01"
     }
   ]
 }

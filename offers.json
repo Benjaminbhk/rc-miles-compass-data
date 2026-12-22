@@ -1,798 +1,28 @@
 {
-  "updated": "2026-12-17",
-  "count": 43,
-  "source": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/",
-  "newIds": [],
+  "updated": "2026-12-22",
+  "count": 24,
+  "source": "https://www.redhotoffers.hsbc.com.hk/en/offer/",
+  "newIds": [
+    "cny-pudding-promotion",
+    "rctmd",
+    "red-hot-rewards-of-your-choice"
+  ],
   "offers": [
-    {
-      "id": "everydaybankingrewardsyou",
-      "title": "Everyday Banking Rewards You!",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/everydaybankingrewardsyou/",
-      "summary": "Everyday Banking Rewards You! The way to earn RewardCash? Just about any way. Far beyond credit card rebates, it now covers a wide range of banking services. You can earn RewardCash from time deposits, foreign currency exchange to investments, insurance, payroll services, persona…",
-      "titles": {
-        "zh-HK": "每天Banking Reward You!",
-        "zh-CN": "每天Banking Reward You!"
-      },
-      "summaries": {
-        "zh-HK": "每天Banking Reward You! 每天Banking Reward You! 點先可以賺到？點都可以賺到。 因為「獎賞錢」計劃已經跳出信用卡回贈框架，加入各式銀行服務。 無論係定期、外匯斨錢、投資、投保、出糧、萬應錢、分期定信用卡、都一樣賺到 急不及待想馬上開始賺？ 記得首先要透過滙豐 Reward+ 註冊獨立獎賞錢計劃賬號，先可以成功收取賺到嘅「獎賞錢」！跟住佢 學點註冊 啦！ 賺埋賺埋點用好？信用卡找數得、換里數得、 換禮物得、換滙豐專屬禮遇得；盡情發揮「獎賞錢」全新玩法！ 銀行服務都賺到 「獎賞錢」！ 最紅同樂+年華 日日派「獎賞錢」畀你…",
-        "zh-CN": "每天Banking Reward You! 每天Banking Reward You! 怎么才能赚到？怎么都能赚到。 因为「奖赏钱」计划已经跳出信用卡回赠框架，加入了各式银行服务。 无论是存定期、外币兑换、投资、投保、发工资、万应钱、账单分期还是信用卡，都一样能赚到。 迫不及待想马上开始赚？ 记得首先要透过汇丰 Reward+ 注册独立奖赏钱计划账号，才可以成功收取赚到的「奖赏钱」！跟着它 学怎么注册 吧！ 赚了那么多该怎么用？用来还信用卡可以、兑换飞行里程可以、 兑换礼物可以，兑换汇丰专属礼遇也可以；尽情发挥「奖赏钱」全新玩法！ 银行服务都能赚到 「奖…"
-      },
-      "bodyHash": "f1c994a3eac9",
-      "highlight": "up to 30% off",
-      "dates": [
-        "31 December 2026",
-        "30 November 2026",
-        "1 September 2026",
-        "31 July 2027"
-      ],
-      "validUntil": "2027-07-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-09-01",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "everymile-spending-offer",
-      "title": "HSBC EveryMile Credit Card Exclusive Offer",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/everymile-spending-offer/",
-      "summary": "Travel smart, go for Red Hot! HSBC EveryMile Credit Card gives you a fully upgraded rewards experience, letting you travel like never before! Whether you're commuting around town or travelling abroad, unlock extra miles and enjoy additional offers! As low as HK$2 = 1 mile 1 time-…",
-      "titles": {
-        "zh-HK": "滙豐EveryMile信用卡專享優惠",
-        "zh-CN": "汇丰EveryMile信用卡专享优惠"
-      },
-      "summaries": {
-        "zh-HK": "識得玩，一定跟最紅！滙豐 EveryMile 信用卡優惠全面升級，無論搭車出行定旅遊，都可盡享里數禮遇！ 低至港幣 2 元 = 1 里 1 限時優惠 旅行更識賺 由 2026 年 7 月 1 日至 12 月 31 日，憑滙豐 EveryMile 信用卡可享以下優惠: 海外簽賬優惠 2 階段 1：7 月 1 日至 9 月 30 日 階段 2：10 月 1 日至 12 月 31 日 作合資格海外簽賬並累積簽賬淨額滿港幣 12,000 元，可賺低至 港幣 2 元 = 1 里 💡 提提您，記得海外簽賬前於滙豐 Reward+ 應用程式登記 3 ，登記後方可開始賺…",
-        "zh-CN": "识得玩，一定跟最红！汇丰 EveryMile 信用卡优惠全面升级，无论搭车出行定旅游，都可尽享里数礼遇！ 低至港币 2 元 = 1 里 1 限时优惠 旅行更识赚 由 2026 年 7 月 1 日至 12 月 31 日，凭汇丰 EveryMile 信用卡可享以下优惠: 海外签账优惠 2 阶段 1：7 月 1 日至 9 月 30 日 阶段 2：10 月 1 日至 12 月 31 日 作合资格海外签账并累积签账净额满港币 12,000 元，可赚低至 港币 2 元 = 1 里 💡 提提您，记得海外签账前于汇丰 Reward+ 应用程式登记 3 ，登记后方可开始赚…"
-      },
-      "bodyHash": "e9ee070e51c4",
-      "highlight": "HK$2 = 1 mile",
-      "dates": [
-        "31 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-everymile"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-health-care-special-gba-offer",
-      "title": "Red Hot Health Care Privilege - Healthcare Privileges - Greater Bay Area",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/health-care-special/gba-offer/",
-      "summary": "HSBC Credit Card helps safeguard your everyday wellbeing, so you can care for your body and mind with greater peace of mind. During the promotional period, spend with your HSBC Credit Card at designated healthcare merchants across Hong Kong and the Greater Bay Area to enjoy exclu…",
-      "titles": {
-        "zh-HK": "最紅醫療保健優惠 - 醫療保健優惠 - 大灣區優惠",
-        "zh-CN": "最红医疗保健优惠 - 医疗保健优惠 - 大湾区优惠"
-      },
-      "summaries": {
-        "zh-HK": "滙豐信用卡讓您無憂照顧身心，守護健康日常。 優惠期內，憑滙豐信用卡於本地及大灣區指定醫療保健商戶簽賬，由身體檢查、疫苗接種，激光及眼部護理到中醫，都讓您可享專屬折扣及精選禮遇！ 此外，以指定滙豐信用卡繳付指定滙豐保險計劃新保單之保費，更可享高達額外$4,000「獎賞錢」。全方位照顧您的醫療保健所需！ 未有滙豐信用卡？立即網上申請，可享 高達$1,450「獎賞錢」 迎新禮遇。 立即申請 立即申請 請選擇優惠 醫院 醫療中心 大灣區優惠 其他禮遇 保險 醫院 醫療中心 大灣區優惠 Page tab selected 其他禮遇 保險 深圳希華愛康健醫院 體檢服…",
-        "zh-CN": "汇丰信用卡让您无忧照顾身心，守护健康日常。 优惠期内，凭汇丰信用卡于本地及大湾区指定医疗保健商户签账，由身体检查、疫苗接种，激光及眼部护理到中医，都让您可享专属折扣及精选礼遇！ 此外，以指定汇丰信用卡缴付指定汇丰保险计划新保单之保费，更可享高达额外$4,000「奖赏钱」。全方位照顾您的医疗保健所需！ 未有汇丰信用卡？立即网上申请，可享 高达$1,450「奖赏钱」 迎新礼遇。 立即申请 立即申请 请选择优惠 医院 医疗中心 大湾区优惠 其他礼遇 保险 医院 医疗中心 大湾区优惠 Page tab selected 其他礼遇 保险 深圳希华爱康健医院 体检服…"
-      },
-      "bodyHash": "9c0ed398c061",
-      "highlight": "Up to 50% off",
-      "dates": [
-        "31 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-health-care-special-hospital-offer",
-      "title": "Red Hot Health Care Privilege - Healthcare Privileges - Hospital",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/health-care-special/hospital-offer/",
-      "summary": "HSBC Credit Card helps safeguard your everyday wellbeing, so you can care for your body and mind with greater peace of mind. During the promotional period, spend with your HSBC Credit Card at designated healthcare merchants across Hong Kong and the Greater Bay Area to enjoy exclu…",
-      "titles": {
-        "zh-HK": "最紅醫療保健優惠 - 醫療保健優惠 - 醫院",
-        "zh-CN": "最红医疗保健优惠 - 医疗保健优惠 - 医院"
-      },
-      "summaries": {
-        "zh-HK": "滙豐信用卡讓您無憂照顧身心，守護健康日常。 優惠期內，憑滙豐信用卡於本地及大灣區指定醫療保健商戶簽賬，由身體檢查、疫苗接種，激光及眼部護理到中醫，都讓您可享專屬折扣及精選禮遇！ 此外，以指定滙豐信用卡繳付指定滙豐保險計劃新保單之保費，更可享高達額外$4,000「獎賞錢」。全方位照顧您的醫療保健所需！ 未有滙豐信用卡？立即網上申請，可享 高達$1,450「獎賞錢」 迎新禮遇。 立即申請 立即申請 請選擇優惠 醫院 醫療中心 大灣區優惠 其他禮遇 保險 醫院 Page tab selected 醫療中心 大灣區優惠 其他禮遇 保險 嘉諾撒醫院 指定男／女全身…",
-        "zh-CN": "汇丰信用卡让您无忧照顾身心，守护健康日常。 优惠期内，凭汇丰信用卡于本地及大湾区指定医疗保健商户签账，由身体检查、疫苗接种，激光及眼部护理到中医，都让您可享专属折扣及精选礼遇！ 此外，以指定汇丰信用卡缴付指定汇丰保险计划新保单之保费，更可享高达额外$4,000「奖赏钱」。全方位照顾您的医疗保健所需！ 未有汇丰信用卡？立即网上申请，可享 高达$1,450「奖赏钱」 迎新礼遇。 立即申请 立即申请 请选择优惠 医院 医疗中心 大湾区优惠 其他礼遇 保险 医院 Page tab selected 医疗中心 大湾区优惠 其他礼遇 保险 嘉诺撒医院 指定男／女全身…"
-      },
-      "bodyHash": "1556cb69c03c",
-      "highlight": "Up to 61% off",
-      "dates": [
-        "31 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-health-care-special-insurance-offers",
-      "title": "Red Hot Health Care Privilege - Healthcare Privileges - Insurance",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/health-care-special/insurance-offers/",
-      "summary": "HSBC Credit Card helps safeguard your everyday wellbeing, so you can care for your body and mind with greater peace of mind. During the promotional period, spend with your HSBC Credit Card at designated healthcare merchants across Hong Kong and the Greater Bay Area to enjoy exclu…",
-      "titles": {
-        "zh-HK": "最紅醫療保健優惠 - 醫療保健優惠 - 保險",
-        "zh-CN": "最红医疗保健优惠 - 医疗保健优惠 - 保险"
-      },
-      "summaries": {
-        "zh-HK": "滙豐信用卡讓您無憂照顧身心，守護健康日常。 優惠期內，憑滙豐信用卡於本地及大灣區指定醫療保健商戶簽賬，由身體檢查、疫苗接種，激光及眼部護理到中醫，都讓您可享專屬折扣及精選禮遇！ 此外，以指定滙豐信用卡繳付指定滙豐保險計劃新保單之保費，更可享高達額外$4,000「獎賞錢」。全方位照顧您的醫療保健所需！ 未有滙豐信用卡？立即網上申請，可享 高達$1,450「獎賞錢」 迎新禮遇。 立即申請 立即申請 請選擇優惠 醫院 醫療中心 大灣區優惠 其他禮遇 保險 醫院 醫療中心 大灣區優惠 其他禮遇 保險 Page tab selected 憑 滙豐Visa信用卡 向…",
-        "zh-CN": "汇丰信用卡让您无忧照顾身心，守护健康日常。 优惠期内，凭汇丰信用卡于本地及大湾区指定医疗保健商户签账，由身体检查、疫苗接种，激光及眼部护理到中医，都让您可享专属折扣及精选礼遇！ 此外，以指定汇丰信用卡缴付指定汇丰保险计划新保单之保费，更可享高达额外$4,000「奖赏钱」。全方位照顾您的医疗保健所需！ 未有汇丰信用卡？立即网上申请，可享 高达$1,450「奖赏钱」 迎新礼遇。 立即申请 立即申请 请选择优惠 医院 医疗中心 大湾区优惠 其他礼遇 保险 医院 医疗中心 大湾区优惠 其他礼遇 保险 Page tab selected 凭 汇丰Visa信用卡 向…"
-      },
-      "bodyHash": "9a6db28238a8",
-      "highlight": "up to $1,450 RewardCash",
-      "dates": [
-        "30 May 2026"
-      ],
-      "validUntil": "2026-05-30",
-      "merchants": [],
-      "cards": [
-        "hsbc-premier-mastercard"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-health-care-special-medical-center-offer",
-      "title": "Red Hot Health Care Privilege - Healthcare Privileges - Medical Center",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/health-care-special/medical-center-offer/",
-      "summary": "HSBC Credit Card helps safeguard your everyday wellbeing, so you can care for your body and mind with greater peace of mind. During the promotional period, spend with your HSBC Credit Card at designated healthcare merchants across Hong Kong and the Greater Bay Area to enjoy exclu…",
-      "titles": {},
-      "summaries": {},
-      "bodyHash": "ace2d0b2e996",
-      "highlight": "12% off",
-      "dates": [
-        "31 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-health-care-special-other-offer",
-      "title": "Red Hot Health Care Privilege - Healthcare Privileges - Others",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/health-care-special/other-offer/",
-      "summary": "HSBC Credit Card helps safeguard your everyday wellbeing, so you can care for your body and mind with greater peace of mind. During the promotional period, spend with your HSBC Credit Card at designated healthcare merchants across Hong Kong and the Greater Bay Area to enjoy exclu…",
-      "titles": {
-        "zh-HK": "最紅醫療保健優惠 - 醫療保健優惠 - 其他禮遇",
-        "zh-CN": "最红医疗保健优惠 - 医疗保健优惠 - 其他礼遇"
-      },
-      "summaries": {
-        "zh-HK": "滙豐信用卡讓您無憂照顧身心，守護健康日常。 優惠期內，憑滙豐信用卡於本地及大灣區指定醫療保健商戶簽賬，由身體檢查、疫苗接種，激光及眼部護理到中醫，都讓您可享專屬折扣及精選禮遇！ 此外，以指定滙豐信用卡繳付指定滙豐保險計劃新保單之保費，更可享高達額外$4,000「獎賞錢」。全方位照顧您的醫療保健所需！ 未有滙豐信用卡？立即網上申請，可享 高達$1,450「獎賞錢」 迎新禮遇。 立即申請 立即申請 請選擇優惠 醫院 醫療中心 大灣區優惠 其他禮遇 保險 醫院 醫療中心 大灣區優惠 其他禮遇 Page tab selected 保險 Furmomo 寵物護理服…",
-        "zh-CN": "汇丰信用卡让您无忧照顾身心，守护健康日常。 优惠期内，凭汇丰信用卡于本地及大湾区指定医疗保健商户签账，由身体检查、疫苗接种，激光及眼部护理到中医，都让您可享专属折扣及精选礼遇！ 此外，以指定汇丰信用卡缴付指定汇丰保险计划新保单之保费，更可享高达额外$4,000「奖赏钱」。全方位照顾您的医疗保健所需！ 未有汇丰信用卡？立即网上申请，可享 高达$1,450「奖赏钱」 迎新礼遇。 立即申请 立即申请 请选择优惠 医院 医疗中心 大湾区优惠 其他礼遇 保险 医院 医疗中心 大湾区优惠 其他礼遇 Page tab selected 保险 Furmomo 宠物护理服…"
-      },
-      "bodyHash": "04ad88851954",
-      "highlight": "Up to 12% off",
-      "dates": [
-        "31 May 2026",
-        "31 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-quality-healthcare-age-based-check-ups",
-      "title": "Red Hot Health Care Privilege - Quality HealthCare - Age-based Check-ups",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/quality-healthcare/age-based-check-ups/",
-      "summary": "Besides exercise, regular check-ups are vital to maintaining your health. From 1 September to 31 December 2026, enjoy up to 25% off designated healthcare services and eShop products at Quality HealthCare with your HSBC credit card! Use your RewardCash just the way you like. Downl…",
-      "titles": {
-        "zh-HK": "最紅醫療保健優惠 - 卓健醫療 - 分齡體格檢查",
-        "zh-CN": "最红医疗保健优惠 - 卓健医疗 - 分龄体格检查"
-      },
-      "summaries": {
-        "zh-HK": "關心自己的健康，除了要多做運動，更要定期進行身體檢查！由2026年9月1日至12月31日，憑滙豐信用卡於卓健醫療簽賬，購買指定醫健服務及網店產品可享低至75折優惠！ 「獎賞錢」易賺易使，想點都可以，想點更Easy，立即下載，全方位體驗！ 全城最好的滙豐信用卡*，一卡百應！ 請選擇優惠 分齡體格檢查 主題健康檢查 精選單項檢查 預防疫苗 中醫服務 醫健產品 分齡體格檢查 Page tab selected 主題健康檢查 精選單項檢查 預防疫苗 中醫服務 醫健產品 卓健醫療體檢中心 服務 一般零售價 滙豐信用卡尊享價 卓健診所 卓健eShop CS code…",
-        "zh-CN": "关心自己的健康，除了要多做运动，更要定期进行身体检查！由2026年9月1日至12月31日，凭滙丰信用卡于卓健医疗签账，购买指定医健服务及网店产品可享低至75折优惠！ \"奖赏钱\" 易赚易用，想怎样都行，想怎样都更简单，立即下载，全方位体验！ 全城最好的汇丰信用卡*，一卡百应！ 请选择优惠 分龄体格检查 主题健康检查 精选单项检查 预防疫苗 中医服务 医健产品 分龄体格检查 Page tab selected 主题健康检查 精选单项检查 预防疫苗 中医服务 医健产品 卓健医疗体检中心 服务 一般零售价 汇丰信用卡尊享价 卓健诊所 卓健eShop CS cod…"
-      },
-      "bodyHash": "6a2cb8bd49c7",
-      "highlight": "up to 25% off",
-      "dates": [
-        "31 December 2026",
-        "1 September 2026",
-        "31 January 2027"
-      ],
-      "validUntil": "2027-01-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-quality-healthcare-chinese-medicine-services",
-      "title": "Red Hot Health Care Privilege - Quality HealthCare - Chinese Medicine Services",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/quality-healthcare/chinese-medicine-services/",
-      "summary": "Besides exercise, regular check-ups are vital to maintaining your health. From 1 September to 31 December 2026, enjoy up to 25% off designated healthcare services and eShop products at Quality HealthCare with your HSBC credit card! Use your RewardCash just the way you like. Downl…",
-      "titles": {
-        "zh-HK": "最紅醫療保健優惠 - 卓健醫療 - 中醫服務",
-        "zh-CN": "最红医疗保健优惠 - 卓健医疗 - 中医服务"
-      },
-      "summaries": {
-        "zh-HK": "關心自己的健康，除了要多做運動，更要定期進行身體檢查！由2026年9月1日至12月31日，憑滙豐信用卡於卓健醫療簽賬，購買指定醫健服務及網店產品可享低至75折優惠！ 「獎賞錢」易賺易使，想點都可以，想點更Easy，立即下載，全方位體驗！ 全城最好的滙豐信用卡*，一卡百應！ 請選擇優惠 分齡體格檢查 主題健康檢查 精選單項檢查 預防疫苗 中醫服務 醫健產品 分齡體格檢查 主題健康檢查 精選單項檢查 預防疫苗 中醫服務 Page tab selected 醫健產品 卓健中醫醫療中心 服務 一般零售價 滙豐信用卡尊享價 卓健診所 卓健eShop CS code…",
-        "zh-CN": "关心自己的健康，除了要多做运动，更要定期进行身体检查！由2026年9月1日至12月31日，凭滙丰信用卡于卓健医疗签账，购买指定医健服务及网店产品可享低至75折优惠！ \"奖赏钱\" 易赚易用，想怎样都行，想怎样都更简单，立即下载，全方位体验！ 全城最好的汇丰信用卡*，一卡百应！ 请选择优惠 分龄体格检查 主题健康检查 精选单项检查 预防疫苗 中医服务 医健产品 分龄体格检查 主题健康检查 精选单项检查 预防疫苗 中医服务 Page tab selected 医健产品 卓健中医医疗中心 服务 一般零售价 汇丰信用卡尊享价 卓健诊所 卓健eShop CS cod…"
-      },
-      "bodyHash": "7e84983d1e7d",
-      "highlight": "up to 25% off",
-      "dates": [
-        "31 December 2026",
-        "1 September 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-quality-healthcare-selected-single-screening",
-      "title": "Red Hot Health Care Privilege - Quality HealthCare - Selected Single Screenings",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/quality-healthcare/selected-single-screening/",
-      "summary": "Besides exercise, regular check-ups are vital to maintaining your health. From 1 September to 31 December 2026, enjoy up to 25% off designated healthcare services and eShop products at Quality HealthCare with your HSBC credit card! Use your RewardCash just the way you like. Downl…",
-      "titles": {
-        "zh-HK": "最紅醫療保健優惠 - 卓健醫療 - 精選單項檢查",
-        "zh-CN": "最红医疗保健优惠 - 卓健医疗 - 精选单项检查"
-      },
-      "summaries": {
-        "zh-HK": "關心自己的健康，除了要多做運動，更要定期進行身體檢查！由2026年9月1日至12月31日，憑滙豐信用卡於卓健醫療簽賬，購買指定醫健服務及網店產品可享低至75折優惠！ 「獎賞錢」易賺易使，想點都可以，想點更Easy，立即下載，全方位體驗！ 全城最好的滙豐信用卡*，一卡百應！ 請選擇優惠 分齡體格檢查 主題健康檢查 精選單項檢查 預防疫苗 中醫服務 醫健產品 分齡體格檢查 主題健康檢查 精選單項檢查 Page tab selected 預防疫苗 中醫服務 醫健產品 卓健醫療體檢中心 服務 一般零售價 滙豐信用卡尊享價 卓健診所 卓健eShop CS code…",
-        "zh-CN": "关心自己的健康，除了要多做运动，更要定期进行身体检查！由2026年9月1日至12月31日，凭滙丰信用卡于卓健医疗签账，购买指定医健服务及网店产品可享低至75折优惠！ \"奖赏钱\" 易赚易用，想怎样都行，想怎样都更简单，立即下载，全方位体验！ 全城最好的汇丰信用卡*，一卡百应！ 请选择优惠 分龄体格检查 主题健康检查 精选单项检查 预防疫苗 中医服务 医健产品 分龄体格检查 主题健康检查 精选单项检查 Page tab selected 预防疫苗 中医服务 医健产品 卓健医疗体检中心 服务 一般零售价 汇丰信用卡尊享价 卓健诊所 卓健eShop CS cod…"
-      },
-      "bodyHash": "10fa916d24a8",
-      "highlight": "up to 25% off",
-      "dates": [
-        "31 December 2026",
-        "1 September 2026",
-        "31 January 2027"
-      ],
-      "validUntil": "2027-01-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-quality-healthcare-vaccinations",
-      "title": "Red Hot Health Care Privilege - Quality HealthCare - Vaccinations",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/quality-healthcare/vaccinations/",
-      "summary": "Besides exercise, regular check-ups are vital to maintaining your health. From 1 September to 31 December 2026, enjoy up to 25% off designated healthcare services and eShop products at Quality HealthCare with your HSBC credit card! Use your RewardCash just the way you like. Downl…",
-      "titles": {},
-      "summaries": {},
-      "bodyHash": "69c6fa8052e8",
-      "highlight": "up to 25% off",
-      "dates": [
-        "31 December 2026",
-        "1 September 2026",
-        "31 January 2027"
-      ],
-      "validUntil": "2027-01-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-premier-mastercard"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "health-care-special-quality-healthcare-wellness-products",
-      "title": "Red Hot Health Care Privilege - Quality HealthCare - Wellness Products",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/health-care-special/quality-healthcare/wellness-products/",
-      "summary": "Besides exercise, regular check-ups are vital to maintaining your health. From 1 September to 31 December 2026, enjoy up to 25% off designated healthcare services and eShop products at Quality HealthCare with your HSBC credit card! Use your RewardCash just the way you like. Downl…",
-      "titles": {
-        "zh-HK": "最紅醫療保健優惠 - 卓健醫療 - 醫健產品",
-        "zh-CN": "最红医疗保健优惠 - 卓健医疗 - 医健产品"
-      },
-      "summaries": {
-        "zh-HK": "關心自己的健康，除了要多做運動，更要定期進行身體檢查！由2026年9月1日至12月31日，憑滙豐信用卡於卓健醫療簽賬，購買指定醫健服務及網店產品可享低至75折優惠！ 「獎賞錢」易賺易使，想點都可以，想點更Easy，立即下載，全方位體驗！ 全城最好的滙豐信用卡*，一卡百應！ 請選擇優惠 分齡體格檢查 主題健康檢查 精選單項檢查 預防疫苗 中醫服務 醫健產品 分齡體格檢查 主題健康檢查 精選單項檢查 預防疫苗 中醫服務 醫健產品 Page tab selected 卓健網店醫健產品（如無特別註明，請輸入優惠碼「滙豐信用卡首6位數字+HSBC2026」以享優惠…",
-        "zh-CN": "关心自己的健康，除了要多做运动，更要定期进行身体检查！由2026年9月1日至12月31日，凭滙丰信用卡于卓健医疗签账，购买指定医健服务及网店产品可享低至75折优惠！ \"奖赏钱\" 易赚易用，想怎样都行，想怎样都更简单，立即下载，全方位体验！ 全城最好的汇丰信用卡*，一卡百应！ 请选择优惠 分龄体格检查 主题健康检查 精选单项检查 预防疫苗 中医服务 医健产品 分龄体格检查 主题健康检查 精选单项检查 预防疫苗 中医服务 医健产品 Page tab selected 卓健网店医健产品（如无特别注明，请输入优惠码「滙丰信用卡首6位数字+HSBC2026」以享优…"
-      },
-      "bodyHash": "72f817c7040a",
-      "highlight": "up to 25% off",
-      "dates": [
-        "31 December 2026",
-        "1 September 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "premier-card-exclusive-offer-dining",
-      "title": "Exclusive privileges for HSBC Premier Mastercard® Credit Card - Dining",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/premier-card-exclusive-offer/dining/",
-      "summary": "You can enjoy the following exclusive privileges from now until 31 December 2026 (unless specified) with your HSBC Premier Mastercard ® Credit Card: Buy-1-get-1-free on set dinners at designated Michelin-starred restaurants Earn up to an extra $4,000 RewardCash by paying new poli…",
-      "titles": {
-        "zh-HK": "滙豐卓越理財信用卡®尊享優惠 - 美饌",
-        "zh-CN": "汇丰卓越理财信用卡®尊享优惠 - 美馔"
-      },
-      "summaries": {
-        "zh-HK": "憑滙豐卓越理財信用卡由即日起至2026年12月31日（除特別聲明外）亦可尊享以下禮遇： 指定米芝蓮星級餐廳晚膳套餐買一送一 向滙豐保險繳付指定保險計劃新保單之保費可獲高達額外$4,000「獎賞錢」回贈 請選擇優惠 置地廣塲 美饌 保險 旅遊 購物 置地廣塲 美饌 Page tab selected 保險 旅遊 購物 於以下指定餐廳惠顧晚膳套餐，可享買一送一優惠。 米芝蓮星級餐廳 Amber 置地文華東方酒店7樓 詳情 關閉 此優惠只適用於Amber七道菜特別體驗餐單。 餐單會根據季節性而調整，請參考此網址。如有任何相關餐單的疑問，請聯繫餐廳。 訂座網址：…",
-        "zh-CN": "凭汇丰卓越理财信用卡由即日起至2026年12月31日（除特别声明外）亦可尊享以下礼遇： 指定米芝莲星级餐厅晚膳套餐买一送一 向汇丰保险缴付指定保险计划新保单之保费可获高达额外$4,000「奖赏钱」回赠 请选择优惠 置地廣塲 美馔 保险 旅游 购物 置地廣塲 美馔 Page tab selected 保险 旅游 购物 于以下指定餐厅惠顾晚膳套餐，可享买一送一优惠。 米芝莲星级餐厅 Amber 置地文华东方酒店7楼 详情 关闭 此优惠只适用于Amber七道菜特别体验餐单。 餐单会根据季节性而调整，请参考此网址。如有任何相关餐单的疑问，请联系餐厅。 订座网址：…"
-      },
-      "bodyHash": "244d063601e5",
-      "highlight": "$4,000 RewardCash",
-      "dates": [
-        "31 December 2026",
-        "25 December 2026",
-        "25 September 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-premier-mastercard",
-        "hsbc-prive"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "premier-card-exclusive-offer-insurance",
-      "title": "Exclusive privileges for HSBC Premier Mastercard® Credit Card - Insurance",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/premier-card-exclusive-offer/insurance/",
-      "summary": "You can enjoy the following exclusive privileges from now until 31 December 2026 (unless specified) with your HSBC Premier Mastercard ® Credit Card: Buy-1-get-1-free on set dinners at designated Michelin-starred restaurants Earn up to an extra $4,000 RewardCash by paying new poli…",
-      "titles": {
-        "zh-HK": "滙豐卓越理財信用卡®尊享優惠 - 保險",
-        "zh-CN": "汇丰卓越理财信用卡®尊享优惠 - 保险"
-      },
-      "summaries": {
-        "zh-HK": "憑滙豐卓越理財信用卡由即日起至2026年12月31日（除特別聲明外）亦可尊享以下禮遇： 指定米芝蓮星級餐廳晚膳套餐買一送一 向滙豐保險繳付指定保險計劃新保單之保費可獲高達額外$4,000「獎賞錢」回贈 請選擇優惠 置地廣塲 美饌 保險 旅遊 購物 置地廣塲 美饌 保險 Page tab selected 旅遊 購物 憑滙豐卓越理財信用卡向滙豐保險繳付指定保險計劃新保單之保費，可獲高達額外$4,000「獎賞錢」。 保費金額為 (以折扣前每個合資格計劃計算) 以「獎賞錢」形式發放的保費回贈 介乎港幣5,000元至港幣59,999元 $50 獎賞錢 介乎由港幣…",
-        "zh-CN": "凭汇丰卓越理财信用卡由即日起至2026年12月31日（除特别声明外）亦可尊享以下礼遇： 指定米芝莲星级餐厅晚膳套餐买一送一 向汇丰保险缴付指定保险计划新保单之保费可获高达额外$4,000「奖赏钱」回赠 请选择优惠 置地廣塲 美馔 保险 旅游 购物 置地廣塲 美馔 保险 Page tab selected 旅游 购物 凭汇丰卓越理财信用卡向汇丰保险缴付指定保险计划新保单之保费，可获高达额外$4,000「奖赏钱」。 保费金额为 (以折扣前每个合资格计划计算) 以「奖赏钱」形式发放的保费回赠 介乎港币5,000元至港币59,999元 $50 奖赏钱 介乎由港币…"
-      },
-      "bodyHash": "967d68e59b15",
-      "highlight": "$4,000 RewardCash",
-      "dates": [
-        "31 December 2026",
-        "11 July 2025"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-premier-mastercard"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "premier-card-exclusive-offer-landmark",
-      "title": "Exclusive privileges for HSBC Premier Mastercard® Credit Card - LANDMARK",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/premier-card-exclusive-offer/landmark/",
-      "summary": "You can enjoy the following exclusive privileges from now until 31 December 2026 (unless specified) with your HSBC Premier Mastercard ® Credit Card: Buy-1-get-1-free on set dinners at designated Michelin-starred restaurants Earn up to an extra $4,000 RewardCash by paying new poli…",
-      "titles": {
-        "zh-HK": "滙豐卓越理財信用卡®尊享優惠 - 置地廣塲",
-        "zh-CN": "汇丰卓越理财信用卡®尊享优惠 - 置地廣塲"
-      },
-      "summaries": {
-        "zh-HK": "憑滙豐卓越理財信用卡由即日起至2026年12月31日（除特別聲明外）亦可尊享以下禮遇： 指定米芝蓮星級餐廳晚膳套餐買一送一 向滙豐保險繳付指定保險計劃新保單之保費可獲高達額外$4,000「獎賞錢」回贈 請選擇優惠 置地廣塲 美饌 保險 旅遊 購物 置地廣塲 Page tab selected 美饌 保險 旅遊 購物 由2026年11月19日至12月26日，於置地廣塲以滙豐卓越理財信用卡 ® 或HSBC Privé簽賬，可享以下獎賞。 單張發票簽賬淨額 額外BESPOKE 雋環獎賞積分 BESPOKE 雋環獎賞禮券 「告羅士打酒店・聖誕傳奇」 入場券 La…",
-        "zh-CN": "凭汇丰卓越理财信用卡由即日起至2026年12月31日（除特别声明外）亦可尊享以下礼遇： 指定米芝莲星级餐厅晚膳套餐买一送一 向汇丰保险缴付指定保险计划新保单之保费可获高达额外$4,000「奖赏钱」回赠 请选择优惠 置地廣塲 美馔 保险 旅游 购物 置地廣塲 Page tab selected 美馔 保险 旅游 购物 由2026年11月19日至12月26日，于置地廣塲以汇丰卓越理财信用卡 ® 或HSBC Privé签账，可享以下奖赏。 单张发票签账净额 额外BESPOKE 雋環奖赏积分 BESPOKE 雋環奖赏礼券 「告罗士打酒店・圣诞传奇」 入场券 La…"
-      },
-      "bodyHash": "fedc4ccf25b1",
-      "highlight": "$4,000 RewardCash",
-      "dates": [
-        "31 December 2026",
-        "26 December 2026",
-        "10 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-premier-mastercard",
-        "hsbc-prive"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-09-27",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "premier-card-exclusive-offer-shopping",
-      "title": "Exclusive privileges for HSBC Premier Mastercard® Credit Card - Shopping",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/premier-card-exclusive-offer/shopping/",
-      "summary": "You can enjoy the following exclusive privileges from now until 31 December 2026 (unless specified) with your HSBC Premier Mastercard ® Credit Card: Buy-1-get-1-free on set dinners at designated Michelin-starred restaurants Earn up to an extra $4,000 RewardCash by paying new poli…",
-      "titles": {
-        "zh-HK": "滙豐卓越理財信用卡®尊享優惠 - 購物",
-        "zh-CN": "汇丰卓越理财信用卡®尊享优惠 - 购物"
-      },
-      "summaries": {
-        "zh-HK": "憑滙豐卓越理財信用卡由即日起至2026年12月31日（除特別聲明外）亦可尊享以下禮遇： 指定米芝蓮星級餐廳晚膳套餐買一送一 向滙豐保險繳付指定保險計劃新保單之保費可獲高達額外$4,000「獎賞錢」回贈 請選擇優惠 置地廣塲 美饌 保險 旅遊 購物 置地廣塲 美饌 保險 旅遊 購物 Page tab selected 推廣期：即日起至2026年12月31日 於全新滙豐卓越理財Apple Store選購指定Apple產品享高達5%回贈優惠，優惠範圍包括最新的iPhone 16。 瀏覽滙豐卓越理財Apple Store 請 按此 參閱詳情、條款及細則。 「獎賞…",
-        "zh-CN": "凭汇丰卓越理财信用卡由即日起至2026年12月31日（除特别声明外）亦可尊享以下礼遇： 指定米芝莲星级餐厅晚膳套餐买一送一 向汇丰保险缴付指定保险计划新保单之保费可获高达额外$4,000「奖赏钱」回赠 请选择优惠 置地廣塲 美馔 保险 旅游 购物 置地廣塲 美馔 保险 旅游 购物 Page tab selected 推广期：即日起至2026年12月31日 于全新汇丰卓越理财Apple Store选购指定Apple产品享高达5%回赠优惠，优惠范围包括最新的iPhone 16。 浏览汇丰卓越理财Apple Store 请 按此 参阅详情、条款及细则。 「奖赏…"
-      },
-      "bodyHash": "d40caf67c93d",
-      "highlight": "up to 5% cashback",
-      "dates": [
-        "31 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-premier-mastercard"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "premier-card-exclusive-offer-travel",
-      "title": "Exclusive privileges for HSBC Premier Mastercard® Credit Card - Travel",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/premier-card-exclusive-offer/travel/",
-      "summary": "You can enjoy the following exclusive privileges from now until 31 December 2026 (unless specified) with your HSBC Premier Mastercard ® Credit Card: Buy-1-get-1-free on set dinners at designated Michelin-starred restaurants Earn up to an extra $4,000 RewardCash by paying new poli…",
-      "titles": {
-        "zh-HK": "滙豐卓越理財信用卡®尊享優惠 - 旅遊",
-        "zh-CN": "汇丰卓越理财信用卡®尊享优惠 - 旅游"
-      },
-      "summaries": {
-        "zh-HK": "憑滙豐卓越理財信用卡由即日起至2026年12月31日（除特別聲明外）亦可尊享以下禮遇： 指定米芝蓮星級餐廳晚膳套餐買一送一 向滙豐保險繳付指定保險計劃新保單之保費可獲高達額外$4,000「獎賞錢」回贈 請選擇優惠 置地廣塲 美饌 保險 旅遊 購物 置地廣塲 美饌 保險 旅遊 Page tab selected 購物 Trip.com 經Trip.com指定活動網頁（ https://hk.trip.com/w/hsbc-premiermastercard-tc ）預訂時輸入指定優惠碼，可享以下優惠： 預訂酒店: 優惠折扣 簽賬淨額要求 指定優惠碼 88折…",
-        "zh-CN": "凭汇丰卓越理财信用卡由即日起至2026年12月31日（除特别声明外）亦可尊享以下礼遇： 指定米芝莲星级餐厅晚膳套餐买一送一 向汇丰保险缴付指定保险计划新保单之保费可获高达额外$4,000「奖赏钱」回赠 请选择优惠 置地廣塲 美馔 保险 旅游 购物 置地廣塲 美馔 保险 旅游 Page tab selected 购物 Trip.com 经Trip.com指定活动网页（ https://hk.trip.com/w/hsbc-premiermastercard-tc ）预订时输入指定优惠码，可享以下优惠： 预订酒店: 优惠折扣 签账净额要求 指定优惠码 88折…"
-      },
-      "bodyHash": "a0add85dba20",
-      "highlight": "12% off",
-      "dates": [
-        "31 December 2026",
-        "1 January 2026",
-        "15 January 2027",
-        "11 July 2025"
-      ],
-      "validUntil": "2027-01-15",
-      "merchants": [
-        "Trip.com"
-      ],
-      "cards": [
-        "hsbc-premier-mastercard"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-dining-special-festive-dining-dining-offer",
-      "title": "Red Hot Dining Special - Festive Dining - Dining offers",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-dining-special/festive-dining/dining-offer/",
-      "summary": "Starting from 16 November 2026 to 28 February 2027, enjoy exclusive dining offers with your HSBC credit card at over 30 designated merchants, sail through Christmas and Lunar New Year with festive dining discount of up to 52% off. Please select one of the offers to see more detai…",
-      "titles": {
-        "zh-HK": "最紅飲食優惠 - 節日美饌 - 美饌優惠",
-        "zh-CN": "最红饮食优惠 - 节日美馔 - 美馔优惠"
-      },
-      "summaries": {
-        "zh-HK": "由2026年11月16日至2027年2月28日，憑滙豐信用卡簽賬可於30多家指定商家享有專屬餐飲優惠，歡度聖誕和農曆新年，並享有低至四八折的節日餐飲折扣。 請選擇優惠 酒店優惠 美饌優惠 購物優惠 酒店優惠 美饌優惠 Page tab selected 購物優惠 Ami 惠顧第二份嚐味晚餐可享半價優惠（正價：港幣1,688元起） - 優惠不適用於 10% 服務費、飲品、附加費及7 人或以上的私人活動。 - 必須提前訂座方可享有此優惠。請於訂座時表明有意使用此優惠。若訂座時未有事先要求使用此優惠，將不獲折扣。 - 此優惠不可與其他優惠及推廣同時使用。 -…",
-        "zh-CN": "由2026年11月16日至2027年2月28日，凭汇丰信用卡签账可于30多家指定商家享有专属餐饮优惠，欢度圣诞和农历新年，并享有低至四八折的节日餐饮折扣。 请选择优惠 酒店优惠 美馔优惠 购物优惠 酒店优惠 美馔优惠 Page tab selected 购物优惠 Ami 惠顾第二份尝味晚餐可享半价优惠（正价：港币1,688元起） - 优惠不适用于 10% 服务费、饮品、附加费及7 人或以上的私人活动。 - 必须提前订座方可享有此优惠。请于订座时表明有意使用此优惠。若订座时未有事先要求使用此优惠，将不获折扣。 - 此优惠不可与其他优惠及推广同时使用。 -…"
-      },
-      "bodyHash": "3cb913a7e09f",
-      "highlight": "up to 52% off",
-      "dates": [
-        "16 November 2026",
-        "28 February 2027",
-        "31 December 2026",
-        "14 February 2027"
-      ],
-      "validUntil": "2027-02-28",
-      "merchants": [],
-      "cards": [
-        "hsbc-everymile",
-        "hsbc-pulse",
-        "hsbc-signature",
-        "hsbc-premier-mastercard",
-        "hsbc-red",
-        "hsbc-easy"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-dining-special-festive-dining-hotel-offer",
-      "title": "Red Hot Dining Special - Festive Dining - Hotel offers",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-dining-special/festive-dining/hotel-offer/",
-      "summary": "Starting from 16 November 2026 to 28 February 2027, enjoy exclusive dining offers with your HSBC credit card at over 30 designated merchants, sail through Christmas and Lunar New Year with festive dining discount of up to 52% off. Please select one of the offers to see more detai…",
-      "titles": {
-        "zh-HK": "最紅飲食優惠 - 節日美饌 - 酒店優惠",
-        "zh-CN": "最红饮食优惠 - 节日美馔 - 酒店优惠"
-      },
-      "summaries": {
-        "zh-HK": "由2026年11月16日至2027年2月28日，憑滙豐信用卡簽賬可於30多家指定商家享有專屬餐飲優惠，歡度聖誕和農曆新年，並享有低至四八折的節日餐飲折扣。 請選擇優惠 酒店優惠 美饌優惠 購物優惠 酒店優惠 Page tab selected 美饌優惠 購物優惠 銅鑼灣如心酒店 阿翁小館 指定「經典珍饈套餐」48折 - 優惠不適用於2026年12月20至21日、2027年1月1日及2月5至8日。 - 須另收以正價計算之加一服務費、茶芥及前菜。 - 優惠不可與任何其他優惠同時使用。 - 優惠只適用於每枱最少2人。 - 優惠需預先一天前訂座方可使用。 - 圖…",
-        "zh-CN": "由2026年11月16日至2027年2月28日，凭汇丰信用卡签账可于30多家指定商家享有专属餐饮优惠，欢度圣诞和农历新年，并享有低至四八折的节日餐饮折扣。 请选择优惠 酒店优惠 美馔优惠 购物优惠 酒店优惠 Page tab selected 美馔优惠 购物优惠 铜锣湾如心酒店 阿翁小馆 指定「经典珍馐套餐」48折 - 优惠不适用于2026年12月20至21日、2027年1月1日及2月5至8日。 - 须另收以正价计算之加一服务费、茶芥及前菜。 - 优惠不可与任何其他优惠同时使用。 - 优惠只适用于每枱最少2人。 - 优惠需预先一天前订座方可使用。 - 图…"
-      },
-      "bodyHash": "38327f44288f",
-      "highlight": "up to 52% off",
-      "dates": [
-        "16 November 2026",
-        "28 February 2027",
-        "21 December 2026",
-        "1 January 2027"
-      ],
-      "validUntil": "2027-02-28",
-      "merchants": [],
-      "cards": [
-        "hsbc-everymile",
-        "hsbc-pulse",
-        "hsbc-signature",
-        "hsbc-premier-mastercard",
-        "hsbc-red",
-        "hsbc-easy"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-dining-special-festive-dining-shopping-offer",
-      "title": "Red Hot Dining Special - Festive Dining - Shopping offers",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-dining-special/festive-dining/shopping-offer/",
-      "summary": "Starting from 16 November 2026 to 28 February 2027, enjoy exclusive dining offers with your HSBC credit card at over 30 designated merchants, sail through Christmas and Lunar New Year with festive dining discount of up to 52% off. Please select one of the offers to see more detai…",
-      "titles": {
-        "zh-HK": "最紅飲食優惠 - 節日美饌 - 購物優惠",
-        "zh-CN": "最红饮食优惠 - 节日美馔 - 购物优惠"
-      },
-      "summaries": {
-        "zh-HK": "由2026年11月16日至2027年2月28日，憑滙豐信用卡簽賬可於30多家指定商家享有專屬餐飲優惠，歡度聖誕和農曆新年，並享有低至四八折的節日餐飲折扣。 請選擇優惠 酒店優惠 美饌優惠 購物優惠 酒店優惠 美饌優惠 購物優惠 Page tab selected agnès b. café 聖誕早鳥優惠：購買聖誕全個蛋糕及禮物籃可獲85折優惠 農曆新年早鳥優惠：購買農曆新年禮盒及禮物籃可獲85折優惠 聖誕早鳥優惠： - 優惠推廣期為2026年11月16日至12月10日。 - 優惠不可兌換現金、貨品及其他優惠。 - 優惠不可與其他優惠同時使用。 - 上述優…",
-        "zh-CN": "由2026年11月16日至2027年2月28日，凭汇丰信用卡签账可于30多家指定商家享有专属餐饮优惠，欢度圣诞和农历新年，并享有低至四八折的节日餐饮折扣。 请选择优惠 酒店优惠 美馔优惠 购物优惠 酒店优惠 美馔优惠 购物优惠 Page tab selected agnès b. café 圣诞早鸟优惠：购买圣诞全个蛋糕及礼物篮可获85折优惠 农历新年早鸟优惠：购买农历新年礼盒及礼物篮可获85折优惠 圣诞早鸟优惠： - 优惠推广期为2026年11月16日至12月10日。 - 优惠不可兑换现金、货品及其他优惠。 - 优惠不可与其他优惠同时使用。 - 上述优…"
-      },
-      "bodyHash": "4cbe96b44dc6",
-      "highlight": "up to 52% off",
-      "dates": [
-        "16 November 2026",
-        "28 February 2027",
-        "10 December 2026",
-        "31 January 2027"
-      ],
-      "validUntil": "2027-02-28",
-      "merchants": [
-        "agnès b."
-      ],
-      "cards": [
-        "hsbc-everymile",
-        "hsbc-pulse",
-        "hsbc-signature",
-        "hsbc-premier-mastercard",
-        "hsbc-red",
-        "hsbc-easy"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-dining-special-maxim-dinner-menu",
-      "title": "Red Hot Dining Special - Maxim's Chinese Cuisine - Up to 40% off Designated Dinner Set Menu",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-dining-special/maxim/dinner-menu/",
-      "summary": "From 1 September to 30 November 2026, enjoy the following offers at more than 40 designated Maxim's Chinese Cuisine dining outlets with your HSBC credit card: Offer 1: Get up to 40% off dinner set menu for 4/6/12 diners at designated Maxim's Chinese Cuisine dining outlets Offer 2…",
-      "titles": {
-        "zh-HK": "最紅飲食優惠 - 美心中菜 - 低至6折指定晩膳套餐",
-        "zh-CN": "最红饮食优惠 - 美心中菜 - 低至6折指定晩膳套餐"
-      },
-      "summaries": {
-        "zh-HK": "由2026年9月1日至11月30日，憑滙豐信用卡於超過40間指定美心中菜食府簽賬可專享以下優惠： 優惠1：於指定美心中菜食府惠顧指定晚膳堂食4/6/12人套餐可享低至6折優惠 優惠2：由2026年9月1至30日，惠顧晚膳堂食、外賣自取或美心中菜網上外賣平台單一簽賬滿港幣600元可獲總值港幣300元美心中菜現金券／電子現金券（每張現金券面值為港幣150元） 優惠3：主餐牌外賣自取8折優惠 優惠4：由2026年9月1至27日，中秋盆菜及指定佳節食品可享低至78折優惠 優惠5：於全線美心皇宮、翠園、八月花、潮庭及潮江春預訂指定百日宴或壽宴菜單，可享免費無限暢飲…",
-        "zh-CN": "由2026年9月1日至11月30日，凭汇丰信用卡于超过40间指定美心中菜食府签账可专享以下优惠： 优惠1：于指定美心中菜食府惠顾指定晚膳堂食4/6/12人套餐可享低至6折优惠 优惠2：由2026年9月1至30日，惠顾晚膳堂食、外卖自取或美心中菜网上外卖平台单一签账满港币600元可获总值港币300元美心中菜现金券／电子现金券（每张现金券面值为港币150元） 优惠3：主餐牌外卖自取8折优惠 优惠4：由2026年9月1至27日，中秋盆菜及指定佳节食品可享低至78折优惠 优惠5：于全线美心皇宫、翠园、八月花、潮庭及潮江春预订指定百日宴或寿宴菜单，可享免费无限畅饮…"
-      },
-      "bodyHash": "43782a86749f",
-      "highlight": "up to 40% off",
-      "dates": [
-        "30 November 2026",
-        "30 September 2026",
-        "27 September 2026",
-        "1 October 2026"
-      ],
-      "validUntil": "2026-11-30",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-dining-special-q4-offers-chinese-cuisine",
-      "title": "Red Hot Dining Special - Selected Dining Outlets - Chinese Cuisine",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-dining-special/q4-offers/chinese-cuisine/",
-      "summary": "Taste Red Hot, Back You Favourite! HSBC Credit Card is not only dedicated to bringing the Red Hot dining offers to town and supporting the local F&B industry, but also bring extra rewards on your dining transactions! From 1 October to 31 December 2026, simply spend with your HSBC…",
-      "titles": {
-        "zh-HK": "最紅飲食優惠 - 精選美饌 - 中菜",
-        "zh-CN": "最红饮食优惠 - 精选美馔 - 中菜"
-      },
-      "summaries": {
-        "zh-HK": "Taste最紅，撐最紅！滙豐信用卡一直支持香港餐飲業，帶來連串最紅飲食優惠，更為您的餐飲簽賬帶來額外獎賞！ 由2026年10月1日至12月31日，憑滙豐信用卡於超過24間精選餐廳簽賬可享低至5折優惠。 請選擇優惠 酒店美饌 中菜 日本菜及其他 澳門銀河 酒店美饌 中菜 Page tab selected 日本菜及其他 澳門銀河 壹玖捌叁 金秋時令大閘蟹粉饗宴套餐 85 折（適用於星期一至日及公眾假期，全日供應） 菜單 - 優惠不適用於2026年10月1、18及19日、12月22、24、25及31日。 - 優惠適用於全日之堂食。請於一天前預訂，兩位起。 -…",
-        "zh-CN": "Taste最红，撑最红！汇丰信用卡一直支持香港餐饮业，带来连串最红饮食优惠，更为您的餐饮签账带来额外奖赏！ 由2026年10月1日至12月31日，凭汇丰信用卡于超过24间精选餐厅签账可享低至5折优惠。 请选择优惠 酒店美馔 中菜 日本菜及其他 澳门银河 酒店美馔 中菜 Page tab selected 日本菜及其他 澳门银河 壹玖捌叁 金秋时令大闸蟹粉飨宴套餐 85 折（适用于星期一至日及公众假期，全日供应） 菜单 - 优惠不适用于2026年10月1、18及19日、12月22、24、25及31日。 - 优惠适用于全日之堂食。请于一天前预订，两位起。 -…"
-      },
-      "bodyHash": "c234781fc6b1",
-      "highlight": "up to 50% off",
-      "dates": [
-        "31 December 2026",
-        "22 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-everymile",
-        "hsbc-pulse",
-        "hsbc-signature",
-        "hsbc-premier-mastercard",
-        "hsbc-red",
-        "hsbc-easy"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-dining-special-q4-offers-galaxy-macau",
-      "title": "Red Hot Dining Special - Selected Dining Outlets - Galaxy Macau",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-dining-special/q4-offers/galaxy-macau/",
-      "summary": "Taste Red Hot, Back You Favourite! HSBC Credit Card is not only dedicated to bringing the Red Hot dining offers to town and supporting the local F&B industry, but also bring extra rewards on your dining transactions! From 1 October to 31 December 2026, simply spend with your HSBC…",
-      "titles": {
-        "zh-HK": "最紅飲食優惠 - 精選美饌 - 澳門銀河",
-        "zh-CN": "最红饮食优惠 - 精选美馔 - 澳门银河"
-      },
-      "summaries": {
-        "zh-HK": "Taste最紅，撐最紅！滙豐信用卡一直支持香港餐飲業，帶來連串最紅飲食優惠，更為您的餐飲簽賬帶來額外獎賞！ 由2026年10月1日至12月31日，憑滙豐信用卡於超過24間精選餐廳簽賬可享低至5折優惠。 請選擇優惠 酒店美饌 中菜 日本菜及其他 澳門銀河 酒店美饌 中菜 日本菜及其他 澳門銀河 Page tab selected 澳門銀河 Galaxy Stars of Gastronomy Event（活動日期：2026年11月20及21日） 早鳥8折 - 公眾及滙豐預訂（預訂日子：2026年9月14日至10月4日） 滙豐獨家9折 - 香港市場預訂（預訂…",
-        "zh-CN": "Taste最红，撑最红！汇丰信用卡一直支持香港餐饮业，带来连串最红饮食优惠，更为您的餐饮签账带来额外奖赏！ 由2026年10月1日至12月31日，凭汇丰信用卡于超过24间精选餐厅签账可享低至5折优惠。 请选择优惠 酒店美馔 中菜 日本菜及其他 澳门银河 酒店美馔 中菜 日本菜及其他 澳门银河 Page tab selected 澳门银河 Galaxy Stars of Gastronomy Event（活动日期：2026年11月20及21日） 早鸟8折 - 公众及汇丰预订（预订日子：2026年9月14日至10月4日） 汇丰独家9折 - 香港市场预订（预订…"
-      },
-      "bodyHash": "8ecd0016e75f",
-      "highlight": "up to 50% off",
-      "dates": [
-        "31 December 2026",
-        "21 November 2026",
-        "4 October 2026",
-        "19 November 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-dining-special-q4-offers-hotel-dining",
-      "title": "Red Hot Dining Special - Selected Dining Outlets - Hotel Dining",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-dining-special/q4-offers/hotel-dining/",
-      "summary": "Taste Red Hot, Back You Favourite! HSBC Credit Card is not only dedicated to bringing the Red Hot dining offers to town and supporting the local F&B industry, but also bring extra rewards on your dining transactions! From 1 October to 31 December 2026, simply spend with your HSBC…",
-      "titles": {
-        "zh-HK": "最紅飲食優惠 - 精選美饌 - 酒店美饌",
-        "zh-CN": "最红饮食优惠 - 精选美馔 - 酒店美馔"
-      },
-      "summaries": {
-        "zh-HK": "Taste最紅，撐最紅！滙豐信用卡一直支持香港餐飲業，帶來連串最紅飲食優惠，更為您的餐飲簽賬帶來額外獎賞！ 由2026年10月1日至12月31日，憑滙豐信用卡於超過24間精選餐廳簽賬可享低至5折優惠。 請選擇優惠 酒店美饌 中菜 日本菜及其他 澳門銀河 酒店美饌 Page tab selected 中菜 日本菜及其他 澳門銀河 香港港麗酒店 懷歐敘 自選菜譜8折 樂聚廊 「饗·樂之夜」自助餐8折 金葉庭 指定晚膳菜譜（金葉庭矜貴嚐味套餐、金葉庭翡翠尊貴套餐或金葉庭經典套餐）8折 寶絲吧 食品及飲品8折 - 所有優惠不適用於2026年12月22、25、26…",
-        "zh-CN": "Taste最红，撑最红！汇丰信用卡一直支持香港餐饮业，带来连串最红饮食优惠，更为您的餐饮签账带来额外奖赏！ 由2026年10月1日至12月31日，凭汇丰信用卡于超过24间精选餐厅签账可享低至5折优惠。 请选择优惠 酒店美馔 中菜 日本菜及其他 澳门银河 酒店美馔 Page tab selected 中菜 日本菜及其他 澳门银河 香港港丽酒店 怀欧叙 自选菜谱8折 乐聚廊 「飨·乐之夜」自助餐8折 金叶庭 指定晚膳菜谱（金叶庭矜贵尝味套餐、金叶庭翡翠尊贵套餐或金叶庭经典套餐）8折 宝丝吧 食品及饮品8折 - 所有优惠不适用于2026年12月22、25、26…"
-      },
-      "bodyHash": "17eddc16e981",
-      "highlight": "up to 50% off",
-      "dates": [
-        "31 December 2026",
-        "1 October 2026",
-        "26 December 2026",
-        "22 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-everymile",
-        "hsbc-pulse",
-        "hsbc-signature",
-        "hsbc-premier-mastercard",
-        "hsbc-red",
-        "hsbc-easy"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-dining-special-q4-offers-japanese-and-other-cuisine",
-      "title": "Red Hot Dining Special - Selected Dining Outlets - Japanese and other Cuisine",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-dining-special/q4-offers/japanese-and-other-cuisine/",
-      "summary": "Taste Red Hot, Back You Favourite! HSBC Credit Card is not only dedicated to bringing the Red Hot dining offers to town and supporting the local F&B industry, but also bring extra rewards on your dining transactions! From 1 October to 31 December 2026, simply spend with your HSBC…",
-      "titles": {
-        "zh-HK": "最紅飲食優惠 - 精選美饌 - 日本菜及其他",
-        "zh-CN": "最红饮食优惠 - 精选美馔 - 日本菜及其他"
-      },
-      "summaries": {
-        "zh-HK": "Taste最紅，撐最紅！滙豐信用卡一直支持香港餐飲業，帶來連串最紅飲食優惠，更為您的餐飲簽賬帶來額外獎賞！ 由2026年10月1日至12月31日，憑滙豐信用卡於超過24間精選餐廳簽賬可享低至5折優惠。 請選擇優惠 酒店美饌 中菜 日本菜及其他 澳門銀河 酒店美饌 中菜 日本菜及其他 Page tab selected 澳門銀河 牛品台式火鍋 HSBC x 牛品專屬120分鐘火鍋放題「升級牛御品」晚市套餐8折，並可獲贈日本A5宮崎和牛一碟（價值港幣250元） 以優惠價港幣399元享晚市套餐（正價：港幣499元） 菜單 - 所有優惠需最少兩人消費才可使用，如…",
-        "zh-CN": "Taste最红，撑最红！汇丰信用卡一直支持香港餐饮业，带来连串最红饮食优惠，更为您的餐饮签账带来额外奖赏！ 由2026年10月1日至12月31日，凭汇丰信用卡于超过24间精选餐厅签账可享低至5折优惠。 请选择优惠 酒店美馔 中菜 日本菜及其他 澳门银河 酒店美馔 中菜 日本菜及其他 Page tab selected 澳门银河 牛品台式火锅 HSBC x 牛品专属120分钟火锅放题「升级牛御品」晚市套餐8折，并可获赠日本A5宫崎和牛一碟（价值港币250元） 以优惠价港币399元享晚市套餐（正价：港币499元） 菜单 - 所有优惠需最少两人消费才可使用，如…"
-      },
-      "bodyHash": "4811d607d48e",
-      "highlight": "up to 50% off",
-      "dates": [
-        "31 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-everymile",
-        "hsbc-pulse",
-        "hsbc-signature",
-        "hsbc-premier-mastercard",
-        "hsbc-red",
-        "hsbc-easy"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-online-special-ecommerce-offer",
-      "title": "Red Hot Online Special - Red Hot Online Spending Special - offer",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-online-special/ecommerce/offer/",
-      "summary": "Shop online anytime, and enjoy rewards anywhere. From 1 November to 31 December 2026, enjoy a range of spending rewards whenever you are making travel plans or shopping online with your HSBC credit cards to double up the fun! adidas Enjoy the following offers when you spend on Ad…",
-      "titles": {
-        "zh-HK": "最紅網上消費優惠 - 最紅網上消費優惠 - 優惠",
-        "zh-CN": "最红网上消费优惠 - 最红网上消费优惠 - 优惠"
-      },
-      "summaries": {
-        "zh-HK": "隨時網上消費，獎賞處處盡享。由2026年11月1日至12月31日，憑滙豐信用卡網上消費，無論計劃旅行或購物，您都可輕鬆尊享一連串獎賞及優惠，倍增網上消費樂趣！ adidas 於香港愛廸達官方網站（ http://www.adidas.com.hk ）以滙豐信用卡簽賬，可享以下優惠（適用於2026年11月1日至12月31日）： 單筆購買指定貨品滿港幣800元或以上，並於結帳前輸入優惠碼「HSBC8OFF」，可享92折扣優惠。（名額共3,000個：2026年11月及12月各1,500個，名額有限，先到先得） 詳情 關閉 Amazon.com 於Amazon.…",
-        "zh-CN": "随时网上消费，奖赏处处尽享。由2026年11月1日至12月31日，凭汇丰信用卡网上消费，无论计划旅行或购物，您都可轻松尊享一连串奖赏及优惠，倍增网上消费乐趣！ adidas 于香港爱廸达官方网站（ http://www.adidas.com.hk ）以汇丰信用卡签账，可享以下优惠（适用于2026年11月1日至12月31日）： 单笔购买指定货品满港币800元或以上，并于结账前输入优惠码「HSBC8OFF」，可享92折扣优惠。（名额共3,000个：2026年11月及12月各1,500个，名额有限，先到先得） 详情 关闭 Amazon.com 于Amazon.…"
-      },
-      "bodyHash": "fcef9a117ccf",
-      "highlight": "up to 15% off",
-      "dates": [
-        "31 December 2026",
-        "30 November 2026",
-        "13 November 2026",
-        "28 February 2027"
-      ],
-      "validUntil": "2027-08-31",
-      "merchants": [
-        "Trip.com",
-        "YOHO"
-      ],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-overseas-spending-rewards",
-      "title": "Red Hot Spending Rewards - Mainland China",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-overseas-spending-rewards/",
-      "summary": "HSBC credit card making every travel experience a happy and memorable one, this time we bring across the exceptional rewards to you! From 1 July to 31 December 2026, accumulate HK$1,200 or above in mainland China spending monthly with your HSBC Credit Card to enjoy an extra 3% Re…",
-      "titles": {
-        "zh-HK": "最紅簽賬獎賞 - 中國內地",
-        "zh-CN": "最红签账奖赏 - 中国内地"
-      },
-      "summaries": {
-        "zh-HK": "滙豐信用卡賞您更多享樂，出行編寫快樂故事！ 由2026年7月1日至12月31日，憑滙豐信用卡於中國內地簽賬，只要每月累積合資格簽賬滿港幣1,200元或以上，當中的合資格餐飲簽賬可獲享額外 3%「獎賞錢」回贈 ！每月最高可享 $80「獎賞錢」 ，即你於整個推廣期內合共可享高達 $480「獎賞錢」 ！ 立即於滙豐Reward+應用程式登記！ 提提你：登記前之合資格簽賬並不獲計算在內，記得簽賬前於滙豐Reward+應用程式登記好！ 想於中國內地更靈活地消費，唔少得滙豐Pulse銀聯雙幣鑽石信用卡！憑卡消費盡享三重優勢： 每筆人民幣交易豁免1.95%外幣交易費用…",
-        "zh-CN": "汇丰信用卡赏您更多享乐，出行编写快乐故事！ 由2026年7月1日至12月31日，凭汇丰信用卡于中国内地签账，只要每月累积合资格签账满港币1,200元或以上，当中的合资格餐饮签账可获享额外 3%「奖赏钱」回赠 ！每月最高可享 $80「奖赏钱」 ，即你于整个推广期内合共可享高达 $480「奖赏钱」 ！ 立即于汇丰Reward+应用程式登记！ 提提你：登记前之合资格签账并不获计算在内，记得签账前于汇丰Reward+应用程式登记好！ 想于中国内地更灵活地消费，唔少得汇丰Pulse银联双币钻石信用卡！凭卡消费尽享三重优势： 每笔人民币交易豁免1.95%外币交易费用…"
-      },
-      "bodyHash": "7b335eb12d7a",
-      "highlight": "3% RewardCash",
-      "dates": [
-        "31 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [],
-      "cards": [
-        "hsbc-pulse",
-        "hsbc-visa-gold"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
-    },
     {
       "id": "red-hot-shopping-special-3hksupreme",
       "title": "Red Hot Shopping Special - 3HK & 3SUPREME",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-shopping-special/3hksupreme/",
-      "summary": "Whether you're at home or on the go, you can enjoy the ultra-fast 5G network experience. From 15 September to 31 December 2026, simply use your HSBC credit cards to make purchases and pay with the card at 3HK or 3SUPREME to enjoy the following offers: Offers Details Offer 1: 5G B…",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/3hksupreme/",
+      "summary": "Enjoy up to 6 months monthly fee waiver and 15,000 extra MoneyBack Points",
       "titles": {
         "zh-HK": "最紅購物優惠 - 3香港及3SUPREME",
         "zh-CN": "最红购物优惠 - 3香港及3SUPREME"
       },
       "summaries": {
-        "zh-HK": "無論在家或出外，您都可輕鬆盡享5G極速網絡體驗。由2026年9月15日至12月31日，憑滙豐信用卡於3香港或3SUPREME簽賬及繳付所有有關費用，可享以下優惠： 優惠 詳情 優惠一： 5G 寬頻上台優惠 指定5G 寬頻月費計劃 免 6 個月月費及高達額外 15,000「易賞錢」積分 5G 寬頻PRO月費計劃 額外 6,000「易賞錢」積分 優惠二： 世界 PLAN 上台優惠 世界 PLAN 月費計劃及購買淨指定手機 高達額外 8,000「易賞錢」積分 世界 PLAN 月費計劃 高達額外 6,000「易賞錢」積分 優惠三： 5G SIM 及手機現金券計劃…",
-        "zh-CN": "无论在家或出外，您都可轻松尽享5G极速网络体验。由2026年9月15日至12月31日，凭汇丰信用卡于3香港或3SUPREME签账及缴付所有有关费用，可享以下优惠： 优惠 详情 优惠一： 5G 宽频上台优惠 指定5G 宽频月费计划 免 6 个月月费及高达额外 15,000「易赏钱」积分 5G 宽频PRO月费计划 额外 6,000「易赏钱」积分 优惠二： 世界 PLAN 上台优惠 世界 PLAN 月费计划及购买净指定手机 高达额外 8,000「易赏钱」积分 世界 PLAN 月费计划 高达额外 6,000「易赏钱」积分 优惠三： 5G SIM 及手机现金券计划…"
+        "zh-HK": "免高達 6 個月月費及額外 15,000「易賞錢」積分",
+        "zh-CN": "免高达 6 个月月费及额外 15,000「易赏钱」积分"
       },
-      "bodyHash": "f0976c45fd08",
+      "cards": [],
+      "allCards": true,
       "highlight": null,
       "dates": [
         "31 December 2026"
@@ -801,182 +31,25 @@
       "merchants": [
         "3SUPREME"
       ],
-      "cards": [
-        "hsbc-pulse",
-        "hsbc-easy"
-      ],
-      "allCards": false,
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-shopping-special-k11",
-      "title": "Red Hot Shopping Special - K11 MUSEA and K11 Art Mall",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-shopping-special/k11/",
-      "summary": "Explore new trends from around the world and start a shopping spree. From 2 November 2026 to 31 January 2027, spend with your HSBC Visa credit card at K11 MUSEA and K11 Art Mall to earn up to a total of 3,200 K Dollars per day and enjoy other offers. Offer 1: Earn up to a total o…",
-      "titles": {
-        "zh-HK": "最紅購物優惠 - K11 MUSEA及K11 Art Mall",
-        "zh-CN": "最红购物优惠 - K11 MUSEA及K11 Art Mall"
-      },
-      "summaries": {
-        "zh-HK": "匯聚各地品味，讓您緊貼各地潮流，買盡心頭好！由2026年11月2日至2027年1月31日，憑滙豐Visa信用卡於 K11 MUSEA 及 K11 Art Mall 簽賬，每日可享 合共高達3,200 K Dollar及其他優惠 。 優惠一： 於 K11 MUSEA 及 K11 Art Mall 簽賬滿指定金額，每日可享 合共高達3,200 K Dollar 同日累積簽賬金額* （1-4張合資格收據） 以同一張合資格滙豐 Visa 信用卡消費之獎賞 K11 MUSEA K11 Art Mall 港幣1,800元至港幣2,999元 不適用 50 K Doll…",
-        "zh-CN": "汇聚各地品味，让您紧贴各地潮流，买尽心头好！由2026年11月2日至2027年1月31日，凭汇丰Visa信用卡于 K11 MUSEA 及 K11 Art Mall 签账，每日可享 合共高达3,200 K Dollar及其他优惠 。 优惠一： 于 K11 MUSEA 及 K11 Art Mall 签账满指定金额，每日可享 合共高达3,200 K Dollar 同日累积签账金额* （1-4张合资格收据） 以同一张合资格汇丰 Visa 信用卡消费之奖赏 K11 MUSEA K11 Art Mall 港币1,800元至港币2,999元 不适用 50 K Doll…"
-      },
-      "bodyHash": "7f4a71234c34",
-      "highlight": "up to $400 RewardCash",
-      "dates": [
-        "2 November 2026",
-        "31 January 2027",
-        "31 December 2026",
-        "31 December 2027"
-      ],
-      "validUntil": "2028-03-31",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-shopping-special-sogo",
-      "title": "Red Hot Shopping Special - SOGO",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-shopping-special/sogo/",
-      "summary": "Whether you're buying yourself something special or treating your loved ones, get rewards with HSBC credit card Red Hot Shopping Special offer. From 23 October 2026 to 3 January 2027, accumulate eligible transactions of HK$3,500 or above with your HSBC credit card at SOGO, you ca…",
-      "titles": {
-        "zh-HK": "最紅購物優惠 - 崇光百貨",
-        "zh-CN": "最红购物优惠 - 崇光百货"
-      },
-      "summaries": {
-        "zh-HK": "滙豐信用卡帶來最紅購物優惠，賞您買勻心頭好，兼氹氹身邊人！ 由2026年10月23日至2027年1月3日，於崇光百貨累積合資格簽賬滿港幣 3,500 元或以上，可享額外 6%「獎賞錢」回贈。 於整個推廣期內，以合資格EveryMile信用卡作合資格簽賬之持卡人最多可獲額外$450「獎賞錢」（=9,000飛行里數^），而以其他合資格信用卡作合資格簽賬之持卡人則最多可獲額外$700「獎賞錢」（=7,000飛行里數^）。 立即於滙豐Reward+應用程式登記！ 簽得多，分期賞更多！ 識得簽住賺，更要識得分期輕鬆還！首次分期仲可以體驗3個月0%手續費，回贈高達$…",
-        "zh-CN": "汇丰信用卡带来最红购物优惠，赏您买匀心头好，兼凼凼身边人！ 由 2026年10月23日至2027年1月3日，于崇光百货累积合资格签账满港币 3,500 元或以上，可享额外 6%「奖赏钱」回赠。 于整个推广期内，以合资格EveryMile信用卡作合资格签账之持卡人最多可获额外$450「奖赏钱」（=9,000飞行里数^），而以其他合资格信用卡作合资格签账之持卡人则最多可获额外$700「奖赏钱」（=7,000飞行里数^）。 立即于汇丰Reward+应用程序登记！ 签得多，分期赏更多！ 识得签住赚，更要识得分期轻松还！首次分期仲可以体验3个月0%手续费，回赠高达…"
-      },
-      "bodyHash": "8589cf9a8cba",
-      "highlight": "6% RewardCash",
-      "dates": [
-        "23 October 2026",
-        "3 January 2027"
-      ],
-      "validUntil": "2027-01-03",
-      "merchants": [
-        "SOGO"
-      ],
-      "cards": [
-        "hsbc-everymile"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-shopping-special-wilson-offers",
-      "title": "Red Hot Shopping Special - Wilson - offers",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-shopping-special/wilson/offers/",
-      "summary": "Jazz up your work and life with upgraded electronic gadgets, and discover the magic of everyday life. From 1 September to 30 November 2026, enjoy up to $400 RewardCash or 5,600 miles , and maximum 50% off selected items when you shop at Wilson physical stores or online shop with…",
-      "titles": {
-        "zh-HK": "最紅購物優惠 - 衛訊 - 優惠",
-        "zh-CN": "最红购物优惠 - 卫讯 - 优惠"
-      },
-      "summaries": {
-        "zh-HK": "無論日常玩樂或居家需要，不妨升級各式智能玩意，為生活帶來新發現！由2026年9月1日至11月30日，憑滙豐信用卡於衛訊門市或網店購物，可享高達 $400「獎賞錢」 或 5,600飛行里數 ，指定貨品更可享低至5折！ 單一簽賬淨額 以合資格信用卡簽賬 以合資格EveryMile信用卡簽賬 港幣3,500元至港幣7,499元 $100「獎賞錢」 (= 1,000飛行里數 ^ ) $80「獎賞錢」 (= 1,600飛行里數 ^ ) 港幣7,500元或以上 $400「獎賞錢」 (= 4,000飛行里數 ^ ) $280「獎賞錢」 (= 5,600飛行里數 ^ )…",
-        "zh-CN": "无论日常玩乐或居家需要，不妨升级各式智能玩意，为生活带来新发现！由2026年9月1日至11月30日，凭汇丰信用卡于卫讯门市或网店购物，可享高达 $400 \"奖赏钱\" 或 5,600飞行里数 ，指定货品更可享低至5折！ 单一签账净额 以合资格信用卡签账 以合资格EveryMile信用卡签账 港币3,500元至港币7,499元 $100 \"奖赏钱\" (= 1,000飞行里数 ^ ) $80 \"奖赏钱\" (= 1,600飞行里数 ^ ) 港币7,500元或以上 $400 \"奖赏钱\" (= 4,000飞行里数 ^ ) $280 \"奖赏钱\" (= 5,600飞行里…"
-      },
-      "bodyHash": "c4078a3d7e9d",
-      "highlight": "Up to 50% off",
-      "dates": [
-        "30 November 2026"
-      ],
-      "validUntil": "2026-11-30",
-      "merchants": [
-        "Wilson Communications"
-      ],
-      "cards": [
-        "hsbc-everymile"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-09-10",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-shopping-special-xiaomi",
-      "title": "Red Hot Shopping Special - Xiaomi",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-shopping-special/xiaomi/",
-      "summary": "From 14 November to 13 December 2026, enjoy up to HK$550 instant discount when you shop at Xiaomi physical stores with your HSBC credit card. It's bound to be a rewarding journey! Single Net Spending Amount (Instant discount can only be enjoyed once per spending tier) Instant Dis…",
-      "titles": {
-        "zh-HK": "最紅購物優惠 - 小米",
-        "zh-CN": "最红购物优惠 - 小米"
-      },
-      "summaries": {
-        "zh-HK": "由2026年11月14日至12月13日，憑滙豐信用卡於小米門市購物，可享高達 港幣550元即時折扣 ，輕鬆買住賺！ 單一簽賬淨額 （每個簽賬級別只可享一次即時折扣 ） 即時折扣 （一次性付款） 即時折扣 （商戶免息分期付款） 港幣4,000元至港幣6,999元 港幣100元 港幣150元 港幣7,000元或以上 港幣300元 港幣400元 未有滙豐信用卡？立即 網上申請 。 「獎賞錢」易賺易使，想點都可以，想點更Easy，立即下載，全方位體驗！ 全城最好的滙豐信用卡*，一卡百應！ 請細閱以下備註。 * 根據Ipsos於2025年針對1,000名香港信用卡…",
-        "zh-CN": "由2026年11月14日至12月13日，凭汇丰信用卡于小米门店购物，可享高达 港币550元即时折扣 ，轻松边买边赚！ 单一签账净额 （每个签账级别只可享一次即时折扣 ） 即时折扣 （一次性付款） 即时折扣 （商户免息分期付款） 港币4,000元至港币6,999元 港币100元 港币150元 港币7,000元或以上 港币300元 港币400元 未有汇丰信用卡？立即 网上申请 。 「奖赏钱」易赚易用，想怎样都行，想怎样都更简单，立即下载，全方位体验！ 全城最好的汇丰信用卡*，一卡百应！ 请细阅以下备注。 * 根据Ipsos于2025年针对1,000名香港信用…"
-      },
-      "bodyHash": "8657f1d5f326",
-      "highlight": null,
-      "dates": [
-        "13 December 2026"
-      ],
-      "validUntil": "2026-12-13",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "red-hot-summer-shkp",
-      "title": "Red Hot Festival – SHKP - SHKP Malls",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-summer/shkp/",
-      "summary": "The Red Hot Festival is back! HSBC credit card is bringing you an all-round lineup of the red hot dining, shopping and entertainment offers. Enjoy rewards across Hong Kong, live it up and earn big! Tourists can enjoy the Red Hot Festival – SHKP Malls by presenting a valid Exit-En…",
-      "titles": {
-        "zh-HK": "最紅大折日 — 新地商場 - 新地商場",
-        "zh-CN": "最红大折日 — 新地商場 - 新地商場"
-      },
-      "summaries": {
-        "zh-HK": "最紅大折日又到啦！滙豐信⽤卡及扣賬卡繼續為您帶來全⽅位最紅食買玩優惠，來港消費吃喝玩樂都有著數，實行與您盡情玩，賺到爽！ 訪港旅客於參與商場之指定換領時間親臨指定換領地點，出示有效的往來港澳通行證、合資格滙豐信用卡或扣賬卡及The Point 手機應用程式或新鴻基商場會員計劃微信小程序內之電子會員卡可專享最紅大折日—新地商場專屬簽賬禮遇，免費換領商場電子優惠券禮包高達港幣4,050元。 優惠推廣期分兩階段進行: 階段1: 2026年9月3日至10月31日(已結束)； 階段2: 2026年12月1日至2027年1月3日 參與商場 商場電子優惠券禮包 禮包含…",
-        "zh-CN": "最红大折日又到啦！汇丰信⽤卡及扣账卡继续为您带来全⽅位最红食买玩优惠，来港消费吃喝玩乐都有著数，实行与您尽情玩，赚到爽！ 访港旅客于参与商场之指定换领时间亲临指定换领地点，出示有效的往来港澳通行证、合资格汇丰信用卡或扣账卡及The Point 手机应用程式或新鸿基商场会员计划微信小程序内之电子会员卡可专享最红大折日—新地商场专属签账礼遇，免费换领商场电子优惠券礼包高达港币4,050元。 优惠推广期分两阶段进行: 阶段1: 2026年9月3日至10月31日(已结束)； 阶段2: 2026年12月1日至2027年1月3日 参与商场 商场电子优惠券礼包 礼包含…"
-      },
-      "bodyHash": "f4415a881124",
-      "highlight": "30% discount",
-      "dates": [
-        "3 September 2026",
-        "31 October 2026",
-        "1 December 2026",
-        "3 January 2027"
-      ],
-      "validUntil": "2027-01-03",
-      "merchants": [],
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "highlight": null,
-      "dates": [],
-      "validUntil": null,
-      "summary": "null Travel Offers -->",
-      "id": "red-hot-travel-special-travel-offers",
-      "title": "Object moved",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-travel-special/travel-offers/",
-      "cards": [],
-      "allCards": true,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-07-30"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "red-hot-winter-broadway-offers",
-      "title": "Red Hot Winter Rewards - Broadway - Offers",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/broadway/offers/",
-      "summary": "Red Hot Winter Rewards are back! Use your HSBC credit card to maximum rewards, maximum thrills! Whether it's everyday's spending, tax payments or spending instalments, we've got you covered! From 1 December 2026 until 28 February 2027, enjoy Red Hot Winter Rewards - Broadway with…",
+      "title": "Red Hot Winter Rewards - Broadway",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/broadway/",
+      "summary": "Earn up to $900 RewardCash and 50% off selected items",
       "titles": {
-        "zh-HK": "最紅冬日賞 - 百老滙 - 優惠",
-        "zh-CN": "最紅冬日賞 - 百老汇 - 优惠"
+        "zh-HK": "最紅冬日賞 – 百老滙",
+        "zh-CN": "最红冬日赏 – 百老汇"
       },
       "summaries": {
-        "zh-HK": "最紅冬日賞又到啦！憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」！ 由2026年12月1日至2027年2月28日，憑滙豐信用卡可享 最紅冬日賞 — 百老滙 ，賺取高達額外 $900「獎賞錢」 。 累積合資格簽賬 之 簽賬淨額 額外「獎賞錢」回贈 「獎賞錢」金額上限 以 合資格 EveryMile 信用卡 簽賬 以其他 合資格信用卡 簽賬 滿港幣 3,500 元 至港幣 5,999 元 3% $100 (= 2,000 里*) $120 (= 1,200 里*) 滿港幣 6,000 元 至港幣 9,999 元 4% $28…",
-        "zh-CN": "最红冬日赏又到啦！凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」！ 由2026年12月1日至2027年2月28日，凭汇丰信用卡可享 最红冬日赏 — 百老汇 ，赚取高达额外 $900「奖赏钱」 。 累积合资格签账 之 签账净额 额外「奖赏钱」回赠 「奖赏钱」金额上限 以 合资格 EveryMile 信用卡 签账 以其他 合资格信用卡 签账 满港币 3,500 元 至港币 5,999 元 3% $100 (= 2,000 里*) $120 (= 1,200 里*) 满港币 6,000 元 至港币 9,999 元 4% $28…"
+        "zh-HK": "賺取高達 $900「獎賞錢」，指定貨品低至5折",
+        "zh-CN": "赚取高达 $900「奖赏钱」，指定货品低至 5 折"
       },
-      "bodyHash": "88458d100101",
-      "highlight": "up to 50% discount",
+      "cards": [],
+      "allCards": true,
+      "highlight": "50% off",
       "dates": [
         "1 December 2026",
         "28 February 2027"
@@ -986,173 +59,509 @@
         "BROADWAY",
         "Samsung"
       ],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "cny-pudding-promotion",
+      "title": "Red Hot Festive Rewards – Chinese New Year delicacies",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/cny-pudding-promotion/",
+      "summary": "30% off selected items & up to 42% off MX vouchers",
+      "titles": {
+        "zh-HK": "最紅佳節禮遇 – 賀年食品",
+        "zh-CN": "最红佳节礼遇 – 贺年食品"
+      },
+      "summaries": {
+        "zh-HK": "美心賀年食品 7 折，更可於 Reward+ 兌換指定商戶禮券低至 58 折",
+        "zh-CN": "美心贺年食品 7 折，更可于 Reward+ 兑换指定商户礼券低至 58 折"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "up to 42% off",
+      "dates": [
+        "16 December 2026",
+        "31 January 2027",
+        "8 January 2027",
+        "30 January 2027"
+      ],
+      "validUntil": "2027-02-28",
+      "merchants": [],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-online-special-ecommerce-offer",
+      "title": "Red Hot Online Spending Rewards",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/ecommerce/",
+      "summary": "Enjoy instant discounts or cash rebates on online shopping, travel & dining!",
+      "titles": {
+        "zh-HK": "最紅網上消費優惠",
+        "zh-CN": "最红网上消费优惠"
+      },
+      "summaries": {
+        "zh-HK": "於指定平台購物、旅遊及餐飲消費，享即時折扣或現金回贈。",
+        "zh-CN": "于指定平台购物、旅游及餐饮消费，享即时折扣或现金回赠。"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "up to 15% off",
+      "dates": [
+        "31 December 2026",
+        "30 November 2026",
+        "13 November 2026",
+        "28 February 2027"
+      ],
+      "validUntil": "2027-02-28",
+      "merchants": [
+        "Trip.com",
+        "YOHO"
+      ],
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "everydaybankingrewardsyou",
+      "title": "Everyday Banking Rewards You!",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/everydaybankingrewardsyou/",
+      "summary": "Far beyond credit cards, RewardCash now covers everyday banking—earn from deposits, FX, investments, payroll, and more.",
+      "titles": {
+        "zh-HK": "每天Banking Reward You!",
+        "zh-CN": "每天Banking Reward You!"
+      },
+      "summaries": {
+        "zh-HK": "「獎賞錢」跳出信用卡框架！現已延伸至各項日常銀行服務，無論做定期、兌匯、出糧定投資，一樣賺到！",
+        "zh-CN": "「奖赏钱」跳出信用卡框架！现已融入多元银行服务，存定期、外汇、投资及发工资皆可轻松赚赏。"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "up to 30% off",
+      "dates": [
+        "31 December 2026",
+        "30 November 2026",
+        "1 September 2026",
+        "31 July 2027"
+      ],
+      "validUntil": "2027-07-31",
+      "merchants": [],
+      "firstSeen": "2026-09-01",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "everymile-spending-offer",
+      "title": "HSBC EveryMile Credit Card Exclusive Offer",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/everymile-spending-offer/",
+      "summary": "Travel smart with upgraded rewards: earn more miles on everyday commutes and overseas journeys.",
+      "titles": {
+        "zh-HK": "滙豐EveryMile信用卡專享優惠",
+        "zh-CN": "汇丰EveryMile信用卡专享优惠"
+      },
+      "summaries": {
+        "zh-HK": "優惠全面升級！無論日常出行定外遊，都可盡享豐富里數禮遇。",
+        "zh-CN": "优惠全面升级，无论搭车出行定旅游，都可尽享里数礼遇！"
+      },
       "cards": [
         "hsbc-everymile"
       ],
       "allCards": false,
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17"
+      "highlight": "HK$2 = 1 mile",
+      "dates": [
+        "31 December 2026"
+      ],
+      "validUntil": "2026-12-31",
+      "merchants": [],
+      "firstSeen": "2026-07-30",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-dining-special-festive-dining-dining-offer",
+      "title": "Red Hot Dining Special - Festive Dining - Hotel offers",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/festive-dining/",
+      "summary": "Enjoy exclusive holiday dining with your HSBC credit card across 30+ designated merchants up to 52% off.",
+      "titles": {
+        "zh-HK": "最紅飲食優惠 - 節日美饌",
+        "zh-CN": "最红饮食优惠 - 节日美馔"
+      },
+      "summaries": {
+        "zh-HK": "於 30 多間指定商戶歡度聖誕及農曆新年，尊享節日餐飲折扣低至 48 折！",
+        "zh-CN": "于 30 多间指定商家欢度圣诞及农历新年，尊享节日餐饮折扣低至 48 折！"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "up to 52% off",
+      "dates": [
+        "16 November 2026",
+        "28 February 2027"
+      ],
+      "validUntil": "2027-02-28",
+      "merchants": [
+        "agnès b."
+      ],
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "health-care-special-health-care-special-gba-offer",
+      "title": "Red Hot Health Care Privilege - Healthcare Privileges - Hospital",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/health-care-special/",
+      "summary": "Up to 61% off healthcare; $4,000 RewardCash on premiums",
+      "titles": {
+        "zh-HK": "最紅醫療保健優惠 - 醫療保健優惠",
+        "zh-CN": "最红医疗保健优惠 - 医疗保健优惠"
+      },
+      "summaries": {
+        "zh-HK": "醫療保健優惠低至39折，保費享高達$4,000「獎賞錢」",
+        "zh-CN": "医疗低至 39 折，保费享高达 $4,000「奖赏钱」"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "Up to 61% off",
+      "dates": [],
+      "validUntil": null,
+      "merchants": [],
+      "firstSeen": "2026-08-31",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-shopping-special-k11",
+      "title": "Red Hot Shopping Special - K11 MUSEA and K11 Art Mall",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/k11/",
+      "summary": "Spend with HSBC Visa credit card to earn up to a total of 3,200 K Dollars daily",
+      "titles": {
+        "zh-HK": "最紅購物優惠 - K11 MUSEA 及 K11 Art Mall",
+        "zh-CN": "最红购物优惠 - K11 MUSEA 及 K11 Art Mall"
+      },
+      "summaries": {
+        "zh-HK": "憑滙豐 Visa 信用卡簽賬，每日賺高達 3,200 K Dollar",
+        "zh-CN": "凭汇丰 Visa 信用卡于 K11 签账 — 每日赚高达 3,200 K Dollar"
+      },
+      "cards": [
+        "hsbc-everymile",
+        "hsbc-signature",
+        "hsbc-visa-gold",
+        "hsbc-visa-gold-student",
+        "hsbc-easy"
+      ],
+      "allCards": false,
+      "highlight": "up to $400 RewardCash",
+      "dates": [
+        "2 November 2026",
+        "31 January 2027"
+      ],
+      "validUntil": "2027-01-31",
+      "merchants": [],
+      "firstSeen": "2026-11-01",
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "red-hot-winter-mannings",
       "title": "Red Hot Winter Rewards - Mannings",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/mannings/",
-      "summary": "Red Hot Winter Rewards are back! Use your HSBC credit card to maximum rewards, maximum thrills! Whether it's everyday's spending, tax payments or spending instalments, we've got you covered! From 1 December 2026 to 28 February 2027, you can earn up to an extra $450 RewardCash or…",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/mannings/",
+      "summary": "Up to extra $450 RewardCash or 7,000 miles",
       "titles": {
-        "zh-HK": "最紅冬日賞 - 萬寧",
-        "zh-CN": "最紅冬日賞 - 万宁"
+        "zh-HK": "最紅冬日賞 － 萬寧",
+        "zh-CN": "最红冬日赏 － 万宁"
       },
       "summaries": {
-        "zh-HK": "最紅冬日賞又到啦！憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」！ 由2026年12月1日至2027年2月28日，憑滙豐信用卡於香港萬寧門市／官方網店累積合資格簽賬淨額滿港幣1,000元，可賺取高達額外 $450「獎賞錢」或7,000飛行里數* ： 星期一至日：額外5%「獎賞錢」回贈，以合資格EveryMile信用卡簽賬最高可獲額外$200「獎賞錢」（= 4,000飛行里數*），而以其他合資格信用卡簽賬最高可獲額外$300「獎賞錢」（= 3,000飛行里數*） 星期五至日：再享額外5%，最高可獲$150「獎賞錢」，即合共…",
-        "zh-CN": "最红冬日赏又到啦！凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」！ 由2026年12月1日至2027年2月28日，凭汇丰信用卡于香港万宁门市／官方网店累积合资格签账净额满港币1,000元，可赚取高达额外 $450「奖赏钱」或7,000飞行里数* ： 星期一至日：额外5%「奖赏钱」回赠，以合资格EveryMile信用卡签账最高可获额外$200「奖赏钱」（= 4,000飞行里数*），而以其他合资格信用卡签账最高可获额外$300「奖赏钱」（= 3,000飞行里数*） 星期五至日：再享额外5%，最高可获$150「奖赏钱」，即合共…"
+        "zh-HK": "高達額外 $450「獎賞錢」或 7,000 飛行里數",
+        "zh-CN": "高达额外 $450「奖赏钱」或 7,000 飞行里数"
       },
-      "bodyHash": "b0857d6f01a2",
-      "highlight": "5% RewardCash",
+      "cards": [],
+      "allCards": true,
+      "highlight": "$450 RewardCash",
       "dates": [
         "1 December 2026",
         "28 February 2027"
       ],
       "validUntil": "2027-02-28",
       "merchants": [],
-      "cards": [
-        "hsbc-everymile"
-      ],
-      "allCards": false,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17"
+      "lastSeen": "2026-12-22"
     },
     {
-      "id": "red-hot-winter-winter-delight-local-and-overseas",
-      "title": "Red Hot Winter Rewards - Spending, tax payment & instalments reward - Local and Overseas Spending Rewards",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/winter-delight/local-and-overseas/",
-      "summary": "Red Hot Winter Rewards are back! From 20 November 2026 to 28 February 2027, use your HSBC credit card to maximum rewards, maximum thrills! Whether it’s everyday’s spending, tax payments or spending instalments, we’ve got you covered! You can earn up to $2,300 RewardCash in total!…",
+      "id": "premier-card-exclusive-offer-dining",
+      "title": "Exclusive privileges for HSBC Premier Mastercard® Credit Card",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/premier-card-exclusive-offer/",
+      "summary": "Buy 1 get 1 Michelin & up to $4,000 RewardCash rebate",
       "titles": {
-        "zh-CN": "最紅冬日賞 - 本地及海外签帐优惠 - 最红冬日赏 - 本地及海外签账优惠"
+        "zh-HK": "滙豐卓越理財信用卡®尊享優惠",
+        "zh-CN": "汇丰卓越理财信用卡®尊享优惠"
       },
       "summaries": {
-        "zh-CN": "最红冬日赏又到啦！由2026年11月20日至2027年2月28日，凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」，合共可享 高达$2,300 ！立即登记，奖赏加乘赚到Max ！ 未有汇丰信用卡？立即网上申请，享迎新奖赏高达$1,450「奖赏钱」！ 立即申请 请选择优惠 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 最红冬日赏 - 本地及海外签账优惠 Page tab selected 最红网上交税奖赏 冬日签账及网上交税分期奖赏 「最红冬日赏—本地及海外签账优惠」详情 由2026年11…"
+        "zh-HK": "米芝蓮買一送一及高達 $4,000「獎賞錢」回贈",
+        "zh-CN": "米芝莲买一送一及高达 $4,000「奖赏钱」回赠"
       },
-      "bodyHash": "a7cea85ad977",
-      "highlight": "up to $2,300 RewardCash",
-      "dates": [
-        "20 November 2026",
-        "28 February 2027"
-      ],
-      "validUntil": "2027-02-28",
-      "merchants": [],
       "cards": [
-        "hsbc-everymile"
+        "hsbc-premier-mastercard"
       ],
       "allCards": false,
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17"
+      "highlight": "up to $4,000 RewardCash",
+      "dates": [
+        "31 December 2026",
+        "26 December 2026",
+        "10 December 2026",
+        "11 July 2025"
+      ],
+      "validUntil": "2026-12-31",
+      "merchants": [
+        "Trip.com"
+      ],
+      "firstSeen": "2026-07-30",
+      "lastSeen": "2026-12-22"
     },
     {
-      "id": "red-hot-winter-winter-delight-tax-payment",
-      "title": "Red Hot Winter Rewards - Spending, tax payment & instalments reward - Red Hot Online Tax Payment Rewards",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/winter-delight/tax-payment/",
-      "summary": "Red Hot Winter Rewards are back! From 20 November 2026 to 28 February 2027, use your HSBC credit card to maximum rewards, maximum thrills! Whether it’s everyday’s spending, tax payments or spending instalments, we’ve got you covered! You can earn up to $2,300 RewardCash in total!…",
+      "id": "red-hot-dining-special-q4-offers-chinese-cuisine",
+      "title": "Red Hot Dining Special – Selected Dining Outlets",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/q4-offers-hotel-dining/",
+      "summary": "Enjoy exclusive offers of up to 50% off at over 24 selected dining outlets.",
       "titles": {
-        "zh-HK": "最紅冬日賞 - 本地及海外簽賬優惠 - 最紅網上交稅獎賞",
-        "zh-CN": "最紅冬日賞 - 本地及海外签帐优惠 - 最红网上交税奖赏"
+        "zh-HK": "最紅飲食優惠 - 精選美饌",
+        "zh-CN": "最红饮食优惠 – 精选美馔"
       },
       "summaries": {
-        "zh-HK": "最紅冬日賞又到啦！由2026年11月20日至2027年2月28日，憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」，合共可享 高達$2,300 ！立即登記，獎賞加乘賺到Max ！ 未有滙豐信用卡？立即網上申請，享迎新獎賞高達$1,450「獎賞錢」！ 立即申請 請選擇優惠 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 Page tab selected 冬日簽賬及網上交稅分期獎賞 「最紅網上交稅獎賞」詳情 由2026年11月20日至2027年2…",
-        "zh-CN": "最红冬日赏又到啦！由2026年11月20日至2027年2月28日，凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」，合共可享 高达$2,300 ！立即登记，奖赏加乘赚到Max ！ 未有汇丰信用卡？立即网上申请，享迎新奖赏高达$1,450「奖赏钱」！ 立即申请 请选择优惠 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 Page tab selected 冬日签账及网上交税分期奖赏 「最红网上交税奖赏」详情 由2026年11月20日至20…"
+        "zh-HK": "於超過 24 間精選酒店餐廳簽賬，專享低至 5 折及精選套餐買 1 送 1",
+        "zh-CN": "于超过 24 间精选酒店餐厅签账，专享低至 5 折及精选套餐买 1 送 1"
       },
-      "bodyHash": "d90451b78777",
-      "highlight": "up to $2,300 RewardCash",
+      "cards": [],
+      "allCards": true,
+      "highlight": "up to 50% off",
       "dates": [
-        "20 November 2026",
-        "28 February 2027"
+        "31 December 2026"
       ],
-      "validUntil": "2027-02-28",
+      "validUntil": "2026-12-31",
       "merchants": [],
-      "cards": [
-        "hsbc-everymile"
-      ],
-      "allCards": false,
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17"
+      "firstSeen": "2026-09-30",
+      "lastSeen": "2026-12-22"
     },
     {
-      "id": "red-hot-winter-winter-delight-winter-spend",
-      "title": "Red Hot Winter Rewards - Spending, tax payment & instalments reward - Winter Spend & Online Tax Payment Instalment Rewards",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/red-hot-winter/winter-delight/winter-spend/",
-      "summary": "Red Hot Winter Rewards are back! From 20 November 2026 to 28 February 2027, use your HSBC credit card to maximum rewards, maximum thrills! Whether it’s everyday’s spending, tax payments or spending instalments, we’ve got you covered! You can earn up to $2,300 RewardCash in total!…",
+      "id": "health-care-special-quality-healthcare-age-based-check-ups",
+      "title": "Red Hot Health Care Privilege - Quality HealthCare - Age-based Check-ups",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/quality-healthcare/",
+      "summary": "Up to 25% off Quality HealthCare services & products",
       "titles": {
-        "zh-HK": "最紅冬日賞 - 本地及海外簽賬優惠 - 冬日簽賬及網上交稅分期獎賞",
-        "zh-CN": "最紅冬日賞 - 本地及海外签帐优惠 - 冬日签账及网上交税分期奖赏"
+        "zh-HK": "最紅醫療保健優惠 - 卓健醫療",
+        "zh-CN": "最红医疗保健优惠 - 卓健医疗"
       },
       "summaries": {
-        "zh-HK": "最紅冬日賞又到啦！由2026年11月20日至2027年2月28日，憑滙豐信用卡解鎖冬日最紅方程式，無論日常消費、交稅定簽賬分期都一樣賺到「獎賞錢」，合共可享 高達$2,300 ！立即登記，獎賞加乘賺到Max ！ 未有滙豐信用卡？立即網上申請，享迎新獎賞高達$1,450「獎賞錢」！ 立即申請 請選擇優惠 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 最紅冬日賞—本地及海外簽賬優惠 最紅網上交稅獎賞 冬日簽賬及網上交稅分期獎賞 Page tab selected 「冬日簽賬及網上交稅分期獎賞」詳情 由2026年11月20日至2…",
-        "zh-CN": "最红冬日赏又到啦！由2026年11月20日至2027年2月28日，凭汇丰信用卡解锁冬日最红方程式，无论日常消费、交税定签账分期都一样赚到「奖赏钱」，合共可享 高达$2,300 ！立即登记，奖赏加乘赚到Max ！ 未有汇丰信用卡？立即网上申请，享迎新奖赏高达$1,450「奖赏钱」！ 立即申请 请选择优惠 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 最红冬日赏 - 本地及海外签账优惠 最红网上交税奖赏 冬日签账及网上交税分期奖赏 Page tab selected 「冬日签账及网上交税分期奖赏」详情 由2026年11月2…"
+        "zh-HK": "卓健醫療服務及產品低至 75 折",
+        "zh-CN": "卓健医疗服务及产品低至 75 折"
       },
-      "bodyHash": "65c114d5678c",
-      "highlight": "up to $2,300 RewardCash",
+      "cards": [],
+      "allCards": true,
+      "highlight": "Up to 25% off",
       "dates": [
-        "20 November 2026",
-        "28 February 2027"
+        "31 December 2026"
       ],
-      "validUntil": "2027-02-28",
+      "validUntil": "2026-12-31",
       "merchants": [],
+      "firstSeen": "2026-08-31",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "rctmd",
+      "title": "RewardCash Time Deposit",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/rctmd/",
+      "summary": "Place an HKD or USD time deposit to earn upfront RewardCash, with an equivalent interest rate of up to 3.3% p.a.",
+      "titles": {
+        "zh-HK": "全新「獎賞錢」定期存款",
+        "zh-CN": "全新「奖赏钱」定期存款"
+      },
+      "summaries": {
+        "zh-HK": "開立港元／美元定期存款，即時獲享預先發放「獎賞錢」，等值年利率高達 3.3%！",
+        "zh-CN": "开立港元／美元定期存款，即存即享预发「奖赏钱」，等值年利率高达 3.3%！"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "$1,800 RewardCash",
+      "dates": [],
+      "validUntil": null,
+      "merchants": [],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-overseas-spending-rewards",
+      "title": "Red Hot Spending Rewards - Mainland China",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/red-hot-overseas-spending-rewards/",
+      "summary": "Enjoy an extra 3% RewardCash rebate on eligible dining transactions.",
+      "titles": {
+        "zh-HK": "最紅簽賬獎賞 - 中國內地",
+        "zh-CN": "最红签账奖赏 - 中国内地"
+      },
+      "summaries": {
+        "zh-HK": "合資格餐飲簽賬可獲享額外 3%「獎賞錢」回贈。",
+        "zh-CN": "合资格餐饮签账可获享额外 3%「奖赏钱」回赠。"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "3% RewardCash",
+      "dates": [
+        "31 December 2026"
+      ],
+      "validUntil": "2026-12-31",
+      "merchants": [],
+      "firstSeen": "2026-07-30",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-rewards-of-your-choice",
+      "title": "Red Hot Rewards of Your Choice",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/red-hot-rewards-of-your-choice/",
+      "summary": "Earn up to $2,000 extra RewardCash year-round",
+      "titles": {
+        "zh-HK": "最紅自主獎賞",
+        "zh-CN": "最红自主奖赏"
+      },
+      "summaries": {
+        "zh-HK": "全年賺額外 $2,000「獎賞錢」",
+        "zh-CN": "全年赚高达额外 $2,000「奖赏钱」"
+      },
       "cards": [
-        "hsbc-everymile"
+        "hsbc-signature",
+        "hsbc-pulse",
+        "hsbc-premier-mastercard",
+        "hsbc-visa-gold",
+        "hsbc-visa-gold-student",
+        "hsbc-easy"
       ],
       "allCards": false,
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-17"
+      "highlight": "2.4% RewardCash",
+      "dates": [
+        "31 December 2026",
+        "31 October 2026",
+        "1 January 2026"
+      ],
+      "validUntil": "2026-12-31",
+      "merchants": [],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-summer-shkp",
+      "title": "Red Hot Shopping Special - SHKP Malls",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/shkp/",
+      "summary": "Selected customers enjoy dining, shopping & entertainment offers with HSBC",
+      "titles": {
+        "zh-HK": "最紅大折日 - 新地商場",
+        "zh-CN": "最红大折日 - 新地商场"
+      },
+      "summaries": {
+        "zh-HK": "特選客戶憑滙豐卡免費換領商場電子優惠券禮包高達港幣 4,050 元",
+        "zh-CN": "特选客户凭汇丰卡免费换领商场电子优惠券礼包高达港币 4,050 元"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "30% discount",
+      "dates": [
+        "3 September 2026",
+        "31 October 2026",
+        "1 December 2026",
+        "3 January 2027"
+      ],
+      "validUntil": "2027-01-03",
+      "merchants": [],
+      "firstSeen": "2026-07-30",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-shopping-special-sogo",
+      "title": "Red Hot Shopping Special - SOGO",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/sogo/",
+      "summary": "Enjoy an extra 6% RewardCash rebate",
+      "titles": {
+        "zh-HK": "最紅購物優惠 - 崇光百貨",
+        "zh-CN": "最红购物优惠 - 崇光百货"
+      },
+      "summaries": {
+        "zh-HK": "享額外 6%「獎賞錢」回贈",
+        "zh-CN": "享额外 6%「奖赏钱」回赠"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "6% RewardCash",
+      "dates": [
+        "23 October 2026",
+        "3 January 2027"
+      ],
+      "validUntil": "2027-01-03",
+      "merchants": [
+        "SOGO"
+      ],
+      "firstSeen": "2026-10-23",
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "travel-guru",
       "title": "Travel Guru membership programme",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/travel-guru/",
-      "summary": "HSBC Credit Card, the best credit card in town * , brings you the HSBC Travel Guru Membership Programme, a tiered membership Programme offering an annual RewardCash rebate of up to 6% on foreign currency spending and a series of travel rewards that will exceed all your expectatio…",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/travel-guru/",
+      "summary": "Enjoy an annual RewardCash rebate of up to 6% on foreign currency spending and a series of travel rewards.",
       "titles": {
-        "zh-HK": "Travel Guru會員計劃",
-        "zh-CN": "Travel Guru会员计划"
+        "zh-HK": "Travel Guru 會員計劃",
+        "zh-CN": "Travel Guru 会员计划"
       },
       "summaries": {
-        "zh-HK": "全城最好的滙豐信用卡 * 為您帶來滙豐 Travel Guru 會員計劃，讓您盡享全年高達額外 6% 外幣簽賬「獎賞錢」回贈兼一系列充滿驚喜的旅遊優惠，簽賬愈多，會員等級愈高！連同 SYNC 級隨行提示，陪您度過每個嶄新旅遊體驗。 想成為滙豐 Travel Guru 會員？只要於登記日期內上滙豐 Reward+ 應用程式登記，即可盡享旅遊優惠及獎賞。密切留意我們的消息！ • 升級會員計劃可享外幣簽賬高達額外 6%「獎賞錢」回贈 特設升級會籍，簽賬愈多，會員等級愈高，禮遇亦會愈豐富。當您登記成為 Travel Guru 會員後，將自動成為 GO 級旅人，於…",
-        "zh-CN": "全城最好的汇丰信用卡 * 为您带来汇丰 Travel Guru 会员计划，让您尽享全年高达额外 6% 外币签账「奖赏钱」回赠兼一系列充满惊喜的旅游优惠，签账愈多，会员等级愈高！连同 SYNC 级随行提示，陪您度过每个崭新旅游体验。 想成为汇丰 Travel Guru 会员？只要于登记日期内上汇丰 Reward+ 应用程式登记，即可尽享旅游优惠及奖赏。密切留意我们的消息！ • 升级会员计划可享外币签账高达额外 6%「奖赏钱」回赠 特设升级会籍，签账愈多，会员等级愈高，礼遇亦会愈丰富。当您登记成为 Travel Guru 会员后，将自动成为 GO 级旅人，于…"
+        "zh-HK": "盡享全年高達額外 6% 外幣簽賬「獎賞錢」回贈兼一系列充滿驚喜的旅遊優惠。",
+        "zh-CN": "尽享全年高达额外 6% 外币签账「奖赏钱」回赠兼一系列充满惊喜的旅游优惠。"
       },
-      "bodyHash": "544fcfd8f3e7",
-      "highlight": "Up to 40% off",
-      "dates": [
-        "1 September 2023",
-        "7 April 2024",
-        "1 September 2024",
-        "31 October 2024"
-      ],
-      "validUntil": "2026-04-01",
-      "merchants": [
-        "Klook",
-        "Trip.com"
-      ],
       "cards": [],
       "allCards": true,
+      "highlight": "Up to 40% off",
+      "dates": [],
+      "validUntil": null,
+      "merchants": [
+        "Klook"
+      ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-travel-special-travel-offers",
+      "title": "Red Hot Travel Special",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/travel-offers/",
+      "summary": "Up to 50% off selected flights & rebates",
+      "titles": {
+        "zh-HK": "最紅旅遊優惠",
+        "zh-CN": "最红旅游优惠"
+      },
+      "summaries": {
+        "zh-HK": "機票低至 5 折及外遊折扣回贈",
+        "zh-CN": "机票低至 5 折及外游折扣回赠"
+      },
+      "cards": [],
+      "allCards": true,
+      "highlight": "Up to 50% off",
+      "dates": [
+        "22 October 2026",
+        "23 December 2026",
+        "1 January 2026",
+        "31 December 2026"
+      ],
+      "validUntil": "2026-12-31",
+      "merchants": [
+        "Trip.com"
+      ],
+      "firstSeen": "2026-07-30",
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "visa-platinum-asw-promotion-moneyback",
-      "title": "HSBC easy Credit Card - Link easy. Earn easy. - HSBC easy Credit Card X MoneyBack",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/visa-platinum-asw-promotion/moneyback/",
-      "summary": "Link easy. Earn easy! HSBC Credit Cards continue to bring you an easy rewards lifestyle – easy earning and easy spending! Simply link your HSBC easy Credit Card to the MoneyBack App and earn exceptional rewards all year round, from daily essentials to leisure! Take your rewards e…",
+      "title": "Link easy. Earn easy.",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/visa-platinum-asw-promotion/",
+      "summary": "From everyday essentials to leisure and entertainment, enjoy exceptional rewards all year round.",
       "titles": {
-        "zh-HK": "滙豐easy信用卡 - LINK盡著數So Easy - 滙豐easy信用卡 X「易賞錢」優惠",
-        "zh-CN": "汇丰easy信用卡 - LINK尽著数So Easy - 汇丰easy信用卡 X「易赏钱」优惠"
+        "zh-HK": "LINK 盡著數 So Easy",
+        "zh-CN": "LINK尽着数 So Easy"
       },
       "summaries": {
-        "zh-HK": "LINK 盡著數 So Easy！ 滙豐信用卡繼續為大家帶來易賺易使，easy 獎賞生活模式！ 只需將滙豐 easy 信用卡 Link 到「易賞錢」App，由日常生活所需到休閒玩樂，全年拎盡非凡獎賞。 要 LINK 盡著數！立即申請滙豐 easy 信用卡可享 迎新獎賞高達 $900 及日日賺 6 倍「易賞錢」VIP 會員積分（=2.4% 回贈）！ 立即申請 立即申請 提提您：現有客戶持有之滙豐白金 Visa 卡仍可享有「易賞錢」App 綁卡優惠。當信用卡有效期限到期時，我們將主動為您寄送滙豐 easy 信用卡，為您的獎賞生活注入新驚喜。 綁卡優惠參與商戶…",
-        "zh-CN": "LINK 尽著数 So Easy！ 汇丰信用卡继续为大家带来易赚易使，easy 奖赏生活模式！ 只需将汇丰 easy 信用卡 Link 到「易赏钱」App，由日常生活所需到休闲玩乐，全年拎尽非凡奖赏。 要 LINK 尽著数！立即申请汇丰 easy 信用卡可享 迎新奖赏高达 $900 及日日赚 6 倍「易赏钱」VIP 会员积分（=2.4% 回赠）！ 立即申请 立即申请 提提您：现有客户持有之汇丰白金 Visa 卡仍可享有「易赏钱」App 绑卡优惠。当信用卡有效期限到期时，我们将主动为您寄送汇丰 easy 信用卡，为您的奖赏生活注入新惊喜。 绑卡优惠参与商户…"
+        "zh-HK": "由日常生活所需到休閒玩樂，全年拎盡非凡獎賞。",
+        "zh-CN": "由日常生活所需到休闲玩乐，全年拎尽非凡奖赏。"
       },
-      "bodyHash": "4f27be5e00af",
-      "highlight": "Up to 50% off",
-      "dates": [
-        "22 June 2026"
+      "cards": [
+        "hsbc-easy"
       ],
-      "validUntil": "2026-06-22",
+      "allCards": false,
+      "highlight": "up to 8% off",
+      "dates": [],
+      "validUntil": null,
       "merchants": [
         "FORTRESS",
         "hutchgo",
@@ -1160,69 +569,97 @@
         "Watson's Wine",
         "Watsons"
       ],
-      "cards": [
-        "hsbc-easy"
-      ],
-      "allCards": false,
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "visa-signature-emperor-cinemas",
-      "title": "HSBC Visa Signature Card Exclusive Offers - Emperor Cinemas",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/visa-signature/emperor-cinemas/",
-      "summary": "From 1 January to 31 December 2026, simply spend with your HSBC Visa Signature Card and enjoy exclusive rewards at the following merchants. HSBC credit card, the best credit card in town*. The one that has it all. Please select one of the offers to see more details. Emperor Cinem…",
+      "title": "HSBC Visa Signature Card Exclusive Offers",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/visa-signature/",
+      "summary": "Buy 1 get 1 Emperor Cinemas & 15% off Lai Sun Dining",
       "titles": {
-        "zh-HK": "滙豐Visa Signature卡專享優惠 - 英皇戲院",
-        "zh-CN": "汇丰Visa Signature卡专享优惠 - 英皇戏院"
+        "zh-HK": "滙豐Visa Signature卡專享優惠",
+        "zh-CN": "汇丰Visa Signature卡专享优惠"
       },
       "summaries": {
-        "zh-HK": "由2026年1月1日至12月31日，憑滙豐Visa Signature卡於以下商戶可專享精選優惠。 全城最好的滙豐信用卡*，一卡百應！ 請選擇優惠 英皇戲院 麗新餐飲 英皇戲院 Page tab selected 麗新餐飲 • 正價2D戲票買一送一（星期一至四） • 細爆谷買一送一（星期一至四） • 正價3D戲票9折（星期一至四） • 正價2D戲票8折（星期五、六及日） 「獎賞錢」易賺易使，想點都可以，想點更Easy，立即下載，全方位體驗！ 請細閱以下備註。 * 根據Ipsos於2023年針對香港信用卡持卡人所做的網上調查結果 (樣本數=1,000名香港…",
-        "zh-CN": "由2026年1月1日至12月31日，凭汇丰Visa Signature卡于以下商户可专享精选优惠。 全城最好的汇丰信用卡*，一卡百应！ 请选择优惠 英皇戏院 丽新餐饮 英皇戏院 Page tab selected 丽新餐饮 • 正价2D戏票买一送一（星期一至四） • 细爆谷买一送一（星期一至四） • 正价3D戏票9折（星期一至四） • 正价2D戏票8折（星期五、六及日） 「奖赏钱」易赚易用，想怎样都行，想怎样都更简单，立即下载，全方位体验！ 请细阅以下备注。 * 根据Ipsos于2023年针对香港信用卡持卡人所做的网上调查结果（样本数=1,000名香港信…"
+        "zh-HK": "英皇戲院買一送一及麗新餐飲 85 折",
+        "zh-CN": "英皇戏院买一送一及丽新餐饮 85 折"
       },
-      "bodyHash": "948de189db9a",
-      "highlight": "10% off",
-      "dates": [
-        "31 December 2026"
-      ],
-      "validUntil": "2026-12-31",
-      "merchants": [
-        "Emperor Cinemas",
-        "Samsung"
-      ],
       "cards": [
         "hsbc-signature"
       ],
       "allCards": false,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "visa-signature-lai-sun-dining",
-      "title": "HSBC Visa Signature Card Exclusive Offers - Lai Sun Dining",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/latest-offers/visa-signature/lai-sun-dining/",
-      "summary": "From 1 January to 31 December 2026, simply spend with your HSBC Visa Signature Card and enjoy exclusive rewards at the following merchants. HSBC credit card, the best credit card in town*. The one that has it all. Please select one of the offers to see more details. Emperor Cinem…",
-      "titles": {
-        "zh-HK": "滙豐Visa Signature卡專享優惠 - 麗新餐飲",
-        "zh-CN": "汇丰Visa Signature卡专享优惠 - 丽新餐饮"
-      },
-      "summaries": {
-        "zh-HK": "由2026年1月1日至12月31日，憑滙豐Visa Signature卡於以下商戶可專享精選優惠。 全城最好的滙豐信用卡*，一卡百應！ 請選擇優惠 英皇戲院 麗新餐飲 英皇戲院 麗新餐飲 Page tab selected • 全單85折 指定餐廳 Kanesaka 香港 香港中環干諾道中3號中國建設銀行大廈5樓 ​Plaisance by Mauro Colagreco 香港中環都爹利街1號1樓 Mosu Hong Kong 九龍西九龍文化區博物館道38號M+大樓3樓 Yakitori YAMATO (香港) 香港灣仔活道28號萃峯地下 3-8號店 P…",
-        "zh-CN": "由2026年1月1日至12月31日，凭汇丰Visa Signature卡于以下商户可专享精选优惠。 全城最好的汇丰信用卡*，一卡百应！ 请选择优惠 英皇戏院 丽新餐饮 英皇戏院 丽新餐饮 Page tab selected • 全单85折 指定餐厅 Kanesaka 香港 香港中环干诺道中3号中国建设银行大厦5楼 ​Plaisance by Mauro Colagreco 香港中环都爹利街1号1楼 Mosu Hong Kong 九龙西九龙文化区博物馆道38号M+大楼3楼 Yakitori YAMATO (香港) 香港湾仔活道28号萃峰地下 3-8号店 P…"
-      },
-      "bodyHash": "4d1cbe83cf75",
       "highlight": "15% off",
       "dates": [
         "31 December 2026"
       ],
       "validUntil": "2026-12-31",
-      "merchants": [],
+      "merchants": [
+        "Emperor Cinemas"
+      ],
+      "firstSeen": "2026-07-30",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-shopping-special-wilson-offers",
+      "title": "Red Hot Shopping Special - Wilson",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/wilson/",
+      "summary": "Earn up to $400 RewardCash & up to 50% off at Wilson",
+      "titles": {
+        "zh-HK": "最紅購物優惠 - 衛訊",
+        "zh-CN": "最红购物优惠 - 卫讯"
+      },
+      "summaries": {
+        "zh-HK": "衛訊購物享高達 $400「獎賞錢」及低至 5 折",
+        "zh-CN": "卫讯购物享高达 $400「奖赏钱」及低至 5 折"
+      },
       "cards": [
-        "hsbc-signature"
+        "hsbc-signature",
+        "hsbc-pulse",
+        "hsbc-premier-mastercard"
       ],
       "allCards": false,
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-17"
+      "highlight": "up to 50% off",
+      "dates": [
+        "30 November 2026"
+      ],
+      "validUntil": "2026-11-30",
+      "merchants": [],
+      "firstSeen": "2026-09-10",
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "red-hot-winter-winter-delight-local-and-overseas",
+      "title": "Red Hot Winter Rewards - Spending, tax payment & instalments reward",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/winter-delight/",
+      "summary": "Earn up to $2,300 RewardCash this winter season!",
+      "titles": {
+        "zh-CN": "最红冬日赏 - 签账、交税、分期优惠",
+        "zh-HK": "最紅冬日賞 - 簽賬、交稅、分期優惠"
+      },
+      "summaries": {
+        "zh-CN": "冬日最红方程式，赏高达 $2,300 「奖赏钱」",
+        "zh-HK": "冬日最紅方程式，賞高達 $2,300 「獎賞錢」"
+      },
+      "cards": [
+        "hsbc-red",
+        "hsbc-signature",
+        "hsbc-pulse",
+        "hsbc-premier-mastercard",
+        "hsbc-visa-gold",
+        "hsbc-visa-gold-student",
+        "hsbc-easy"
+      ],
+      "allCards": false,
+      "highlight": "up to $2,300 RewardCash",
+      "dates": [
+        "20 November 2026",
+        "28 February 2027"
+      ],
+      "validUntil": "2027-02-28",
+      "merchants": [],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-22"
     }
   ]
 }

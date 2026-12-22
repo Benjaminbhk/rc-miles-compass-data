@@ -68,7 +68,7 @@ d'audience, ce document serait modifié **avant** la mise en ligne de la fonctio
 
 ## Contact
 
-Pour toute question : benjamin.barre@gmail.com
+Pour toute question : rcmilescompass@gmail.com
 
 ---
 
@@ -139,7 +139,7 @@ ships.
 
 ## Contact
 
-benjamin.barre@gmail.com
+rcmilescompass@gmail.com
 
 ---
 
@@ -191,7 +191,7 @@ RC-Miles Compass 是一個獨立應用程式，**與滙豐並無任何關聯**�
 
 ## 聯絡
 
-benjamin.barre@gmail.com
+rcmilescompass@gmail.com
 
 ---
 
@@ -243,4 +243,4 @@ RC-Miles Compass 是一个独立应用程序，**与汇丰并无任何关联**�
 
 ## 联系
 
-benjamin.barre@gmail.com
+rcmilescompass@gmail.com

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "count": 412,
+  "updated": "2026-12-23",
+  "count": 416,
   "sources": {
     "ryc": "https://www.hsbc.com.hk{prefix}/credit-cards/rewards/your-choice/",
     "red": "https://www.hsbc.com.hk/credit-cards/products/red/",
@@ -44,7 +44,10 @@
       ],
       "category": "everymile",
       "subcategory": "cross-border-transport",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "中國鐵路"
+      ]
     },
     {
       "name": "1O1O",
@@ -219,7 +222,11 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "愛迪達",
+        "阿迪達斯"
+      ]
     },
     {
       "name": "AEON",
@@ -233,7 +240,10 @@
       ],
       "category": "shopping",
       "subcategory": "Department Store",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "永旺"
+      ]
     },
     {
       "name": "AEON STYLE",
@@ -247,7 +257,10 @@
       ],
       "category": "shopping",
       "subcategory": "Department Store",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "永旺"
+      ]
     },
     {
       "name": "AEON SUPERMARKET",
@@ -261,7 +274,10 @@
       ],
       "category": "shopping",
       "subcategory": "Department Store",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "永旺超市"
+      ]
     },
     {
       "name": "Aesop",
@@ -271,7 +287,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "伊索"
+      ]
     },
     {
       "name": "Afterschool",
@@ -323,7 +342,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "online",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "安可達"
+      ]
     },
     {
       "name": "Air France",
@@ -355,7 +377,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "online",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "愛彼迎"
+      ]
     },
     {
       "name": "Airport Express",
@@ -597,7 +622,10 @@
       ],
       "category": "shopping",
       "subcategory": "Fashion / Accessories",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "勃肯"
+      ]
     },
     {
       "name": "Blue Bottle Coffee",
@@ -610,7 +638,10 @@
       ],
       "category": "everymile",
       "subcategory": "cafe",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "藍瓶咖啡"
+      ]
     },
     {
       "name": "Booking.com",
@@ -620,7 +651,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "online",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "繽客"
+      ]
     },
     {
       "name": "British Airways",
@@ -737,7 +771,11 @@
       ],
       "category": "everymile",
       "subcategory": "local-transport",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "停車場",
+        "泊車"
+      ]
     },
     {
       "name": "Cartier",
@@ -868,7 +906,10 @@
       ],
       "category": "everymile",
       "subcategory": "cafe",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "春水堂"
+      ]
     },
     {
       "name": "Chung Hwa Book",
@@ -1024,6 +1065,26 @@
       "source": "ryc"
     },
     {
+      "name": "CLP Power",
+      "names": {
+        "en": "CLP Power",
+        "zh-HK": "中電",
+        "zh-CN": "中电"
+      },
+      "aliases": [
+        "China Light & Power",
+        "Electricity",
+        "électricité",
+        "中華電力",
+        "電費",
+        "電力公司"
+      ],
+      "tags": [],
+      "category": "curated",
+      "subcategory": "Utilities",
+      "source": "override"
+    },
+    {
       "name": "Club Monaco",
       "names": {
         "en": "Club Monaco",
@@ -1059,7 +1120,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "蔻馳"
+      ]
     },
     {
       "name": "Coffee Roasters",
@@ -1086,7 +1150,10 @@
       ],
       "category": "shopping",
       "subcategory": "Fashion / Accessories",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "哥倫比亞"
+      ]
     },
     {
       "name": "COS",
@@ -1121,7 +1188,10 @@
       ],
       "category": "shopping",
       "subcategory": "Fashion / Accessories",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "卡駱馳"
+      ]
     },
     {
       "name": "Crystal Jade",
@@ -1214,7 +1284,10 @@
       ],
       "category": "shopping",
       "subcategory": "Fashion / Accessories",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "迪卡儂"
+      ]
     },
     {
       "name": "Decathlon Hong Kong",
@@ -1227,7 +1300,10 @@
       ],
       "category": "red",
       "subcategory": "local",
-      "source": "red-page"
+      "source": "red-page",
+      "aliases": [
+        "迪卡儂"
+      ]
     },
     {
       "name": "Din Tai Fung",
@@ -1261,7 +1337,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "online",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "迪士尼"
+      ]
     },
     {
       "name": "DJI",
@@ -1313,7 +1392,11 @@
       ],
       "category": "home",
       "subcategory": "Supermarkets",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "驚安的殿堂",
+        "激安殿堂"
+      ]
     },
     {
       "name": "DS GROCERIES",
@@ -1337,7 +1420,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "戴森"
+      ]
     },
     {
       "name": "ECCO",
@@ -1351,7 +1437,10 @@
       ],
       "category": "shopping",
       "subcategory": "Fashion / Accessories",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "愛步"
+      ]
     },
     {
       "name": "EF English Centers",
@@ -1365,7 +1454,10 @@
       ],
       "category": "lifestyle",
       "subcategory": "Entertainment",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "英孚教育"
+      ]
     },
     {
       "name": "eGG Optical Boutique",
@@ -1433,7 +1525,10 @@
       ],
       "category": "lifestyle",
       "subcategory": "Transportation",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "埃索"
+      ]
     },
     {
       "name": "Eternal East Tours",
@@ -1477,7 +1572,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "online",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "智遊網"
+      ]
     },
     {
       "name": "Fairwood",
@@ -1502,7 +1600,10 @@
       ],
       "category": "red",
       "subcategory": "overseas",
-      "source": "red-page"
+      "source": "red-page",
+      "aliases": [
+        "全家便利商店"
+      ]
     },
     {
       "name": "Festival Grand Cinema",
@@ -1838,7 +1939,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "古馳"
+      ]
     },
     {
       "name": "GUERLAIN",
@@ -1942,7 +2046,33 @@
       ],
       "category": "everymile",
       "subcategory": "travel-services",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "赫茲租車"
+      ]
+    },
+    {
+      "name": "HK Electric",
+      "names": {
+        "en": "HK Electric",
+        "zh-HK": "港燈",
+        "zh-CN": "港灯"
+      },
+      "aliases": [
+        "Hongkong Electric",
+        "Hong Kong Electric",
+        "HEC",
+        "Electricity",
+        "électricité",
+        "Hong Kong électrique",
+        "香港電燈",
+        "電費",
+        "電力公司"
+      ],
+      "tags": [],
+      "category": "curated",
+      "subcategory": "Utilities",
+      "source": "override"
     },
     {
       "name": "HK Express",
@@ -2310,7 +2440,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "祖馬龍"
+      ]
     },
     {
       "name": "Joint Publishing",
@@ -2426,7 +2559,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "科顏氏"
+      ]
     },
     {
       "name": "KKBOX",
@@ -2578,7 +2714,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "李維斯"
+      ]
     },
     {
       "name": "Life Kan",
@@ -2658,7 +2797,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "瓏驤"
+      ]
     },
     {
       "name": "Louis Vuitton",
@@ -2690,7 +2832,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "露露樂蒙"
+      ]
     },
     {
       "name": "Lung Fung",
@@ -2711,7 +2856,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "嵐舒"
+      ]
     },
     {
       "name": "M+",
@@ -2731,7 +2879,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "魅可"
+      ]
     },
     {
       "name": "Madame Tussauds Hong Kong",
@@ -2811,7 +2962,10 @@
       ],
       "category": "shopping",
       "subcategory": "Department Store",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "馬莎"
+      ]
     },
     {
       "name": "Massimo Dutti",
@@ -2995,7 +3149,10 @@
       ],
       "category": "curated",
       "subcategory": "restaurant",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "摩斯漢堡"
+      ]
     },
     {
       "name": "Mother Pearl",
@@ -3064,7 +3221,11 @@
       ],
       "category": "lifestyle",
       "subcategory": "Transportation",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "港鐵",
+        "地鐵"
+      ]
     },
     {
       "name": "MUJI",
@@ -3125,7 +3286,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "online",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "網飛"
+      ]
     },
     {
       "name": "NETVIGATOR",
@@ -3149,7 +3313,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "新百倫"
+      ]
     },
     {
       "name": "Neway CEO Karaoke",
@@ -3211,7 +3378,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "耐克"
+      ]
     },
     {
       "name": "NINETYs",
@@ -3363,7 +3533,10 @@
       ],
       "category": "shopping",
       "subcategory": "Wellness Grocery",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "傲勝"
+      ]
     },
     {
       "name": "OTO",
@@ -3390,7 +3563,10 @@
       ],
       "category": "everymile",
       "subcategory": "cafe",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "太平洋咖啡"
+      ]
     },
     {
       "name": "Panasonic Showroom",
@@ -3413,7 +3589,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "潘多拉"
+      ]
     },
     {
       "name": "PARKnSHOP",
@@ -3507,7 +3686,11 @@
       ],
       "category": "everymile",
       "subcategory": "local-transport",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "中國石油",
+        "中石油"
+      ]
     },
     {
       "name": "PETSCO",
@@ -3625,7 +3808,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "普拉達"
+      ]
     },
     {
       "name": "Pret A Manger",
@@ -3672,7 +3858,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "彪馬"
+      ]
     },
     {
       "name": "PURE Group",
@@ -3762,7 +3951,10 @@
       ],
       "category": "everymile",
       "subcategory": "local-transport",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "隧道"
+      ]
     },
     {
       "name": "ROCKPORT",
@@ -3894,7 +4086,10 @@
       ],
       "category": "red",
       "subcategory": "local",
-      "source": "red-page"
+      "source": "red-page",
+      "aliases": [
+        "絲芙蘭"
+      ]
     },
     {
       "name": "Serge Lutens",
@@ -3945,7 +4140,10 @@
       ],
       "category": "lifestyle",
       "subcategory": "Transportation",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "蜆殼"
+      ]
     },
     {
       "name": "Shell Recharge",
@@ -3959,7 +4157,10 @@
       ],
       "category": "lifestyle",
       "subcategory": "Transportation",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "蜆殼"
+      ]
     },
     {
       "name": "shh massage",
@@ -3987,7 +4188,10 @@
       ],
       "category": "shopping",
       "subcategory": "Beauty",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "資生堂"
+      ]
     },
     {
       "name": "SIMMONS",
@@ -4053,7 +4257,11 @@
       ],
       "category": "lifestyle",
       "subcategory": "Transportation",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "中國石化",
+        "中石化"
+      ]
     },
     {
       "name": "SKECHERS",
@@ -4067,7 +4275,10 @@
       ],
       "category": "shopping",
       "subcategory": "Fashion / Accessories",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "斯凱奇"
+      ]
     },
     {
       "name": "sky100",
@@ -4158,7 +4369,11 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "索尼",
+        "新力"
+      ]
     },
     {
       "name": "SPA by mtm labo",
@@ -4251,7 +4466,10 @@
       ],
       "category": "everymile",
       "subcategory": "cafe",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "星巴克"
+      ]
     },
     {
       "name": "Subway",
@@ -4263,7 +4481,10 @@
       ],
       "category": "curated",
       "subcategory": "restaurant",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "賽百味"
+      ]
     },
     {
       "name": "Suica",
@@ -4275,7 +4496,10 @@
       ],
       "category": "red",
       "subcategory": "overseas",
-      "source": "red-page"
+      "source": "red-page",
+      "aliases": [
+        "西瓜卡"
+      ]
     },
     {
       "name": "Sukiya",
@@ -4382,7 +4606,10 @@
       ],
       "category": "red",
       "subcategory": "local",
-      "source": "red-page"
+      "source": "red-page",
+      "aliases": [
+        "壽司郎"
+      ]
     },
     {
       "name": "Swarovski",
@@ -4431,7 +4658,10 @@
       ],
       "category": "red",
       "subcategory": "local",
-      "source": "red-page"
+      "source": "red-page",
+      "aliases": [
+        "譚仔三哥米線"
+      ]
     },
     {
       "name": "TamJai Yunnan Mixian",
@@ -4444,7 +4674,10 @@
       ],
       "category": "red",
       "subcategory": "local",
-      "source": "red-page"
+      "source": "red-page",
+      "aliases": [
+        "譚仔雲南米線"
+      ]
     },
     {
       "name": "Taobao",
@@ -4508,7 +4741,12 @@
       ],
       "category": "everymile",
       "subcategory": "local-transport",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "的士",
+        "計程車",
+        "出租車"
+      ]
     },
     {
       "name": "Tea WG Salon & Boutique",
@@ -4557,7 +4795,10 @@
       ],
       "category": "lifestyle",
       "subcategory": "Transportation",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "特斯拉"
+      ]
     },
     {
       "name": "TESLA SuperCharger",
@@ -4569,7 +4810,10 @@
       ],
       "category": "everymile",
       "subcategory": "local-transport",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "特斯拉"
+      ]
     },
     {
       "name": "Teva",
@@ -4660,7 +4904,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "北面"
+      ]
     },
     {
       "name": "The Peak Tram",
@@ -4777,7 +5024,29 @@
       ],
       "category": "lifestyle",
       "subcategory": "Personal Wellness",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "湯尼英蓋"
+      ]
+    },
+    {
+      "name": "Towngas",
+      "names": {
+        "en": "Towngas",
+        "zh-HK": "煤氣公司",
+        "zh-CN": "煤气公司"
+      },
+      "aliases": [
+        "Hong Kong and China Gas",
+        "Gas bill",
+        "gaz",
+        "香港中華煤氣",
+        "煤氣費"
+      ],
+      "tags": [],
+      "category": "curated",
+      "subcategory": "Utilities",
+      "source": "override"
     },
     {
       "name": "TOYOTA Rent a Car",
@@ -4789,7 +5058,10 @@
       ],
       "category": "everymile",
       "subcategory": "travel-services",
-      "source": "everymile-pdf"
+      "source": "everymile-pdf",
+      "aliases": [
+        "豐田租車"
+      ]
     },
     {
       "name": "Toys\"R\"Us",
@@ -4817,7 +5089,10 @@
       ],
       "category": "lifestyle",
       "subcategory": "Travel Agents",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "攜程"
+      ]
     },
     {
       "name": "Triple O's",
@@ -4899,7 +5174,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "優步"
+      ]
     },
     {
       "name": "UGG",
@@ -5035,6 +5313,26 @@
       "category": "shopping",
       "subcategory": "Wellness Grocery",
       "source": "ryc"
+    },
+    {
+      "name": "Water Supplies Department",
+      "names": {
+        "en": "Water Supplies Department",
+        "zh-HK": "水務署",
+        "zh-CN": "水务署"
+      },
+      "aliases": [
+        "WSD",
+        "Water bill",
+        "eWater",
+        "eau",
+        "水費",
+        "水務易"
+      ],
+      "tags": [],
+      "category": "curated",
+      "subcategory": "Utilities",
+      "source": "override"
     },
     {
       "name": "Watson's Wine",
@@ -5242,7 +5540,10 @@
       "tags": [],
       "category": "curated",
       "subcategory": "other",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "颯拉"
+      ]
     },
     {
       "name": "Zi Massage & Wellness",

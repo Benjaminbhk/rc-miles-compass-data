@@ -1,12 +1,8 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "count": 24,
   "source": "https://www.redhotoffers.hsbc.com.hk/en/offer/",
-  "newIds": [
-    "cny-pudding-promotion",
-    "rctmd",
-    "red-hot-rewards-of-your-choice"
-  ],
+  "newIds": [],
   "offers": [
     {
       "id": "red-hot-shopping-special-3hksupreme",
@@ -32,7 +28,7 @@
         "3SUPREME"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-winter-broadway-offers",
@@ -60,7 +56,7 @@
         "Samsung"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "cny-pudding-promotion",
@@ -85,9 +81,11 @@
         "30 January 2027"
       ],
       "validUntil": "2027-02-28",
-      "merchants": [],
+      "merchants": [
+        "Jade Garden"
+      ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-online-special-ecommerce-offer",
@@ -113,11 +111,14 @@
       ],
       "validUntil": "2027-02-28",
       "merchants": [
+        "adidas",
+        "Amazon",
+        "Taobao",
         "Trip.com",
         "YOHO"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "everydaybankingrewardsyou",
@@ -144,7 +145,7 @@
       "validUntil": "2027-07-31",
       "merchants": [],
       "firstSeen": "2026-09-01",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "everymile-spending-offer",
@@ -168,9 +169,11 @@
         "31 December 2026"
       ],
       "validUntil": "2026-12-31",
-      "merchants": [],
+      "merchants": [
+        "Agoda"
+      ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-dining-special-festive-dining-dining-offer",
@@ -194,10 +197,12 @@
       ],
       "validUntil": "2027-02-28",
       "merchants": [
-        "agnès b."
+        "agnès b.",
+        "Café de Coral",
+        "Oliver's Super Sandwiches"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "health-care-special-health-care-special-gba-offer",
@@ -219,7 +224,7 @@
       "validUntil": null,
       "merchants": [],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-shopping-special-k11",
@@ -250,7 +255,7 @@
       "validUntil": "2027-01-31",
       "merchants": [],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-winter-mannings",
@@ -273,9 +278,11 @@
         "28 February 2027"
       ],
       "validUntil": "2027-02-28",
-      "merchants": [],
+      "merchants": [
+        "Mannings"
+      ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "premier-card-exclusive-offer-dining",
@@ -303,10 +310,12 @@
       ],
       "validUntil": "2026-12-31",
       "merchants": [
+        "Expedia",
+        "Hotels.com",
         "Trip.com"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-dining-special-q4-offers-chinese-cuisine",
@@ -330,7 +339,7 @@
       "validUntil": "2026-12-31",
       "merchants": [],
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "health-care-special-quality-healthcare-age-based-check-ups",
@@ -354,7 +363,7 @@
       "validUntil": "2026-12-31",
       "merchants": [],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "rctmd",
@@ -376,7 +385,7 @@
       "validUntil": null,
       "merchants": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-overseas-spending-rewards",
@@ -400,7 +409,7 @@
       "validUntil": "2026-12-31",
       "merchants": [],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-rewards-of-your-choice",
@@ -433,7 +442,7 @@
       "validUntil": "2026-12-31",
       "merchants": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-summer-shkp",
@@ -458,9 +467,11 @@
         "3 January 2027"
       ],
       "validUntil": "2027-01-03",
-      "merchants": [],
+      "merchants": [
+        "Eu Yan Sang"
+      ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-shopping-special-sogo",
@@ -487,7 +498,7 @@
         "SOGO"
       ],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "travel-guru",
@@ -508,10 +519,11 @@
       "dates": [],
       "validUntil": null,
       "merchants": [
+        "Agoda",
         "Klook"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-travel-special-travel-offers",
@@ -537,10 +549,12 @@
       ],
       "validUntil": "2026-12-31",
       "merchants": [
+        "Cathay Pacific",
+        "HK Express",
         "Trip.com"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "visa-platinum-asw-promotion-moneyback",
@@ -570,7 +584,7 @@
         "Watsons"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "visa-signature-emperor-cinemas",
@@ -598,7 +612,7 @@
         "Emperor Cinemas"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-shopping-special-wilson-offers",
@@ -626,7 +640,7 @@
       "validUntil": "2026-11-30",
       "merchants": [],
       "firstSeen": "2026-09-10",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "red-hot-winter-winter-delight-local-and-overseas",
@@ -659,7 +673,7 @@
       "validUntil": "2027-02-28",
       "merchants": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     }
   ]
 }

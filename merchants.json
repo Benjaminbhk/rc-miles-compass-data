@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-23",
-  "count": 416,
+  "count": 421,
   "sources": {
     "ryc": "https://www.hsbc.com.hk{prefix}/credit-cards/rewards/your-choice/",
     "red": "https://www.hsbc.com.hk/credit-cards/products/red/",
@@ -101,7 +101,14 @@
       ],
       "category": "home",
       "subcategory": "Telecom Companies",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "Three",
+        "3 Hong Kong",
+        "Three HK",
+        "3 Mobile",
+        "和記電訊"
+      ]
     },
     {
       "name": "3HREESIXTY",
@@ -857,6 +864,39 @@
       "tags": [],
       "category": "curated",
       "subcategory": "airline",
+      "source": "override"
+    },
+    {
+      "name": "China Mobile Hong Kong",
+      "names": {
+        "en": "China Mobile Hong Kong",
+        "zh-HK": "中國移動香港",
+        "zh-CN": "中国移动香港"
+      },
+      "aliases": [
+        "CMHK",
+        "中移動",
+        "中移动"
+      ],
+      "tags": [],
+      "category": "curated",
+      "subcategory": "other",
+      "source": "override"
+    },
+    {
+      "name": "China Unicom Hong Kong",
+      "names": {
+        "en": "China Unicom Hong Kong",
+        "zh-HK": "中國聯通香港",
+        "zh-CN": "中国联通香港"
+      },
+      "aliases": [
+        "CUniq",
+        "中國聯通"
+      ],
+      "tags": [],
+      "category": "curated",
+      "subcategory": "other",
       "source": "override"
     },
     {
@@ -2015,8 +2055,8 @@
       "name": "HARVEY NICHOLS",
       "names": {
         "en": "HARVEY NICHOLS",
-        "zh-HK": "HKTVmall",
-        "zh-CN": "HKTVmall"
+        "zh-HK": "HARVEY NICHOLS",
+        "zh-CN": "HARVEY NICHOLS"
       },
       "tags": [
         "ryc:shopping"
@@ -2050,6 +2090,21 @@
       "aliases": [
         "赫茲租車"
       ]
+    },
+    {
+      "name": "HGC",
+      "names": {
+        "en": "HGC",
+        "zh-HK": "環球全域電訊",
+        "zh-CN": "环球全域电讯"
+      },
+      "aliases": [
+        "HGC Broadband"
+      ],
+      "tags": [],
+      "category": "curated",
+      "subcategory": "other",
+      "source": "override"
     },
     {
       "name": "HK Electric",
@@ -2100,6 +2155,21 @@
       "source": "ryc"
     },
     {
+      "name": "HKBN",
+      "names": {
+        "en": "HKBN",
+        "zh-HK": "香港寬頻",
+        "zh-CN": "香港宽频"
+      },
+      "aliases": [
+        "Hong Kong Broadband Network"
+      ],
+      "tags": [],
+      "category": "curated",
+      "subcategory": "other",
+      "source": "override"
+    },
+    {
       "name": "HKeToll",
       "names": {
         "en": "HKeToll",
@@ -2145,8 +2215,8 @@
       "name": "HKTVmall",
       "names": {
         "en": "HKTVmall",
-        "zh-HK": "HARVEY NICHOLS",
-        "zh-CN": "HARVEY NICHOLS"
+        "zh-HK": "HKTVmall",
+        "zh-CN": "HKTVmall"
       },
       "tags": [
         "ryc:shopping"
@@ -2252,6 +2322,23 @@
       "category": "lifestyle",
       "subcategory": "Travel Agents",
       "source": "ryc"
+    },
+    {
+      "name": "i-CABLE",
+      "names": {
+        "en": "i-CABLE",
+        "zh-HK": "有線寬頻",
+        "zh-CN": "有线宽频"
+      },
+      "aliases": [
+        "iCable",
+        "Cable TV",
+        "有線電視"
+      ],
+      "tags": [],
+      "category": "curated",
+      "subcategory": "other",
+      "source": "override"
     },
     {
       "name": "Ichiran",

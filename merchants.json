@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "count": 1132,
+  "updated": "2026-12-25",
+  "count": 1229,
   "sources": {
     "ryc": "https://www.hsbc.com.hk{prefix}/credit-cards/rewards/your-choice/",
     "red": "https://www.hsbc.com.hk/credit-cards/products/red/",
@@ -79,6 +79,18 @@
       "category": "home",
       "subcategory": "Telecom Companies",
       "source": "ryc"
+    },
+    {
+      "name": "22 Ships",
+      "names": {
+        "en": "22 Ships"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "24/7 FITNESS",
@@ -230,6 +242,23 @@
       "category": "home",
       "subcategory": "Supermarkets",
       "source": "ryc"
+    },
+    {
+      "name": "8½ Otto e Mezzo BOMBANA",
+      "names": {
+        "en": "8½ Otto e Mezzo BOMBANA"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Otto e Mezzo",
+        "8 1/2 Otto e Mezzo",
+        "Bombana"
+      ]
     },
     {
       "name": ":CHOCOOLATE",
@@ -457,7 +486,11 @@
       "subcategory": "Department Store",
       "source": "ryc",
       "aliases": [
-        "永旺超市"
+        "永旺超市",
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
       ]
     },
     {
@@ -1007,6 +1040,18 @@
       "source": "curated"
     },
     {
+      "name": "AKATSUKI Izakaya",
+      "names": {
+        "en": "AKATSUKI Izakaya"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Alaska Airlines",
       "names": {
         "en": "Alaska Airlines",
@@ -1312,6 +1357,18 @@
       "source": "everymile-pdf"
     },
     {
+      "name": "Aqua",
+      "names": {
+        "en": "Aqua"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Arc'teryx",
       "names": {
         "en": "Arc'teryx"
@@ -1366,6 +1423,30 @@
       "aliases": [
         "亞瑟士"
       ]
+    },
+    {
+      "name": "Ask for Alonzo",
+      "names": {
+        "en": "Ask for Alonzo"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "Associazione Chianti",
+      "names": {
+        "en": "Associazione Chianti"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "at.home",
@@ -1505,6 +1586,18 @@
       "source": "curated"
     },
     {
+      "name": "Baka Burger",
+      "names": {
+        "en": "Baka Burger"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "bakebe",
       "names": {
         "en": "bakebe",
@@ -1605,6 +1698,18 @@
       ]
     },
     {
+      "name": "Barkada",
+      "names": {
+        "en": "Barkada"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "BASAO Tea",
       "names": {
         "en": "BASAO Tea"
@@ -1696,6 +1801,18 @@
       "source": "curated"
     },
     {
+      "name": "Beeger",
+      "names": {
+        "en": "Beeger"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Beijing Capital Airlines",
       "names": {
         "en": "Beijing Capital Airlines",
@@ -1719,6 +1836,18 @@
       "tags": [],
       "category": "curated",
       "subcategory": "fashion",
+      "source": "curated"
+    },
+    {
+      "name": "BELON",
+      "names": {
+        "en": "BELON"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
       "source": "curated"
     },
     {
@@ -1800,6 +1929,18 @@
       "category": "home",
       "subcategory": "Supermarkets",
       "source": "ryc"
+    },
+    {
+      "name": "Big Pink Burgers",
+      "names": {
+        "en": "Big Pink Burgers"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Biman Bangladesh Airlines",
@@ -1996,6 +2137,18 @@
       "source": "curated"
     },
     {
+      "name": "Bouillon",
+      "names": {
+        "en": "Bouillon"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Breguet",
       "names": {
         "en": "Breguet",
@@ -2071,6 +2224,18 @@
       "source": "ryc"
     },
     {
+      "name": "Brunch Club",
+      "names": {
+        "en": "Brunch Club"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Brunello Cucinelli",
       "names": {
         "en": "Brunello Cucinelli"
@@ -2109,6 +2274,21 @@
       ]
     },
     {
+      "name": "Brut!",
+      "names": {
+        "en": "Brut!"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Brut"
+      ]
+    },
+    {
       "name": "Buccellati",
       "names": {
         "en": "Buccellati",
@@ -2117,6 +2297,30 @@
       "tags": [],
       "category": "curated",
       "subcategory": "luxury",
+      "source": "curated"
+    },
+    {
+      "name": "Buenos Aires Polo Club",
+      "names": {
+        "en": "Buenos Aires Polo Club"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "BUNZ",
+      "names": {
+        "en": "BUNZ"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
       "source": "curated"
     },
     {
@@ -2133,6 +2337,18 @@
       ]
     },
     {
+      "name": "Burger Circus",
+      "names": {
+        "en": "Burger Circus"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Burger King",
       "names": {
         "en": "Burger King",
@@ -2146,10 +2362,34 @@
       "source": "override"
     },
     {
+      "name": "Burger Mate",
+      "names": {
+        "en": "Burger Mate"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Butao Ramen",
       "names": {
         "en": "Butao Ramen",
         "zh-HK": "豚王"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "Butter Babe",
+      "names": {
+        "en": "Butter Babe"
       },
       "tags": [
         "ryc:dining"
@@ -2197,6 +2437,18 @@
       ]
     },
     {
+      "name": "Cadillac Bar & Grill",
+      "names": {
+        "en": "Cadillac Bar & Grill"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Café 100%",
       "names": {
         "en": "Café 100%",
@@ -2226,6 +2478,18 @@
       "name": "Café Landmark",
       "names": {
         "en": "Café Landmark"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "Calle Ocho",
+      "names": {
+        "en": "Calle Ocho"
       },
       "tags": [
         "ryc:dining"
@@ -2376,6 +2640,18 @@
       "source": "curated"
     },
     {
+      "name": "Carbone",
+      "names": {
+        "en": "Carbone"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Carhartt WIP",
       "names": {
         "en": "Carhartt WIP"
@@ -2516,6 +2792,18 @@
       "aliases": [
         "思琳"
       ]
+    },
+    {
+      "name": "Censu",
+      "names": {
+        "en": "Censu"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Centra MRI Centre",
@@ -2813,6 +3101,18 @@
       ]
     },
     {
+      "name": "Chinesology",
+      "names": {
+        "en": "Chinesology"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Chiuchow Garden",
       "names": {
         "en": "Chiuchow Garden",
@@ -2933,6 +3233,18 @@
       "source": "curated"
     },
     {
+      "name": "Chueca",
+      "names": {
+        "en": "Chueca"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Chun Shui Tang",
       "names": {
         "en": "Chun Shui Tang"
@@ -2980,6 +3292,18 @@
       "names": {
         "en": "Chung's Cuisine",
         "zh-HK": "鍾菜"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "Chôm Chôm",
+      "names": {
+        "en": "Chôm Chôm"
       },
       "tags": [
         "ryc:dining"
@@ -3154,6 +3478,18 @@
       "category": "lifestyle",
       "subcategory": "Entertainment",
       "source": "ryc"
+    },
+    {
+      "name": "Clarence Wine & Grill",
+      "names": {
+        "en": "Clarence Wine & Grill"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Clarks",
@@ -3359,6 +3695,18 @@
       ]
     },
     {
+      "name": "Comptoir",
+      "names": {
+        "en": "Comptoir"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Condor",
       "names": {
         "en": "Condor",
@@ -3385,6 +3733,18 @@
       "aliases": [
         "匡威"
       ]
+    },
+    {
+      "name": "Cooshti",
+      "names": {
+        "en": "Cooshti"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Copa Airlines",
@@ -3955,7 +4315,11 @@
       "source": "ryc",
       "aliases": [
         "驚安的殿堂",
-        "激安殿堂"
+        "激安殿堂",
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
       ]
     },
     {
@@ -3966,6 +4330,18 @@
       "tags": [],
       "category": "curated",
       "subcategory": "fitness",
+      "source": "curated"
+    },
+    {
+      "name": "Dot Cod",
+      "names": {
+        "en": "Dot Cod"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
       "source": "curated"
     },
     {
@@ -4215,6 +4591,18 @@
       ]
     },
     {
+      "name": "El Chapo Bar & Grill",
+      "names": {
+        "en": "El Chapo Bar & Grill"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Elegant Watch & Jewellery",
       "names": {
         "en": "Elegant Watch & Jewellery",
@@ -4251,6 +4639,18 @@
       "aliases": [
         "EK"
       ]
+    },
+    {
+      "name": "Emmer Pizzeria",
+      "names": {
+        "en": "Emmer Pizzeria"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Emperor Cinemas",
@@ -4330,6 +4730,18 @@
       "aliases": [
         "埃索"
       ]
+    },
+    {
+      "name": "Estro",
+      "names": {
+        "en": "Estro"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Estée Lauder",
@@ -4628,6 +5040,18 @@
       "source": "curated"
     },
     {
+      "name": "Figo's",
+      "names": {
+        "en": "Figo's"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Fiji Airways",
       "names": {
         "en": "Fiji Airways",
@@ -4667,6 +5091,18 @@
       "source": "curated"
     },
     {
+      "name": "Fineprint",
+      "names": {
+        "en": "Fineprint"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Finnair",
       "names": {
         "en": "Finnair",
@@ -4696,6 +5132,18 @@
       "aliases": [
         "FY"
       ]
+    },
+    {
+      "name": "Fireside",
+      "names": {
+        "en": "Fireside"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Fit24",
@@ -4750,6 +5198,18 @@
       "tags": [],
       "category": "curated",
       "subcategory": "fashion",
+      "source": "curated"
+    },
+    {
+      "name": "Flat Iron Burger",
+      "names": {
+        "en": "Flat Iron Burger"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
       "source": "curated"
     },
     {
@@ -5000,6 +5460,21 @@
       "source": "ryc"
     },
     {
+      "name": "FRANCIS West",
+      "names": {
+        "en": "FRANCIS West"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Francis"
+      ]
+    },
+    {
       "name": "Franck Muller",
       "names": {
         "en": "Franck Muller",
@@ -5056,7 +5531,13 @@
       ],
       "category": "home",
       "subcategory": "Supermarkets",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "Fresha",
@@ -5105,7 +5586,13 @@
       ],
       "category": "home",
       "subcategory": "Supermarkets",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "G2000",
@@ -5132,6 +5619,18 @@
         "GA",
         "印尼嘉魯達航空"
       ]
+    },
+    {
+      "name": "Gaylord Indian Restaurant",
+      "names": {
+        "en": "Gaylord Indian Restaurant"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Genki Sushi",
@@ -5417,7 +5916,13 @@
       ],
       "category": "home",
       "subcategory": "Supermarkets",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "Goyard",
@@ -5455,6 +5960,18 @@
       "source": "ryc"
     },
     {
+      "name": "Grand Majestic Sichuan",
+      "names": {
+        "en": "Grand Majestic Sichuan"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Grand Seiko",
       "names": {
         "en": "Grand Seiko"
@@ -5490,7 +6007,13 @@
       ],
       "category": "home",
       "subcategory": "Supermarkets",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "Greater Bay Airlines",
@@ -5519,6 +6042,18 @@
       "category": "everymile",
       "subcategory": "cafe",
       "source": "everymile-pdf"
+    },
+    {
+      "name": "Green Waffle Diner",
+      "names": {
+        "en": "Green Waffle Diner"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Greenery Music",
@@ -5712,6 +6247,28 @@
       "aliases": [
         "HU",
         "海航"
+      ]
+    },
+    {
+      "name": "Hair salon",
+      "names": {
+        "en": "Hair salon",
+        "zh-HK": "髮型屋",
+        "zh-CN": "理发店",
+        "fr": "Coiffeur"
+      },
+      "tags": [],
+      "category": "curated",
+      "subcategory": "service",
+      "source": "curated",
+      "aliases": [
+        "Hairdresser",
+        "Haircut",
+        "Barber",
+        "Barbier",
+        "Salon de coiffure",
+        "剪髮",
+        "理髮"
       ]
     },
     {
@@ -6369,6 +6926,30 @@
       "source": "curated"
     },
     {
+      "name": "Honjo",
+      "names": {
+        "en": "Honjo"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "Honky Tonks Tavern",
+      "names": {
+        "en": "Honky Tonks Tavern"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Honolulu Coffee Shop",
       "names": {
         "en": "Honolulu Coffee Shop",
@@ -6548,6 +7129,18 @@
       "source": "override"
     },
     {
+      "name": "IHOP",
+      "names": {
+        "en": "IHOP"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "IKEA",
       "names": {
         "en": "IKEA",
@@ -6656,7 +7249,13 @@
       ],
       "category": "home",
       "subcategory": "Supermarkets",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "Ippudo",
@@ -6916,6 +7515,21 @@
       "source": "curated"
     },
     {
+      "name": "Jean-Pierre",
+      "names": {
+        "en": "Jean-Pierre"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "La Table de Jean-Pierre"
+      ]
+    },
+    {
       "name": "Jeju Air",
       "names": {
         "en": "Jeju Air",
@@ -7036,6 +7650,18 @@
       "tags": [],
       "category": "curated",
       "subcategory": "luxury",
+      "source": "curated"
+    },
+    {
+      "name": "Jimmy's Kitchen",
+      "names": {
+        "en": "Jimmy's Kitchen"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
       "source": "curated"
     },
     {
@@ -7240,7 +7866,13 @@
       "tags": [],
       "category": "curated",
       "subcategory": "Supermarkets",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "Kam Wah Cafe",
@@ -7391,6 +8023,18 @@
       "aliases": [
         "科顏氏"
       ]
+    },
+    {
+      "name": "King's Belly",
+      "names": {
+        "en": "King's Belly"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Kipling",
@@ -7917,6 +8561,18 @@
       "source": "curated"
     },
     {
+      "name": "Leela",
+      "names": {
+        "en": "Leela"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Lei Garden",
       "names": {
         "en": "Lei Garden",
@@ -8018,6 +8674,18 @@
       ]
     },
     {
+      "name": "Little Cove Espresso",
+      "names": {
+        "en": "Little Cove Espresso"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Liu Yuan Pavilion",
       "names": {
         "en": "Liu Yuan Pavilion",
@@ -8097,6 +8765,18 @@
       "category": "home",
       "subcategory": "Pet Care",
       "source": "ryc"
+    },
+    {
+      "name": "Lola María",
+      "names": {
+        "en": "Lola María"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "London Restaurant",
@@ -8206,6 +8886,18 @@
       "source": "override"
     },
     {
+      "name": "Louise",
+      "names": {
+        "en": "Louise"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "LOWRYS FARM",
       "names": {
         "en": "LOWRYS FARM"
@@ -8213,6 +8905,33 @@
       "tags": [],
       "category": "curated",
       "subcategory": "fashion",
+      "source": "curated"
+    },
+    {
+      "name": "LPM Restaurant & Bar",
+      "names": {
+        "en": "LPM Restaurant & Bar"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "La Petite Maison"
+      ]
+    },
+    {
+      "name": "LucAle",
+      "names": {
+        "en": "LucAle"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
       "source": "curated"
     },
     {
@@ -8342,6 +9061,21 @@
       ]
     },
     {
+      "name": "Madame Fù",
+      "names": {
+        "en": "Madame Fù"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Madame Fu Grand Café Chinois"
+      ]
+    },
+    {
       "name": "Madame Tussauds Hong Kong",
       "names": {
         "en": "Madame Tussauds Hong Kong",
@@ -8351,6 +9085,33 @@
       "category": "curated",
       "subcategory": "other",
       "source": "override"
+    },
+    {
+      "name": "Magistracy Dining Room",
+      "names": {
+        "en": "Magistracy Dining Room"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "The Magistracy"
+      ]
+    },
+    {
+      "name": "Maison Libanaise",
+      "names": {
+        "en": "Maison Libanaise"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Maison Margiela",
@@ -8532,7 +9293,13 @@
       "tags": [],
       "category": "curated",
       "subcategory": "Supermarkets",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "MARKS & SPENCER",
@@ -8548,7 +9315,9 @@
       "subcategory": "Department Store",
       "source": "ryc",
       "aliases": [
-        "馬莎"
+        "馬莎",
+        "M&S",
+        "M and S"
       ]
     },
     {
@@ -8818,6 +9587,18 @@
       ]
     },
     {
+      "name": "Migas",
+      "names": {
+        "en": "Migas"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Mikimoto",
       "names": {
         "en": "Mikimoto",
@@ -9014,6 +9795,18 @@
       "source": "curated"
     },
     {
+      "name": "MooFish",
+      "names": {
+        "en": "MooFish"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Moood Massage",
       "names": {
         "en": "Moood Massage",
@@ -9057,6 +9850,18 @@
       ]
     },
     {
+      "name": "Mosu Hong Kong",
+      "names": {
+        "en": "Mosu Hong Kong"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Mother Pearl",
       "names": {
         "en": "Mother Pearl"
@@ -9068,6 +9873,18 @@
       "category": "everymile",
       "subcategory": "cafe",
       "source": "everymile-pdf"
+    },
+    {
+      "name": "Motorino",
+      "names": {
+        "en": "Motorino"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Mott 32",
@@ -9121,6 +9938,18 @@
       "aliases": [
         "MPower 24 Fitness"
       ]
+    },
+    {
+      "name": "Mr Wolf",
+      "names": {
+        "en": "Mr Wolf"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "mtm labo",
@@ -9192,6 +10021,18 @@
         "8M",
         "MAI"
       ]
+    },
+    {
+      "name": "N+ Burger",
+      "names": {
+        "en": "N+ Burger"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Nam Pei Hong",
@@ -9303,6 +10144,18 @@
       ]
     },
     {
+      "name": "New Punjab Club",
+      "names": {
+        "en": "New Punjab Club"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Neway CEO Karaoke",
       "names": {
         "en": "Neway CEO Karaoke",
@@ -9375,6 +10228,18 @@
       "tags": [],
       "category": "curated",
       "subcategory": "fashion",
+      "source": "curated"
+    },
+    {
+      "name": "Ninetta",
+      "names": {
+        "en": "Ninetta"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
       "source": "curated"
     },
     {
@@ -9568,6 +10433,33 @@
       "source": "override"
     },
     {
+      "name": "Ollie's Bar & Grill",
+      "names": {
+        "en": "Ollie's Bar & Grill"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "Olé Spanish Restaurant",
+      "names": {
+        "en": "Olé Spanish Restaurant"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Ole"
+      ]
+    },
+    {
       "name": "Om Mindful",
       "names": {
         "en": "Om Mindful"
@@ -9684,6 +10576,30 @@
       "category": "curated",
       "subcategory": "fitness",
       "source": "curated"
+    },
+    {
+      "name": "OOLAA",
+      "names": {
+        "en": "OOLAA"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Oolaa Petite",
+        "Oolaa Central",
+        "Oolaa Soho",
+        "Oolaa Star Street",
+        "Oolaa Tung Chung",
+        "Oolaa TKO",
+        "Oolaa Tseung Kwan O",
+        "Oolaa K-Town",
+        "Oula",
+        "Ooola"
+      ]
     },
     {
       "name": "OpenRice",
@@ -9905,6 +10821,18 @@
       "source": "curated"
     },
     {
+      "name": "Papamia",
+      "names": {
+        "en": "Papamia"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "PARADISE DYNASTY",
       "names": {
         "en": "PARADISE DYNASTY",
@@ -9929,7 +10857,13 @@
       ],
       "category": "home",
       "subcategory": "Supermarkets",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "Patagonia",
@@ -10234,6 +11168,18 @@
       "source": "curated"
     },
     {
+      "name": "Pici",
+      "names": {
+        "en": "Pici"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "PICK POP",
       "names": {
         "en": "PICK POP",
@@ -10258,6 +11204,21 @@
       "category": "curated",
       "subcategory": "app",
       "source": "override"
+    },
+    {
+      "name": "Pirata",
+      "names": {
+        "en": "Pirata"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Pirata Group"
+      ]
     },
     {
       "name": "PIT",
@@ -10321,6 +11282,18 @@
       "tags": [],
       "category": "curated",
       "subcategory": "luxury",
+      "source": "curated"
+    },
+    {
+      "name": "Pondi",
+      "names": {
+        "en": "Pondi"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
       "source": "curated"
     },
     {
@@ -10453,6 +11426,18 @@
       "source": "override"
     },
     {
+      "name": "Prince and the Peacock",
+      "names": {
+        "en": "Prince and the Peacock"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Prince Jewellery and Watch",
       "names": {
         "en": "Prince Jewellery and Watch",
@@ -10545,6 +11530,18 @@
       "aliases": [
         "彪馬"
       ]
+    },
+    {
+      "name": "Punjab Warriors",
+      "names": {
+        "en": "Punjab Warriors"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "PURE Group",
@@ -10663,6 +11660,42 @@
         "QHMS",
         "Bupa"
       ]
+    },
+    {
+      "name": "Quiero Más",
+      "names": {
+        "en": "Quiero Más"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "Qué Pasa Tapas y Vino",
+      "names": {
+        "en": "Qué Pasa Tapas y Vino"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "Racines",
+      "names": {
+        "en": "Racines"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "RADO",
@@ -10819,6 +11852,18 @@
       ]
     },
     {
+      "name": "Rise by Classified",
+      "names": {
+        "en": "Rise by Classified"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Riyadh Air",
       "names": {
         "en": "Riyadh Air",
@@ -10861,6 +11906,18 @@
       "category": "shopping",
       "subcategory": "Fashion / Accessories",
       "source": "ryc"
+    },
+    {
+      "name": "Roganic Hong Kong",
+      "names": {
+        "en": "Roganic Hong Kong"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "Roger Vivier",
@@ -11580,6 +12637,18 @@
       ]
     },
     {
+      "name": "Sick! Burger",
+      "names": {
+        "en": "Sick! Burger"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "SIMMONS",
       "names": {
         "en": "SIMMONS",
@@ -11784,6 +12853,36 @@
       "category": "lifestyle",
       "subcategory": "Entertainment",
       "source": "ryc"
+    },
+    {
+      "name": "Smash'd",
+      "names": {
+        "en": "Smash'd"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Smashd"
+      ]
+    },
+    {
+      "name": "Smoke & Barrel",
+      "names": {
+        "en": "Smoke & Barrel"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Smoke and Barrel"
+      ]
     },
     {
       "name": "Snap Fitness",
@@ -12150,6 +13249,18 @@
       ]
     },
     {
+      "name": "Staunton's",
+      "names": {
+        "en": "Staunton's"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Stella McCartney",
       "names": {
         "en": "Stella McCartney"
@@ -12448,6 +13559,18 @@
       "source": "override"
     },
     {
+      "name": "SẾP",
+      "names": {
+        "en": "SẾP"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "TableCheck",
       "names": {
         "en": "TableCheck"
@@ -12640,7 +13763,13 @@
       ],
       "category": "home",
       "subcategory": "Supermarkets",
-      "source": "ryc"
+      "source": "ryc",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "TASTE x FRESH",
@@ -12851,6 +13980,18 @@
       ]
     },
     {
+      "name": "The Boar",
+      "names": {
+        "en": "The Boar"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "The Ceremony Wellness Club",
       "names": {
         "en": "The Ceremony Wellness Club",
@@ -12901,6 +14042,18 @@
       "source": "curated"
     },
     {
+      "name": "The Chinese Library",
+      "names": {
+        "en": "The Chinese Library"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "The Commercial Press",
       "names": {
         "en": "The Commercial Press",
@@ -12927,6 +14080,18 @@
       "category": "home",
       "subcategory": "Pet Care",
       "source": "ryc"
+    },
+    {
+      "name": "The Globe",
+      "names": {
+        "en": "The Globe"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "The Helena May",
@@ -12968,6 +14133,18 @@
       "source": "ryc"
     },
     {
+      "name": "The Merchants",
+      "names": {
+        "en": "The Merchants"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "The North Face",
       "names": {
         "en": "The North Face"
@@ -12981,6 +14158,18 @@
       ]
     },
     {
+      "name": "The Optimist",
+      "names": {
+        "en": "The Optimist"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "The Peak Tram",
       "names": {
         "en": "The Peak Tram",
@@ -12990,6 +14179,21 @@
       "category": "curated",
       "subcategory": "other",
       "source": "override"
+    },
+    {
+      "name": "The Pizza Project",
+      "names": {
+        "en": "The Pizza Project"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated",
+      "aliases": [
+        "Pizza Project"
+      ]
     },
     {
       "name": "Theory",
@@ -13367,6 +14571,18 @@
       ]
     },
     {
+      "name": "Trattoria Felino",
+      "names": {
+        "en": "Trattoria Felino"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Traveloka",
       "names": {
         "en": "Traveloka"
@@ -13556,7 +14772,13 @@
       "tags": [],
       "category": "curated",
       "subcategory": "Supermarkets",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "Uber",
@@ -14009,6 +15231,18 @@
       "source": "curated"
     },
     {
+      "name": "Vincenzo Capuano",
+      "names": {
+        "en": "Vincenzo Capuano"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Virgin Atlantic",
       "names": {
         "en": "Virgin Atlantic",
@@ -14223,7 +15457,13 @@
       "tags": [],
       "category": "curated",
       "subcategory": "Supermarkets",
-      "source": "override"
+      "source": "override",
+      "aliases": [
+        "Supermarket",
+        "Supermarché",
+        "超級市場",
+        "超市"
+      ]
     },
     {
       "name": "West Air",
@@ -14333,6 +15573,18 @@
       "source": "ryc"
     },
     {
+      "name": "Winstons Coffee",
+      "names": {
+        "en": "Winstons Coffee"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "Wizz Air",
       "names": {
         "en": "Wizz Air",
@@ -14417,6 +15669,18 @@
       "names": {
         "en": "YAKINIKU LIKE",
         "zh-HK": "燒肉LIKE"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
+      "name": "Yakitori YAMATO",
+      "names": {
+        "en": "Yakitori YAMATO"
       },
       "tags": [
         "ryc:dining"
@@ -14607,6 +15871,18 @@
       "source": "override"
     },
     {
+      "name": "Zaks",
+      "names": {
+        "en": "Zaks"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "ZALORA",
       "names": {
         "en": "ZALORA",
@@ -14712,6 +15988,18 @@
       "source": "ryc"
     },
     {
+      "name": "Zuma",
+      "names": {
+        "en": "Zuma"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
+    },
+    {
       "name": "°CRYO HONG KONG",
       "names": {
         "en": "°CRYO HONG KONG",
@@ -14724,6 +16012,18 @@
       "category": "lifestyle",
       "subcategory": "Personal Wellness",
       "source": "ryc"
+    },
+    {
+      "name": "À Poêle French Bistro",
+      "names": {
+        "en": "À Poêle French Bistro"
+      },
+      "tags": [
+        "ryc:dining"
+      ],
+      "category": "curated",
+      "subcategory": "restaurant",
+      "source": "curated"
     },
     {
       "name": "ÖBB",

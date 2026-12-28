@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "count": 24,
   "source": "https://www.redhotoffers.hsbc.com.hk/en/offer/",
   "newIds": [],
@@ -23,12 +23,14 @@
       "dates": [
         "31 December 2026"
       ],
+      "validFrom": "2026-09-15",
       "validUntil": "2026-12-31",
+      "registration": false,
       "merchants": [
         "3SUPREME"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-winter-broadway-offers",
@@ -50,13 +52,15 @@
         "1 December 2026",
         "28 February 2027"
       ],
+      "validFrom": "2026-12-01",
       "validUntil": "2027-02-28",
+      "registration": true,
       "merchants": [
         "BROADWAY",
         "Samsung"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "cny-pudding-promotion",
@@ -80,13 +84,15 @@
         "8 January 2027",
         "30 January 2027"
       ],
-      "validUntil": "2027-02-28",
+      "validFrom": "2026-12-16",
+      "validUntil": "2027-01-31",
+      "registration": false,
       "merchants": [
         "Jade Garden",
         "Maxim's Cakes"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-online-special-ecommerce-offer",
@@ -108,9 +114,11 @@
         "31 December 2026",
         "30 November 2026",
         "13 November 2026",
-        "28 February 2027"
+        "23 December 2026"
       ],
-      "validUntil": "2027-02-28",
+      "validFrom": "2026-11-01",
+      "validUntil": "2026-12-31",
+      "registration": false,
       "merchants": [
         "adidas",
         "Amazon",
@@ -119,7 +127,7 @@
         "YOHO"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "everydaybankingrewardsyou",
@@ -141,12 +149,14 @@
         "31 December 2026",
         "30 November 2026",
         "1 September 2026",
-        "31 July 2027"
+        "30 September 2026"
       ],
-      "validUntil": "2027-07-31",
+      "validFrom": null,
+      "validUntil": "2027-02-28",
+      "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "everymile-spending-offer",
@@ -169,12 +179,14 @@
       "dates": [
         "31 December 2026"
       ],
+      "validFrom": "2026-07-01",
       "validUntil": "2026-12-31",
+      "registration": true,
       "merchants": [
         "Agoda"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-dining-special-festive-dining-dining-offer",
@@ -196,14 +208,16 @@
         "16 November 2026",
         "28 February 2027"
       ],
+      "validFrom": "2026-11-16",
       "validUntil": "2027-02-28",
+      "registration": false,
       "merchants": [
         "agnès b.",
         "Café de Coral",
         "Oliver's Super Sandwiches"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "health-care-special-health-care-special-gba-offer",
@@ -222,7 +236,9 @@
       "allCards": true,
       "highlight": "Up to 61% off",
       "dates": [],
+      "validFrom": null,
       "validUntil": null,
+      "registration": false,
       "merchants": [
         "Adventist Medical Center",
         "Canossa Hospital (Caritas)",
@@ -234,7 +250,7 @@
         "St. Teresa's Hospital"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-shopping-special-k11",
@@ -262,10 +278,12 @@
         "2 November 2026",
         "31 January 2027"
       ],
+      "validFrom": "2026-11-02",
       "validUntil": "2027-01-31",
+      "registration": false,
       "merchants": [],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-winter-mannings",
@@ -287,12 +305,14 @@
         "1 December 2026",
         "28 February 2027"
       ],
+      "validFrom": "2026-12-01",
       "validUntil": "2027-02-28",
+      "registration": true,
       "merchants": [
         "Mannings"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "premier-card-exclusive-offer-dining",
@@ -318,14 +338,16 @@
         "10 December 2026",
         "11 July 2025"
       ],
+      "validFrom": "2025-07-11",
       "validUntil": "2026-12-31",
+      "registration": false,
       "merchants": [
         "Expedia",
         "Hotels.com",
         "Trip.com"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-dining-special-q4-offers-chinese-cuisine",
@@ -346,10 +368,12 @@
       "dates": [
         "31 December 2026"
       ],
+      "validFrom": "2026-10-01",
       "validUntil": "2026-12-31",
+      "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "health-care-special-quality-healthcare-age-based-check-ups",
@@ -370,12 +394,14 @@
       "dates": [
         "31 December 2026"
       ],
+      "validFrom": "2026-09-01",
       "validUntil": "2026-12-31",
+      "registration": false,
       "merchants": [
         "Quality HealthCare"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "rctmd",
@@ -394,10 +420,12 @@
       "allCards": true,
       "highlight": "$1,800 RewardCash",
       "dates": [],
+      "validFrom": null,
       "validUntil": null,
+      "registration": false,
       "merchants": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-overseas-spending-rewards",
@@ -418,10 +446,12 @@
       "dates": [
         "31 December 2026"
       ],
+      "validFrom": "2026-07-01",
       "validUntil": "2026-12-31",
+      "registration": true,
       "merchants": [],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-rewards-of-your-choice",
@@ -451,10 +481,12 @@
         "31 October 2026",
         "1 January 2026"
       ],
+      "validFrom": "2026-01-01",
       "validUntil": "2026-12-31",
+      "registration": false,
       "merchants": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-summer-shkp",
@@ -478,13 +510,15 @@
         "1 December 2026",
         "3 January 2027"
       ],
+      "validFrom": "2026-12-01",
       "validUntil": "2027-01-03",
+      "registration": false,
       "merchants": [
         "Eu Yan Sang",
         "Lancôme"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-shopping-special-sogo",
@@ -506,12 +540,14 @@
         "23 October 2026",
         "3 January 2027"
       ],
+      "validFrom": "2026-10-23",
       "validUntil": "2027-01-03",
+      "registration": true,
       "merchants": [
         "SOGO"
       ],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "travel-guru",
@@ -530,14 +566,16 @@
       "allCards": true,
       "highlight": "Up to 40% off",
       "dates": [],
+      "validFrom": null,
       "validUntil": null,
+      "registration": false,
       "merchants": [
         "Agoda",
         "AIRSIM",
         "Klook"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-travel-special-travel-offers",
@@ -561,14 +599,16 @@
         "1 January 2026",
         "31 December 2026"
       ],
+      "validFrom": "2026-01-01",
       "validUntil": "2026-12-31",
+      "registration": false,
       "merchants": [
         "Cathay Pacific",
         "HK Express",
         "Trip.com"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "visa-platinum-asw-promotion-moneyback",
@@ -589,7 +629,9 @@
       "allCards": false,
       "highlight": "up to 8% off",
       "dates": [],
+      "validFrom": null,
       "validUntil": null,
+      "registration": false,
       "merchants": [
         "FORTRESS",
         "hutchgo",
@@ -598,7 +640,7 @@
         "Watsons"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "visa-signature-emperor-cinemas",
@@ -621,7 +663,9 @@
       "dates": [
         "31 December 2026"
       ],
+      "validFrom": "2026-01-01",
       "validUntil": "2026-12-31",
+      "registration": false,
       "merchants": [
         "AKATSUKI Izakaya",
         "Emperor Cinemas",
@@ -629,7 +673,7 @@
         "Yakitori YAMATO"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-shopping-special-wilson-offers",
@@ -654,10 +698,12 @@
       "dates": [
         "30 November 2026"
       ],
+      "validFrom": "2026-09-01",
       "validUntil": "2026-11-30",
+      "registration": true,
       "merchants": [],
       "firstSeen": "2026-09-10",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     },
     {
       "id": "red-hot-winter-winter-delight-local-and-overseas",
@@ -687,10 +733,12 @@
         "20 November 2026",
         "28 February 2027"
       ],
+      "validFrom": "2026-11-20",
       "validUntil": "2027-02-28",
+      "registration": true,
       "merchants": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27"
+      "lastSeen": "2026-12-28"
     }
   ]
 }

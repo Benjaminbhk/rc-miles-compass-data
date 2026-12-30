@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "count": 24,
+  "updated": "2026-12-30",
+  "count": 23,
   "source": "https://www.redhotoffers.hsbc.com.hk/en/offer/",
   "newIds": [],
   "offers": [
@@ -30,7 +30,7 @@
         "3SUPREME"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-winter-broadway-offers",
@@ -60,7 +60,7 @@
         "Samsung"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "cny-pudding-promotion",
@@ -92,7 +92,7 @@
         "Maxim's Cakes"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-online-special-ecommerce-offer",
@@ -127,7 +127,7 @@
         "YOHO"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "everydaybankingrewardsyou",
@@ -156,7 +156,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-01",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "everymile-spending-offer",
@@ -186,7 +186,7 @@
         "Agoda"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-dining-special-festive-dining-dining-offer",
@@ -217,7 +217,7 @@
         "Oliver's Super Sandwiches"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "health-care-special-health-care-special-gba-offer",
@@ -250,7 +250,7 @@
         "St. Teresa's Hospital"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-shopping-special-k11",
@@ -283,7 +283,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-winter-mannings",
@@ -312,7 +312,7 @@
         "Mannings"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "premier-card-exclusive-offer-dining",
@@ -347,7 +347,7 @@
         "Trip.com"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-dining-special-q4-offers-chinese-cuisine",
@@ -373,7 +373,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "health-care-special-quality-healthcare-age-based-check-ups",
@@ -401,31 +401,7 @@
         "Quality HealthCare"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-29"
-    },
-    {
-      "id": "rctmd",
-      "title": "RewardCash Time Deposit",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/rctmd/",
-      "summary": "Place an HKD or USD time deposit to earn upfront RewardCash, with an equivalent interest rate of up to 3.3% p.a.",
-      "titles": {
-        "zh-HK": "全新「獎賞錢」定期存款",
-        "zh-CN": "全新「奖赏钱」定期存款"
-      },
-      "summaries": {
-        "zh-HK": "開立港元／美元定期存款，即時獲享預先發放「獎賞錢」，等值年利率高達 3.3%！",
-        "zh-CN": "开立港元／美元定期存款，即存即享预发「奖赏钱」，等值年利率高达 3.3%！"
-      },
-      "cards": [],
-      "allCards": true,
-      "highlight": "$1,800 RewardCash",
-      "dates": [],
-      "validFrom": null,
-      "validUntil": null,
-      "registration": false,
-      "merchants": [],
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-overseas-spending-rewards",
@@ -451,7 +427,7 @@
       "registration": true,
       "merchants": [],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-rewards-of-your-choice",
@@ -486,7 +462,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-summer-shkp",
@@ -518,7 +494,7 @@
         "Lancôme"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-shopping-special-sogo",
@@ -547,7 +523,7 @@
         "SOGO"
       ],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "travel-guru",
@@ -575,7 +551,7 @@
         "Klook"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-travel-special-travel-offers",
@@ -608,7 +584,7 @@
         "Trip.com"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "visa-platinum-asw-promotion-moneyback",
@@ -640,7 +616,7 @@
         "Watsons"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "visa-signature-emperor-cinemas",
@@ -673,7 +649,7 @@
         "Yakitori YAMATO"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-shopping-special-wilson-offers",
@@ -703,7 +679,7 @@
       "registration": true,
       "merchants": [],
       "firstSeen": "2026-09-10",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "red-hot-winter-winter-delight-local-and-overseas",
@@ -738,7 +714,7 @@
       "registration": true,
       "merchants": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     }
   ]
 }

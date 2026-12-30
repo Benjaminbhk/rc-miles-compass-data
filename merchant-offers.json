@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "count": 2250,
+ "updated": "2026-12-30",
+ "count": 2249,
  "source": "https://www.redhotoffers.hsbc.com.hk/api/filterResult",
  "merchants": [
 {"name":"'s Tea 天上人間茶寮","names":{"en":"'s Tea 天上人間茶寮","zh-CN":"s Tea 天上人间茶寮"},"tags":["ryc:dining"],"category":"Dining","subcategory":"OpenRice Restaurants","offers":[{"id":"Y2024-APOSTROPHEST-OPR-000-all","from":"2024-01-01","until":"2026-12-31","kind":"openrice"}]},
@@ -1340,7 +1340,7 @@
 {"name":"Parkview","names":{"en":"Parkview"},"tags":["ryc:dining"],"category":"Dining","subcategory":"OpenRice Restaurants","offers":[{"id":"Y2024-PARKVIEWPARK-OPR-000-all","from":"2024-01-01","until":"2026-12-31","kind":"openrice"}]},
 {"name":"Parmenara Premium","names":{"en":"Parmenara Premium"},"tags":["ryc:dining"],"category":"Dining","subcategory":"OpenRice Restaurants","offers":[{"id":"Y2025-PARMENARAPRM-OPR-000-all","from":"2024-01-01","until":"2026-12-31","kind":"openrice"}]},
 {"name":"Parsons Music","names":{"en":"Parsons Music","zh-HK":"柏斯音樂","zh-CN":"柏斯音乐"},"tags":[],"category":"Travel & Lifestyle","subcategory":"Art & Learning","offers":[{"id":"Y2026-PARSONSMUSIC-N03-000-all","from":"2026-01-01","until":"2026-12-31"}]},
-{"name":"Pasona Education Co. Limited","names":{"en":"Pasona Education Co. Limited"},"tags":[],"category":"Travel & Lifestyle","subcategory":"Art & Learning","offers":[{"id":"Y2026-PASONAEDUCAT-S3-000-all","from":"2026-01-01","until":"2026-12-29"}]},
+{"name":"Pasona Education Co. Limited","names":{"en":"Pasona Education Co. Limited"},"tags":[],"category":"Travel & Lifestyle","subcategory":"Art & Learning","offers":[]},
 {"name":"Passion 1 by Melani","names":{"en":"Passion 1 by Melani"},"tags":[],"category":"Shopping","subcategory":"Apparel","offers":[{"id":"Y2026-PASSIONONEML-S6-000-all","from":"2026-01-01","until":"2026-12-31"}]},
 {"name":"Pastaholic","names":{"en":"Pastaholic","zh-HK":"意粉狂熱","zh-CN":"意粉狂热"},"tags":["ryc:dining"],"category":"Dining","subcategory":"OpenRice Restaurants","offers":[{"id":"Y2024-PASTAHOLICPT-OPR-000-all","from":"2024-01-01","until":"2026-12-31","kind":"openrice"}]},
 {"name":"Patisserie, Hopewell Hotel","names":{"en":"Patisserie, Hopewell Hotel","zh-HK":"西餅店，合和酒店","zh-CN":"西饼店，合和酒店"},"tags":["ryc:dining","venue:excluded"],"category":"Dining","subcategory":"Hotel Dining","offers":[{"id":"Y2026-PATISSEHPWEL-S2-000-pmc","from":"2026-01-01","until":"2026-12-31","cards":["platinum","premier","unionpay"]}]},

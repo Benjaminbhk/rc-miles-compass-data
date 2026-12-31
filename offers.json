@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "count": 23,
+  "updated": "2026-12-31",
+  "count": 22,
   "source": "https://www.redhotoffers.hsbc.com.hk/en/offer/",
   "newIds": [],
   "offers": [
@@ -20,6 +20,7 @@
       "cards": [],
       "allCards": true,
       "highlight": null,
+      "earns": false,
       "dates": [
         "31 December 2026"
       ],
@@ -30,7 +31,7 @@
         "3SUPREME"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-winter-broadway-offers",
@@ -47,7 +48,8 @@
       },
       "cards": [],
       "allCards": true,
-      "highlight": "50% off",
+      "highlight": "up to $900 RewardCash",
+      "earns": true,
       "dates": [
         "1 December 2026",
         "28 February 2027"
@@ -60,7 +62,7 @@
         "Samsung"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "cny-pudding-promotion",
@@ -78,6 +80,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "up to 42% off",
+      "earns": false,
       "dates": [
         "16 December 2026",
         "31 January 2027",
@@ -92,7 +95,7 @@
         "Maxim's Cakes"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-online-special-ecommerce-offer",
@@ -110,6 +113,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "up to 15% off",
+      "earns": false,
       "dates": [
         "31 December 2026",
         "30 November 2026",
@@ -127,7 +131,7 @@
         "YOHO"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "everydaybankingrewardsyou",
@@ -144,7 +148,8 @@
       },
       "cards": [],
       "allCards": true,
-      "highlight": "up to 30% off",
+      "highlight": "up to $6,888 RewardCash",
+      "earns": true,
       "dates": [
         "31 December 2026",
         "30 November 2026",
@@ -156,7 +161,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "everymile-spending-offer",
@@ -176,6 +181,7 @@
       ],
       "allCards": false,
       "highlight": "HK$2 = 1 mile",
+      "earns": true,
       "dates": [
         "31 December 2026"
       ],
@@ -186,7 +192,7 @@
         "Agoda"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-dining-special-festive-dining-dining-offer",
@@ -204,6 +210,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "up to 52% off",
+      "earns": false,
       "dates": [
         "16 November 2026",
         "28 February 2027"
@@ -217,7 +224,7 @@
         "Oliver's Super Sandwiches"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "health-care-special-health-care-special-gba-offer",
@@ -234,7 +241,8 @@
       },
       "cards": [],
       "allCards": true,
-      "highlight": "Up to 61% off",
+      "highlight": "$4,000 RewardCash",
+      "earns": true,
       "dates": [],
       "validFrom": null,
       "validUntil": null,
@@ -250,7 +258,7 @@
         "St. Teresa's Hospital"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-shopping-special-k11",
@@ -273,7 +281,8 @@
         "hsbc-easy"
       ],
       "allCards": false,
-      "highlight": "up to $400 RewardCash",
+      "highlight": null,
+      "earns": false,
       "dates": [
         "2 November 2026",
         "31 January 2027"
@@ -283,7 +292,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-winter-mannings",
@@ -301,6 +310,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "$450 RewardCash",
+      "earns": true,
       "dates": [
         "1 December 2026",
         "28 February 2027"
@@ -312,7 +322,7 @@
         "Mannings"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "premier-card-exclusive-offer-dining",
@@ -332,6 +342,7 @@
       ],
       "allCards": false,
       "highlight": "up to $4,000 RewardCash",
+      "earns": true,
       "dates": [
         "31 December 2026",
         "26 December 2026",
@@ -347,7 +358,7 @@
         "Trip.com"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-dining-special-q4-offers-chinese-cuisine",
@@ -365,6 +376,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "up to 50% off",
+      "earns": false,
       "dates": [
         "31 December 2026"
       ],
@@ -373,7 +385,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "health-care-special-quality-healthcare-age-based-check-ups",
@@ -391,6 +403,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "Up to 25% off",
+      "earns": false,
       "dates": [
         "31 December 2026"
       ],
@@ -401,7 +414,7 @@
         "Quality HealthCare"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-overseas-spending-rewards",
@@ -419,6 +432,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "3% RewardCash",
+      "earns": true,
       "dates": [
         "31 December 2026"
       ],
@@ -427,7 +441,7 @@
       "registration": true,
       "merchants": [],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-rewards-of-your-choice",
@@ -452,6 +466,7 @@
       ],
       "allCards": false,
       "highlight": "2.4% RewardCash",
+      "earns": true,
       "dates": [
         "31 December 2026",
         "31 October 2026",
@@ -462,7 +477,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-summer-shkp",
@@ -480,6 +495,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "30% discount",
+      "earns": false,
       "dates": [
         "3 September 2026",
         "31 October 2026",
@@ -494,7 +510,7 @@
         "Lancôme"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-shopping-special-sogo",
@@ -512,6 +528,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "6% RewardCash",
+      "earns": true,
       "dates": [
         "23 October 2026",
         "3 January 2027"
@@ -523,7 +540,7 @@
         "SOGO"
       ],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "travel-guru",
@@ -540,7 +557,8 @@
       },
       "cards": [],
       "allCards": true,
-      "highlight": "Up to 40% off",
+      "highlight": "up to 6% extra RewardCash",
+      "earns": true,
       "dates": [],
       "validFrom": null,
       "validUntil": null,
@@ -551,7 +569,7 @@
         "Klook"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-travel-special-travel-offers",
@@ -569,6 +587,7 @@
       "cards": [],
       "allCards": true,
       "highlight": "Up to 50% off",
+      "earns": false,
       "dates": [
         "22 October 2026",
         "23 December 2026",
@@ -584,7 +603,7 @@
         "Trip.com"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "visa-platinum-asw-promotion-moneyback",
@@ -604,6 +623,7 @@
       ],
       "allCards": false,
       "highlight": "up to 8% off",
+      "earns": false,
       "dates": [],
       "validFrom": null,
       "validUntil": null,
@@ -616,7 +636,7 @@
         "Watsons"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "visa-signature-emperor-cinemas",
@@ -636,6 +656,7 @@
       ],
       "allCards": false,
       "highlight": "15% off",
+      "earns": false,
       "dates": [
         "31 December 2026"
       ],
@@ -649,37 +670,7 @@
         "Yakitori YAMATO"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-30"
-    },
-    {
-      "id": "red-hot-shopping-special-wilson-offers",
-      "title": "Red Hot Shopping Special - Wilson",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/wilson/",
-      "summary": "Earn up to $400 RewardCash & up to 50% off at Wilson",
-      "titles": {
-        "zh-HK": "最紅購物優惠 - 衛訊",
-        "zh-CN": "最红购物优惠 - 卫讯"
-      },
-      "summaries": {
-        "zh-HK": "衛訊購物享高達 $400「獎賞錢」及低至 5 折",
-        "zh-CN": "卫讯购物享高达 $400「奖赏钱」及低至 5 折"
-      },
-      "cards": [
-        "hsbc-signature",
-        "hsbc-pulse",
-        "hsbc-premier-mastercard"
-      ],
-      "allCards": false,
-      "highlight": "up to 50% off",
-      "dates": [
-        "30 November 2026"
-      ],
-      "validFrom": "2026-09-01",
-      "validUntil": "2026-11-30",
-      "registration": true,
-      "merchants": [],
-      "firstSeen": "2026-09-10",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "red-hot-winter-winter-delight-local-and-overseas",
@@ -705,6 +696,7 @@
       ],
       "allCards": false,
       "highlight": "up to $2,300 RewardCash",
+      "earns": true,
       "dates": [
         "20 November 2026",
         "28 February 2027"
@@ -714,7 +706,7 @@
       "registration": true,
       "merchants": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     }
   ]
 }

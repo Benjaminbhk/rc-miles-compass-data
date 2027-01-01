@@ -1,8 +1,13 @@
 {
-  "updated": "2026-12-31",
-  "count": 22,
+  "updated": "2027-01-01",
+  "count": 21,
   "source": "https://www.redhotoffers.hsbc.com.hk/en/offer/",
-  "newIds": [],
+  "newIds": [
+    "everymile-spending-offers",
+    "premier-card-exclusive-offers",
+    "travel-offer",
+    "visa-signature-offer"
+  ],
   "offers": [
     {
       "id": "red-hot-shopping-special-3hksupreme",
@@ -31,7 +36,7 @@
         "3SUPREME"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-winter-broadway-offers",
@@ -62,7 +67,7 @@
         "Samsung"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "cny-pudding-promotion",
@@ -87,51 +92,15 @@
         "8 January 2027",
         "30 January 2027"
       ],
-      "validFrom": "2026-12-16",
-      "validUntil": "2027-01-31",
+      "validFrom": "2026-12-26",
+      "validUntil": "2027-02-15",
       "registration": false,
       "merchants": [
         "Jade Garden",
         "Maxim's Cakes"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-31"
-    },
-    {
-      "id": "red-hot-online-special-ecommerce-offer",
-      "title": "Red Hot Online Spending Rewards",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/ecommerce/",
-      "summary": "Enjoy instant discounts or cash rebates on online shopping, travel & dining!",
-      "titles": {
-        "zh-HK": "最紅網上消費優惠",
-        "zh-CN": "最红网上消费优惠"
-      },
-      "summaries": {
-        "zh-HK": "於指定平台購物、旅遊及餐飲消費，享即時折扣或現金回贈。",
-        "zh-CN": "于指定平台购物、旅游及餐饮消费，享即时折扣或现金回赠。"
-      },
-      "cards": [],
-      "allCards": true,
-      "highlight": "up to 15% off",
-      "earns": false,
-      "dates": [
-        "31 December 2026",
-        "30 November 2026",
-        "13 November 2026",
-        "23 December 2026"
-      ],
-      "validFrom": "2026-11-01",
-      "validUntil": "2026-12-31",
-      "registration": false,
-      "merchants": [
-        "adidas",
-        "Amazon",
-        "Taobao",
-        "Trip.com",
-        "YOHO"
-      ],
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "everydaybankingrewardsyou",
@@ -161,12 +130,12 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-01",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
-      "id": "everymile-spending-offer",
+      "id": "everymile-spending-offers",
       "title": "HSBC EveryMile Credit Card Exclusive Offer",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/everymile-spending-offer/",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/everymile-spending-offers/",
       "summary": "Travel smart with upgraded rewards: earn more miles on everyday commutes and overseas journeys.",
       "titles": {
         "zh-HK": "滙豐EveryMile信用卡專享優惠",
@@ -183,16 +152,17 @@
       "highlight": "HK$2 = 1 mile",
       "earns": true,
       "dates": [
-        "31 December 2026"
+        "31 December 2027"
       ],
-      "validFrom": "2026-07-01",
-      "validUntil": "2026-12-31",
+      "validFrom": "2027-01-01",
+      "validUntil": "2027-12-31",
       "registration": true,
       "merchants": [
-        "Agoda"
+        "Agoda",
+        "Trip.com"
       ],
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-31"
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-dining-special-festive-dining-dining-offer",
@@ -224,7 +194,7 @@
         "Oliver's Super Sandwiches"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "health-care-special-health-care-special-gba-offer",
@@ -258,7 +228,7 @@
         "St. Teresa's Hospital"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-shopping-special-k11",
@@ -292,7 +262,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-winter-mannings",
@@ -322,16 +292,16 @@
         "Mannings"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
-      "id": "premier-card-exclusive-offer-dining",
-      "title": "Exclusive privileges for HSBC Premier Mastercard® Credit Card",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/premier-card-exclusive-offer/",
+      "id": "premier-card-exclusive-offers",
+      "title": "Exclusive privileges for HSBC Premier Mastercard Credit Card",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/premier-card-exclusive-offers/",
       "summary": "Buy 1 get 1 Michelin & up to $4,000 RewardCash rebate",
       "titles": {
-        "zh-HK": "滙豐卓越理財信用卡®尊享優惠",
-        "zh-CN": "汇丰卓越理财信用卡®尊享优惠"
+        "zh-HK": "滙豐卓越理財信用卡尊享優惠",
+        "zh-CN": "汇丰卓越理财信用卡尊享优惠"
       },
       "summaries": {
         "zh-HK": "米芝蓮買一送一及高達 $4,000「獎賞錢」回贈",
@@ -344,21 +314,21 @@
       "highlight": "up to $4,000 RewardCash",
       "earns": true,
       "dates": [
-        "31 December 2026",
-        "26 December 2026",
-        "10 December 2026",
-        "11 July 2025"
+        "30 June 2027",
+        "31 December 2027",
+        "31 March 2027",
+        "1 January 2027"
       ],
-      "validFrom": "2025-07-11",
-      "validUntil": "2026-12-31",
-      "registration": false,
+      "validFrom": "2027-01-01",
+      "validUntil": "2028-12-31",
+      "registration": true,
       "merchants": [
         "Expedia",
         "Hotels.com",
         "Trip.com"
       ],
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-31"
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-dining-special-q4-offers-chinese-cuisine",
@@ -385,7 +355,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "health-care-special-quality-healthcare-age-based-check-ups",
@@ -414,7 +384,7 @@
         "Quality HealthCare"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-overseas-spending-rewards",
@@ -441,7 +411,7 @@
       "registration": true,
       "merchants": [],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-rewards-of-your-choice",
@@ -477,7 +447,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-summer-shkp",
@@ -510,7 +480,7 @@
         "Lancôme"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-shopping-special-sogo",
@@ -540,7 +510,7 @@
         "SOGO"
       ],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "travel-guru",
@@ -559,22 +529,27 @@
       "allCards": true,
       "highlight": "up to 6% extra RewardCash",
       "earns": true,
-      "dates": [],
-      "validFrom": null,
-      "validUntil": null,
+      "dates": [
+        "5 January 2027",
+        "12 February 2027"
+      ],
+      "validFrom": "2027-01-05",
+      "validUntil": "2027-02-12",
       "registration": false,
       "merchants": [
         "Agoda",
         "AIRSIM",
+        "Expedia",
+        "Hotels.com",
         "Klook"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
-      "id": "red-hot-travel-special-travel-offers",
+      "id": "travel-offer",
       "title": "Red Hot Travel Special",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/travel-offers/",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/travel-offer/",
       "summary": "Up to 50% off selected flights & rebates",
       "titles": {
         "zh-HK": "最紅旅遊優惠",
@@ -589,21 +564,23 @@
       "highlight": "Up to 50% off",
       "earns": false,
       "dates": [
-        "22 October 2026",
-        "23 December 2026",
-        "1 January 2026",
-        "31 December 2026"
+        "5 January 2027",
+        "12 February 2027",
+        "31 August 2027",
+        "1 January 2027"
       ],
-      "validFrom": "2026-01-01",
-      "validUntil": "2026-12-31",
+      "validFrom": "2027-01-01",
+      "validUntil": "2027-12-31",
       "registration": false,
       "merchants": [
+        "Airport Express",
         "Cathay Pacific",
         "HK Express",
+        "Klook",
         "Trip.com"
       ],
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-31"
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "visa-platinum-asw-promotion-moneyback",
@@ -636,12 +613,12 @@
         "Watsons"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
-      "id": "visa-signature-emperor-cinemas",
+      "id": "visa-signature-offer",
       "title": "HSBC Visa Signature Card Exclusive Offers",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/visa-signature/",
+      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/visa-signature-offer/",
       "summary": "Buy 1 get 1 Emperor Cinemas & 15% off Lai Sun Dining",
       "titles": {
         "zh-HK": "滙豐Visa Signature卡專享優惠",
@@ -658,10 +635,10 @@
       "highlight": "15% off",
       "earns": false,
       "dates": [
-        "31 December 2026"
+        "31 December 2027"
       ],
-      "validFrom": "2026-01-01",
-      "validUntil": "2026-12-31",
+      "validFrom": "2027-01-01",
+      "validUntil": "2027-12-31",
       "registration": false,
       "merchants": [
         "AKATSUKI Izakaya",
@@ -669,8 +646,8 @@
         "Mosu Hong Kong",
         "Yakitori YAMATO"
       ],
-      "firstSeen": "2026-07-30",
-      "lastSeen": "2026-12-31"
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "red-hot-winter-winter-delight-local-and-overseas",
@@ -706,7 +683,7 @@
       "registration": true,
       "merchants": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     }
   ]
 }

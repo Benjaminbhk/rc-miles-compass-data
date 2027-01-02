@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "count": 1827,
+  "updated": "2027-01-01",
+  "count": 1828,
   "sources": {
     "ryc": "https://www.hsbc.com.hk{prefix}/credit-cards/rewards/your-choice/",
     "red": "https://www.hsbc.com.hk/credit-cards/products/red/",
@@ -13276,11 +13276,12 @@
         "zh-HK": "丸龜製麵"
       },
       "tags": [
+        "red:designated",
         "ryc:dining"
       ],
-      "category": "curated",
-      "subcategory": "restaurant",
-      "source": "curated"
+      "category": "red",
+      "subcategory": "local",
+      "source": "red-page"
     },
     {
       "name": "Massage or spa",
@@ -22600,6 +22601,24 @@
       "category": "curated",
       "subcategory": "restaurant",
       "source": "curated"
+    },
+    {
+      "name": "Yakiniku Yamagyu",
+      "names": {
+        "en": "Yakiniku Yamagyu",
+        "zh-HK": "山牛"
+      },
+      "tags": [
+        "red:designated",
+        "ryc:dining"
+      ],
+      "category": "red",
+      "subcategory": "local",
+      "source": "red-page",
+      "aliases": [
+        "燒肉山牛",
+        "yakiniku"
+      ]
     },
     {
       "name": "Yakitori YAMATO",

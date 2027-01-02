@@ -1,13 +1,8 @@
 {
-  "updated": "2027-01-01",
-  "count": 21,
+  "updated": "2027-01-02",
+  "count": 20,
   "source": "https://www.redhotoffers.hsbc.com.hk/en/offer/",
-  "newIds": [
-    "everymile-spending-offers",
-    "premier-card-exclusive-offers",
-    "travel-offer",
-    "visa-signature-offer"
-  ],
+  "newIds": [],
   "offers": [
     {
       "id": "red-hot-shopping-special-3hksupreme",
@@ -36,7 +31,7 @@
         "3SUPREME"
       ],
       "firstSeen": "2026-09-15",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "red-hot-winter-broadway-offers",
@@ -63,11 +58,10 @@
       "validUntil": "2027-02-28",
       "registration": true,
       "merchants": [
-        "BROADWAY",
-        "Samsung"
+        "BROADWAY"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "cny-pudding-promotion",
@@ -100,7 +94,7 @@
         "Maxim's Cakes"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "everydaybankingrewardsyou",
@@ -130,7 +124,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "everymile-spending-offers",
@@ -162,7 +156,7 @@
         "Trip.com"
       ],
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "red-hot-dining-special-festive-dining-dining-offer",
@@ -189,12 +183,11 @@
       "validUntil": "2027-02-28",
       "registration": false,
       "merchants": [
-        "agnès b.",
         "Café de Coral",
         "Oliver's Super Sandwiches"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "health-care-special-health-care-special-gba-offer",
@@ -228,7 +221,7 @@
         "St. Teresa's Hospital"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "red-hot-shopping-special-k11",
@@ -262,7 +255,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "red-hot-winter-mannings",
@@ -292,7 +285,7 @@
         "Mannings"
       ],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "premier-card-exclusive-offers",
@@ -328,7 +321,7 @@
         "Trip.com"
       ],
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "red-hot-dining-special-q4-offers-chinese-cuisine",
@@ -355,7 +348,7 @@
       "registration": false,
       "merchants": [],
       "firstSeen": "2026-09-30",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "health-care-special-quality-healthcare-age-based-check-ups",
@@ -384,7 +377,7 @@
         "Quality HealthCare"
       ],
       "firstSeen": "2026-08-31",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "red-hot-overseas-spending-rewards",
@@ -411,43 +404,7 @@
       "registration": true,
       "merchants": [],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2027-01-01"
-    },
-    {
-      "id": "red-hot-rewards-of-your-choice",
-      "title": "Red Hot Rewards of Your Choice",
-      "url": "https://www.redhotoffers.hsbc.com.hk/en/offer/red-hot-rewards-of-your-choice/",
-      "summary": "Earn up to $2,000 extra RewardCash year-round",
-      "titles": {
-        "zh-HK": "最紅自主獎賞",
-        "zh-CN": "最红自主奖赏"
-      },
-      "summaries": {
-        "zh-HK": "全年賺額外 $2,000「獎賞錢」",
-        "zh-CN": "全年赚高达额外 $2,000「奖赏钱」"
-      },
-      "cards": [
-        "hsbc-signature",
-        "hsbc-pulse",
-        "hsbc-premier-mastercard",
-        "hsbc-visa-gold",
-        "hsbc-visa-gold-student",
-        "hsbc-easy"
-      ],
-      "allCards": false,
-      "highlight": "2.4% RewardCash",
-      "earns": true,
-      "dates": [
-        "31 December 2026",
-        "31 October 2026",
-        "1 January 2026"
-      ],
-      "validFrom": "2026-01-01",
-      "validUntil": "2026-12-31",
-      "registration": false,
-      "merchants": [],
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "red-hot-summer-shkp",
@@ -480,7 +437,7 @@
         "Lancôme"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "red-hot-shopping-special-sogo",
@@ -510,7 +467,7 @@
         "SOGO"
       ],
       "firstSeen": "2026-10-23",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "travel-guru",
@@ -535,7 +492,7 @@
       ],
       "validFrom": "2027-01-05",
       "validUntil": "2027-02-12",
-      "registration": false,
+      "registration": true,
       "merchants": [
         "Agoda",
         "AIRSIM",
@@ -544,7 +501,7 @@
         "Klook"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "travel-offer",
@@ -580,7 +537,7 @@
         "Trip.com"
       ],
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "visa-platinum-asw-promotion-moneyback",
@@ -613,7 +570,7 @@
         "Watsons"
       ],
       "firstSeen": "2026-07-30",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "visa-signature-offer",
@@ -647,7 +604,7 @@
         "Yakitori YAMATO"
       ],
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "red-hot-winter-winter-delight-local-and-overseas",
@@ -683,7 +640,7 @@
       "registration": true,
       "merchants": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     }
   ]
 }
